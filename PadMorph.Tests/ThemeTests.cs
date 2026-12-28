@@ -463,7 +463,8 @@ namespace PadMorph.Tests
                 Assert.Equal(Hex(row.Accent), theme.Accent);
                 Assert.Equal(Hex(row.Secondary), theme.Secondary);
                 Assert.Equal(Hex(row.Attention), theme.Attention);
-                Assert.Equal("PadMorph", theme.Author);
+                // The themes are PadForge's own work, and keep its name.
+                Assert.Equal("PadForge", theme.Author);
                 Assert.False(string.IsNullOrWhiteSpace(theme.Credits), row.Slug + " has no credits");
                 Assert.StartsWith("Picture: ", theme.Credits);
                 Assert.Equal(ThemeFault.None, theme.Fault);

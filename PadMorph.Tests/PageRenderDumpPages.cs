@@ -37,6 +37,67 @@ namespace PadMorph.Tests
         // its edge, and its height less the title bar.
         private const double PaneAndEdge = 249, TitleBar = 48;
 
+        /// <summary>The Controller Tester part way through a controller, a
+        /// macro recording its actions, and the mappings overlay.</summary>
+        [Fact]
+        public void DrawTester()
+        {
+            Run("tester", drawing =>
+            {
+                var test = new TesterViewModel(() => true);
+                var savedDevices = PadMorph.Common.Input.SettingsManager.UserDevices;
+                var state = new CustomInputState();
+                var device = new PadMorph.Engine.Data.UserDevice
+                {
+                    InputState = state,
+                    InstanceGuid = Guid.NewGuid(), CapType = InputDeviceType.Gamepad, IsOnline = true, CapPovCount = 1,
+                    Device = new WebControllerDevice("tester", "Tester probe"),
+                };
+                PadMorph.Common.Input.SettingsManager.UserDevices = new PadMorph.Common.Input.DeviceCollection();
+                PadMorph.Common.Input.SettingsManager.UserDevices.Items.Add(device);
+                try { test.RefreshDevices(); }
+                finally { PadMorph.Common.Input.SettingsManager.UserDevices = savedDevices; }
+                state.Axis[0] = state.Axis[1] = state.Axis[3] = state.Axis[4] = 32768;
+                state.Povs[0] = -1;
+                test.FeedState(state);
+                foreach (int button in new[] { 0, 1, 2, 4 })
+                {
+                    state.Buttons[button] = true;
+                    test.FeedState(state);
+                    state.Buttons[button] = button == 4;
+                    test.FeedState(state);
+                }
+                for (int turn = 0; turn <= 360; turn += 3)
+                {
+                    state.Axis[0] = (int)(32767.5 + 32767 * Math.Cos(turn * Math.PI / 180));
+                    state.Axis[1] = (int)(32767.5 + 32767 * Math.Sin(turn * Math.PI / 180));
+                    test.FeedState(state);
+                }
+                state.Axis[2] = 40000;
+                test.FeedState(state);
+                test.Show();
+                var ground = drawing.Ground(new TesterPage { DataContext = test });
+                drawing.Picture(ground, "tester.png", 1240 - 264, 780 - 52);
+                drawing.Picture(ground, "tester-least.png", 900 - 264, 1000);
+
+                var pad = new PadViewModel(0);
+                var macro = new MacroItem { Name = "Dodge Roll", TriggerButtons = 0x0100, IsRecordingSteps = true, StepsRecordingText = "2.4 s" };
+                macro.Actions.Add(new MacroAction { Type = MacroActionType.ButtonPress, ButtonFlags = 0x1000, DurationMs = 84 });
+                macro.Actions.Add(new MacroAction { Type = MacroActionType.Delay, DurationMs = 212 });
+                pad.Macros.Add(macro);
+                pad.SelectedMacro = macro;
+                pad.SelectedConfigTab = PadViewModel.MacrosTabIndex;
+                drawing.Picture(drawing.Ground(new PadPage { DataContext = pad }), "recording.png", 1240 - 264, 1100);
+
+                for (int i = 0; i < pad.Mappings.Count; i++) pad.Mappings[i].SourceDescriptor = "Button " + i;
+                var overlay = new MappingsOverlay(() => ("Rocket League", PadMorph.Common.MappingsList.Of(new[] { pad, new PadViewModel(1) }, _ => true)));
+                overlay.Refresh();
+                var shown = (FrameworkElement)overlay.Content;
+                overlay.Content = null;
+                drawing.PictureControl(shown, "overlay.png");
+            });
+        }
+
         /// <summary>The Profiles board's page (the world-class pass): Default
         /// active beside Forza Wheel and the drop tile, the four starter
         /// profiles, switching on with the game in front, and one shortcut,

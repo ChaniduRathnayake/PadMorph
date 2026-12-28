@@ -2083,6 +2083,7 @@ namespace PadMorph.Tests
             Assert.False(ud.HidHideEnabled, who);
             Assert.Empty(ud.HidHideInstanceIds);
             Assert.False(ud.ConsumeInputEnabled, who);
+            Assert.False(ud.MuteMouseMovement, who);
             Assert.False(ud.ForceRawJoystickMode, who);
             Assert.False(ud.QuickChargeEnabled, who);
             Assert.False(ud.TouchpadOnlyInPadMorph, who);

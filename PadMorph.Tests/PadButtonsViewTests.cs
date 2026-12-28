@@ -611,10 +611,12 @@ namespace PadMorph.Tests
             Assert.DoesNotContain("+", PadMorph.Resources.Strings.Strings.Instance.Pad_Shift_AddLayer);
             Assert.Equal("PictureHint", Name(left[3]));
 
-            // The right part: the list's tools, then Map All, then the
-            // list's More, as the List board has them.
+            // The right part: the list's tools, then Map All and Undo, then
+            // the list's More, as the List board has them.
             var children = Named(page, "ButtonsTopRight").Elements().ToList();
-            Assert.Equal(new[] { "ListTools", null, "ListMoreButton" }, children.Select(Name));
+            Assert.Equal(new[] { "ListTools", null, "UndoMappingButton", "ListMoreButton" }, children.Select(Name));
+            Assert.Equal("{Binding UndoMappingCommand}", (string)children[2].Attribute("Command"));
+            children.RemoveAt(2);
             var tools = children[0];
             Assert.Equal(listOnly, (string)tools.Attribute("Visibility"));
             Assert.Equal(new[] { "MappingFilterSearchBox", "MappingDeviceFilterToggle", null, "MappingSurfaceScopeBox" },
@@ -729,7 +731,7 @@ namespace PadMorph.Tests
             // what it does.
             Assert.Equal(new[] { "Pad_Socd_FoldTitle", "Pad_Socd_FoldTitle", "Pad_KeepAwake_Card_Header" }.Select(k => "{Binding " + k + S),
                 cards.Select(c => (string)c.Attribute("Header")));
-            Assert.Equal("SOCD", PadMorph.Resources.Strings.Strings.Instance.Pad_Socd_FoldTitle);
+            Assert.Equal("Opposite Buttons (SOCD)", PadMorph.Resources.Strings.Strings.Instance.Pad_Socd_FoldTitle);
             Assert.Equal(new[] { "Pad_Socd_Card_Desc", "Pad_Kbm_Socd_Card_Desc" }.Select(k => "{Binding " + k + S),
                 cards.Take(2).Select(c => (string)c.Attribute("Description")));
             Assert.Equal(new[] { "Pad_Socd_FoldHint", "Pad_Kbm_Socd_FoldHint", "Pad_KeepAwake_FoldHint" }.Select(k => "{Binding " + k + S),

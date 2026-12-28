@@ -107,7 +107,7 @@ namespace PadMorph.Tests
         /// with its terminating zero.</summary>
         [Fact]
         public void TheClientName_EndsWithAZero()
-            => Assert.Equal("4F 52 47 42 00 00 00 00 32 00 00 00 09 00 00 00 50 61 64 46 6F 72 67 65 00",
+            => Assert.Equal("4F 52 47 42 00 00 00 00 32 00 00 00 09 00 00 00 50 61 64 4D 6F 72 70 68 00",
                 Hex(OpenRgbProtocol.ClientName("PadMorph")));
 
         [Fact]

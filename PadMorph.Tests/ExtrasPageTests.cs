@@ -657,7 +657,7 @@ namespace PadMorph.Tests
             int controllers = window.IndexOf("RebuildControllerSection();", extras, StringComparison.Ordinal);
             Assert.True(devices > 0 && extras > devices && controllers > extras);
             Assert.Contains("SetNavAutomationId(_navExtras, \"Extras\");", window);
-            Assert.Contains("private const int ControllerInsertIndex = 5;", window);
+            Assert.Contains("private const int ControllerInsertIndex = 6;", window);
             Assert.Contains("if (_navExtras != null) _navExtras.Content = Strings.Instance.Extras_Title;", window);
             Assert.DoesNotContain("ServicesSection", window);
         }

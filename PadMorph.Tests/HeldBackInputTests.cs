@@ -209,7 +209,7 @@ namespace PadMorph.Tests
             var data = new TheoryData<string, bool>();
             foreach (string kind in new[]
             {
-                "Direct", "", "Toggle", "RapidTrigger", "Unknown", "WindingStick", "AngleToAxisX", "AngleToAxisY",
+                "Direct", "", "Toggle", "RapidTrigger", "Turbo", "LongPress", "ShortPress", "DoublePress", "Unknown", "WindingStick", "AngleToAxisX", "AngleToAxisY",
                 "MotionLeanX", "MotionLeanAuxX", "MotionShake", "MotionShakeAux", "Incremental", "Ramped",
                 "InvertOnHold",
             })
@@ -256,7 +256,7 @@ namespace PadMorph.Tests
         public static TheoryData<string, string> KindsThatReadTheirInput()
         {
             var data = new TheoryData<string, string>();
-            string[] everyLane = { "Direct", null, "Toggle", "RapidTrigger", "Zzz" };
+            string[] everyLane = { "Direct", null, "Toggle", "RapidTrigger", "Turbo", "Zzz" };
             string[] notOnAStick =
             {
                 "WindingStick", "AngleToAxisX", "AngleToAxisY",

@@ -91,7 +91,8 @@ namespace PadMorph.Tests
             @"HKR,,DeviceInterfaceGUIDs,0x10000,""{B35924D6-3E16-4A9E-9782-5524A4B79BAC}""",
             @"",
             @"[Strings]",
-            @"ProviderName = ""PadMorph""",
+            // As Inf2Cat read it, before the rename: the hashes are of this text.
+            @"ProviderName = ""PadForge""",
             @"DeviceName    = ""DualShock 3 (WinUSB)""",
             @"NavDeviceName = ""Navigation Controller (WinUSB)""",
         };

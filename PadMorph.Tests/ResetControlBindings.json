@@ -156,6 +156,30 @@
     "Property": "ParamRapidTriggerDistance"
   },
   {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_StopRemappingOnCtrlAltDel_6101",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "StopRemappingOnCtrlAltDel"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamPressMs_Turbo",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamPressMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamPressMs_Hold",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamPressMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamPressMs_Double",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamPressMs"
+  },
+  {
     "File": "PadMorph.App/Views/PadPage.xaml",
     "Id": "Reset_MappingSourceItem_ParamRate_4305",
     "Owner": "PadMorph.ViewModels.MappingSourceItem",

@@ -377,6 +377,9 @@ namespace PadMorph.Tests
             Assert.Equal(new[]
                 {
                     ("IsRapidTriggerKind", "Pad_Mapping_RapidTrigger_Distance", "ParamRapidTriggerDistance", "Reset_MappingSourceItem_ParamRapidTriggerDistance_4316"),
+                    ("IsTurboKind", "Macro_RepeatInterval_Label", "ParamPressMs", "Reset_MappingSourceItem_ParamPressMs_Turbo"),
+                    ("IsHoldTimeKind", "Macro_TriggerHoldMs_Label", "ParamPressMs", "Reset_MappingSourceItem_ParamPressMs_Hold"),
+                    ("IsDoublePressKind", "Macro_TriggerDoublePressMs_Label", "ParamPressMs", "Reset_MappingSourceItem_ParamPressMs_Double"),
                     ("IsIncrementalKind", "Pad_Mapping_Rate", "ParamRate", "Reset_MappingSourceItem_ParamRate_4305"),
                     ("IsIncrementalKind", "Pad_Mapping_Sticky", "ParamSticky", "Reset_MappingSourceItem_ParamSticky_4308"),
                     ("IsIncrementalKind", "Pad_Mapping_Min", "ParamMin", "Reset_MappingSourceItem_ParamMin_4311"),

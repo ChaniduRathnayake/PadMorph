@@ -125,7 +125,7 @@ namespace PadMorph.Tests
                     if (SetsTheFlagByName.IsMatch(line)) writes.Add(name + ": " + line.Trim());
             }
             Assert.Equal(
-                new[] { "UpdateServiceOffLimits.cs: internal static void Set() => UpdateService.OffLimitsForTest = true;" },
+                new[] { "UpdateServiceOffLimits.cs: UpdateService.OffLimitsForTest = true;" },
                 writes);
         }
 

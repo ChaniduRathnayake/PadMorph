@@ -883,7 +883,7 @@ namespace PadMorph.Tests
             ["ParamStickDeadZoneInner"] = "randomized", ["ParamRate"] = "randomized", ["ParamMin"] = "randomized",
             ["ParamMax"] = "randomized", ["ParamModifier"] = "randomized", ["ParamUp"] = "randomized",
             ["ParamDown"] = "randomized", ["ParamAttackTime"] = "randomized", ["ParamReleaseTime"] = "randomized",
-            ["ParamReverseMultiplier"] = "randomized", ["ParamRapidTriggerDistance"] = "randomized",
+            ["ParamReverseMultiplier"] = "randomized", ["ParamRapidTriggerDistance"] = "randomized", ["ParamPressMs"] = "the press modes",
             ["NoInherit"] = "a layer's fallthrough: only Base rows on a pure slot",
             ["ParamUpDeviceGuid"] = "Incremental and Ramped keys", ["ParamDownDeviceGuid"] = "Incremental and Ramped keys",
             ["ParamSticky"] = "Incremental", ["ParamModifierDeviceGuid"] = "Incremental and Ramped keys",

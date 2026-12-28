@@ -49,7 +49,7 @@ namespace PadMorph.Tests
         {
             "BackgroundUiSuspended", "DisplayMirrorsSuspended", "FindProfileById", "IsPadMorphForeground",
             "NoteManualProfileSwitch", "NoteUiPassStart", "OnProfileSwitchRequired", "ShowProfileSwitchOverlay",
-            "ShowVCsToggleOverlay", "ToggleScreenOverlays", "ToggleTouchpadOverlay",
+            "SayMacrosStopped", "ShowVCsToggleOverlay", "ToggleMappingsOverlay", "ToggleScreenOverlays", "ToggleTouchpadOverlay",
         };
 
         private const string Wake = "wake", Live = "live", TickWrite = "tick write", Display = "display",
@@ -71,7 +71,10 @@ namespace PadMorph.Tests
             ["engine.PendingProfileSwitchId"] = (Wake, new[] { "InputManager.Step4b.EvaluateMacros.cs|PendingProfileSwitchIsManual = true;" }),
             ["engine.PendingProfileSwitchIsManual"] = (Wake, new[] { "InputManager.Step4b.EvaluateMacros.cs|PendingProfileSwitchIsManual = true;" }),
             ["engine.PendingToggleWindow"] = (Wake, new[] { "InputManager.Step4b.EvaluateMacros.cs|PendingToggleWindow = true;" }),
+            ["engine.PendingToggleMappings"] = (Wake, new[] { "InputManager.Step4b.EvaluateMacros.cs|PendingToggleMappings = true;" }),
             ["engine.PendingToggleVCsDisabled"] = (Wake, new[] { "InputManager.Step4b.EvaluateMacros.cs|PendingToggleVCsDisabled = true;" }),
+            ["engine.PendingMacroStopNotice"] = (Wake, new[] { "InputManager.MacroStop.cs|PendingMacroStopNotice = true;" }),
+            ["engine.MacrosStopped"] = (Wake, new[] { "InputManager.MacroStop.cs|PendingMacroStopNotice = true;" }),
             ["engine.PendingProblemRecording"] = (Wake, new[] { "InputManager.Recording.cs|Interlocked.Or(ref PendingProblemRecording, PendingRecordingSave);", "InputManager.Recording.cs|Interlocked.Or(ref PendingProblemRecording, PendingRecordingToggle);" }),
             ["engine.ActiveMenuOverlay"] = (Wake, new[] { "InputManager.MenuRuntime.cs|StampMs = nowMs,\n                };" }),
             ["engine.OnScreenKeyboardView"] = (Wake, new[] { "InputManager.OnScreenKeyboard.cs|_oskPublishedMs = now;" }),

@@ -253,6 +253,7 @@ namespace PadMorph.Tests
             SearchPage.Profiles => "Profiles",
             SearchPage.Home => "Home",
             SearchPage.About => "About",
+            SearchPage.Tester => "Tester",
             SearchPage.Window => "The window",
             _ => "Dialogs",
         };

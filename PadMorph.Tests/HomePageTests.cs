@@ -1506,6 +1506,7 @@ namespace PadMorph.Tests
             {
                 "NavView.MenuItems.Add(_navHome);",
                 "NavView.MenuItems.Add(_navDevices);",
+                "NavView.MenuItems.Add(_navTester);",
                 "NavView.MenuItems.Add(_navProfiles);",
                 "NavView.MenuItems.Add(_navExtras);",
                 "NavView.MenuItems.Add(_navControllersLabel);",
@@ -1516,8 +1517,8 @@ namespace PadMorph.Tests
                 last = at;
             }
             Assert.True(code.IndexOf("RebuildControllerSection();", last, StringComparison.Ordinal) > last);
-            // Five entries stay through a rebuild of the slots.
-            At(code, "private const int ControllerInsertIndex = 5;");
+            // Six entries stay through a rebuild of the slots.
+            At(code, "private const int ControllerInsertIndex = 6;");
             At(code, "while (NavView.MenuItems.Count > ControllerInsertIndex)");
             At(code, "Content = Strings.Instance.Home_Title,");
             At(code, "if (_navHome != null) _navHome.Content = Strings.Instance.Home_Title;");

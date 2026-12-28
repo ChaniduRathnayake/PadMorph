@@ -819,6 +819,10 @@ namespace PadMorph.Tests
             var mouse = Row("Mouse", "Mouse", @"\\?\HID#VID_046D&PID_C08B&MI_00#8&4&0&0000", true, 0x046D, 0xC08B);
             Assert.Contains(nameof(DeviceRowViewModel.MouseDpi), DevicesViewModel.SettingsCardResets(mouse));
             covered.Add(nameof(DeviceRowViewModel.MouseDpi));
+            // And Mute Mouse Movement, beside the block of its input.
+            mouse.IsHidHideAvailable = true;
+            Assert.Contains(nameof(DeviceRowViewModel.MuteMouseMovement), DevicesViewModel.SettingsCardResets(mouse));
+            covered.Add(nameof(DeviceRowViewModel.MuteMouseMovement));
 
             var page = Page();
             var inCard = Named(page, "SettingsCard").Descendants().Where(e => e.Name.LocalName == "SettingResetButton")
@@ -1006,6 +1010,7 @@ namespace PadMorph.Tests
                 ["Reset_DeviceRowViewModel_BlissBoxNativeArrows_1005"] = "BlissBoxNativeArrows",
                 ["Reset_DeviceRowViewModel_HidHideEnabled_1024"] = "HidHideEnabled",
                 ["Reset_DeviceRowViewModel_ConsumeInputEnabled_1054"] = "ConsumeInputEnabled",
+                ["Reset_DeviceRowViewModel_MuteMouseMovement_6102"] = "MuteMouseMovement",
                 ["Reset_DeviceRowViewModel_MouseDpi"] = "MouseDpi",
                 ["Reset_DeviceRowViewModel_IdleDisconnectMinutes_1094"] = "IdleDisconnectMinutes",
                 ["Reset_DeviceRowViewModel_QuickChargeEnabled_1108"] = "QuickChargeEnabled",

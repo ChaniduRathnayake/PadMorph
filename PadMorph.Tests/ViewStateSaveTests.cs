@@ -92,7 +92,7 @@ namespace PadMorph.Tests
             Assert.Contains("CardFoldState.Changed += (_, _) => _settingsService.MarkViewStateDirty();", window);
 
             string service = ExtrasPageTests.RepoText("PadMorph.App", "Services", "SettingsService.cs");
-            Assert.Matches(@"_announceSave = !_onlyViewStateIsDirty;\s*try \{ Save\(\); \}\s*finally \{ _announceSave = true; \}", service);
+            Assert.Matches(@"_announceSave = false;\s*try \{ Save\(\); \}\s*finally \{ _announceSave = true; \}", service);
             Assert.Matches(@"if \(_announceSave\)\s*_mainVm\.StatusText = string\.Format\(Strings\.Instance\.Status_SettingsSaved_Format, Path\.GetFileName\(filePath\)\);", service);
             Assert.Matches(@"_onlyViewStateIsDirty = viewState && \(!IsDirty \|\| _onlyViewStateIsDirty\);", service);
         }

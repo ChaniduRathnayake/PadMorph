@@ -92,7 +92,7 @@ namespace PadMorph.Tests
             (typeof(MacroSetGyroEngagedMode), "Toggle:free On:free Off:free"),
             (typeof(ProblemRecordingMode), "Toggle:free Mark:free SaveLastMinute:free"),
             (typeof(PadMorph.Services.TouchController.TouchControllerPadStep), "Named:free Next:free Previous:free"),
-            (typeof(SwitchProfileMode), "Specific:free Next:free Previous:free ToggleWindow:free ToggleVCsDisabled:free"),
+            (typeof(SwitchProfileMode), "Specific:free Next:free Previous:free ToggleWindow:free ToggleVCsDisabled:free StopAllMacros:free ShowMappings:free"),
             (typeof(AxisTriggerDirection), "Positive:free Negative:free"),
             (typeof(KeyboardOpenPress),
                 "Press:free Hold:timed DoublePress:free Release:free WhileHeld:free ShortPress:free TriplePress:free SinglePress:timed"),

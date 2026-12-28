@@ -406,13 +406,16 @@ namespace PadMorph.Tests
             Assert.Equal("FormulaEditor", Name(whenRows[6]));
             Assert.Contains("Macro_AlwaysDesc", whenRows[7].ToString());
 
-            // Do: the head, the actions, and Add Action. The picked action's
+            // Do: the head, the actions, Add Action beside Record Actions, and
+            // what to do while it records. The picked action's
             // fields stand in its own step.
             var doRows = Assert.Single(act.Elements()).Elements().ToList();
-            Assert.Equal(3, doRows.Count);
+            Assert.Equal(4, doRows.Count);
             Assert.Equal("{Binding Macro_Do_Header" + S, (string)doRows[0].Attribute("Text"));
             Assert.Equal("ActionsList", Name(doRows[1]));
-            Assert.Equal("{Binding AddActionCommand}", (string)doRows[2].Attribute("Command"));
+            Assert.Equal(new[] { "{Binding AddActionCommand}", "{Binding RecordStepsCommand}" },
+                doRows[2].Elements().Take(2).Select(b => (string)b.Attribute("Command")));
+            Assert.Contains("IsRecordingSteps", (string)doRows[3].Attribute("Visibility"));
 
             // More: the layer, the rest of the combination under the
             // combination's rule, and Repeat under its own.
@@ -1252,14 +1255,19 @@ namespace PadMorph.Tests
             Assert.Equal("{StaticResource QuietResetButton}", (string)buttonLook.Attribute("BasedOn"));
             Assert.Equal("False", SetterOf(buttonLook, "IsTabStop"));
 
-            // Under the steps: Add Action alone, as on the board.
-            var add = Assert.Single(list.ElementsAfterSelf());
+            // Under the steps: Add Action, as on the board, then Record
+            // Actions in the same look and how long it has recorded.
+            var line = list.ElementsAfterSelf().First();
+            Assert.Equal("-14,2,0,0", (string)line.Attribute("Margin"));
+            Assert.Equal(new[] { "Button", "Button", "TextBlock" }, line.Elements().Select(e => e.Name.LocalName));
+            var add = line.Elements().First();
+            var record = line.Elements().ElementAt(1);
+            Assert.Equal((string)add.Attribute("Style"), (string)record.Attribute("Style"));
+            Assert.Equal("{Binding RecordStepsButtonText, TargetNullValue=''}", (string)record.Attribute("AutomationProperties.Name"));
             Assert.Equal("{Binding AddActionCommand}", (string)add.Attribute("Command"));
             Assert.Equal("{StaticResource QuietTextButton}", (string)add.Attribute("Style"));
             Assert.Null(add.Attribute("Padding"));
             Assert.Null(add.Attribute("Foreground"));
-            Assert.Equal("-14,2,0,0", (string)add.Attribute("Margin"));
-            Assert.Equal("Left", (string)add.Attribute("HorizontalAlignment"));
             Assert.Equal("{Binding Macro_AddAction" + S, (string)add.Attribute("AutomationProperties.Name"));
             Assert.Equal(new[] { "Path", "TextBlock" }, Assert.Single(add.Elements()).Elements().Select(e => e.Name.LocalName));
             Assert.Equal("{Binding Macro_AddAction" + S, (string)add.Descendants().Single(e => e.Name.LocalName == "TextBlock").Attribute("Text"));

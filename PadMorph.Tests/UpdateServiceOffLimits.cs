@@ -26,7 +26,13 @@ namespace PadMorph.Tests
     {
 #pragma warning disable CA2255 // Only the test host loads this assembly.
         [ModuleInitializer]
-        internal static void Set() => UpdateService.OffLimitsForTest = true;
+        internal static void Set()
+        {
+            UpdateService.OffLimitsForTest = true;
+            // PadMorph ships with updates off. The update tests run the real
+            // logic, and UpdatesOffTests turns this off for its own.
+            UpdateService.UpdatesAvailable = true;
+        }
 #pragma warning restore CA2255
     }
 }

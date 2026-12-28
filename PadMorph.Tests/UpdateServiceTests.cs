@@ -48,10 +48,10 @@ public class UpdateServiceTests
          "assets":[
           {"name":"PadMorph-arm64.zip","size":283002879,
            "digest":"sha256:7b7adf4fe9a8dbd895c527406b66d972a4d2e4550da4e667efadfb418b494531",
-           "browser_download_url":"https://github.com/hifihedgehog/PadForge/releases/download/latest-v4-dev/PadMorph-arm64.zip"},
+           "browser_download_url":"https://github.com/hifihedgehog/PadForge/releases/download/latest-v4-dev/PadForge-arm64.zip"},
           {"name":"PadMorph.zip","size":303209889,
            "digest":"sha256:72a6b70cd01653600f8e16315d71dd42a86bfd73bdeea89c70e7a9b4221dcbc6",
-           "browser_download_url":"https://github.com/hifihedgehog/PadForge/releases/download/latest-v4-dev/PadMorph.zip"}]}
+           "browser_download_url":"https://github.com/hifihedgehog/PadForge/releases/download/latest-v4-dev/PadForge.zip"}]}
         """;
 
     private static GitHubRelease Parse(string json) => JsonSerializer.Deserialize<GitHubRelease>(json);
@@ -88,6 +88,18 @@ public class UpdateServiceTests
         Assert.Null(offer.Commit);
         Assert.False(offer.SameVersionReplacement);
         Assert.Equal("https://github.com/hifihedgehog/PadForge/releases/tag/v4.5.2", offer.ReleasePageUrl);
+    }
+
+    /// <summary>PadForge, which PadMorph is built from, names its zips the
+    /// same way but for the name. None of them may replace PadMorph.</summary>
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public void AZipOfPadForgeIsNeverPicked(bool arm64)
+    {
+        string arch = arm64 ? "arm64" : "x64";
+        Assert.Null(UpdateService.SelectAsset(new[] { new GitHubAsset { Name = $"PadForge-v9.0.0-win-{arch}.zip" } }, arm64));
+        Assert.NotNull(UpdateService.SelectAsset(new[] { new GitHubAsset { Name = $"PadMorph-v9.0.0-win-{arch}.zip" } }, arm64));
     }
 
     [Theory]

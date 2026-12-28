@@ -37,7 +37,7 @@ namespace PadMorph.Tests
                 .Select(Path.GetFileNameWithoutExtension)
                 .Concat(new[] { "AutomationRequestCard", "AddControllerView", "SearchPanel", "RecordingReviewView" })
                 .OrderBy(n => n, StringComparer.Ordinal).ToList();
-            Assert.Equal(expected.Concat(new[] { "AboutPage", "HomePage", "MainWindow" }).OrderBy(n => n, StringComparer.Ordinal),
+            Assert.Equal(expected.Concat(new[] { "AboutPage", "HomePage", "MainWindow", "TesterPage" }).OrderBy(n => n, StringComparer.Ordinal),
                 sources.Keys.OrderBy(n => n, StringComparer.Ordinal));
             foreach (string name in expected)
                 Assert.Single(Dialogs.Value, e => e.Kind == SearchKind.Dialog && e.Dialog == name);
@@ -257,7 +257,7 @@ namespace PadMorph.Tests
         public void TheNewKindsAndPages_AreAppended()
         {
             Assert.Equal(new[] { "Setting", "Card", "Action", "Extra", "Section", "Part", "Dialog", "MenuItem" }, Enum.GetNames<SearchKind>());
-            Assert.Equal(new[] { "Pad", "Settings", "Extras", "Devices", "Profiles", "Dialog", "Window", "Home", "About" }, Enum.GetNames<SearchPage>());
+            Assert.Equal(new[] { "Pad", "Settings", "Extras", "Devices", "Profiles", "Dialog", "Window", "Home", "About", "Tester" }, Enum.GetNames<SearchPage>());
             Assert.Equal(new[] { "Pages", "Controllers", "Devices", "Profiles", "Settings", "Actions", "Docs", "Dialogs", "Macros", "Plugins" }, Enum.GetNames<SearchGroup>());
         }
 

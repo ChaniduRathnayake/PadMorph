@@ -1087,7 +1087,7 @@ namespace PadMorph.Tests
             var displayOnly = new[]
             {
                 "AxisDisplayItem", "AnalogKeyDisplayItem", "RumbleAudioVoiceItem",
-                "KeyboardKeyItem",
+                "KeyboardKeyItem", "ButtonItem",
             };
             var plain = typeof(ViewModelBase).Assembly.GetTypes()
                 .Where(t => typeof(CommunityToolkit.Mvvm.ComponentModel.ObservableObject).IsAssignableFrom(t)
