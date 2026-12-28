@@ -13,7 +13,7 @@
 # time such as 18:57:09.874). A screenshot is not a log. A report without one
 # is labeled missing-logs, answered with how to capture a log, closed as not planned,
 # locked, saved as one Markdown file in the private repository
-# PadForge-discussion-archive, and then deleted with ISSUE_BOT_TOKEN, the
+# PadMorph-discussion-archive, and then deleted with ISSUE_BOT_TOKEN, the
 # owner's token, as the discussion pause does. A report that could not be saved
 # is not deleted.
 #
@@ -42,7 +42,7 @@ jobs:
       EVENT_ACTION: ${{ github.event.action }}
       EVENT_SENDER: ${{ github.event.sender.login }}
       REPO: ${{ github.repository }}
-      ARCHIVE: ${{ github.repository_owner }}/PadForge-discussion-archive
+      ARCHIVE: ${{ github.repository_owner }}/PadMorph-discussion-archive
     steps:
       - name: Skip what the gate does not judge
         id: skip
@@ -96,14 +96,14 @@ jobs:
 
           To capture one:
 
-          1. In PadForge, open **Settings** and find the **Diagnostics** card.
+          1. In PadMorph, open **Settings** and find the **Diagnostics** card.
           2. On the **Record a Problem** row, click **Start Recording**.
           3. Make the problem happen.
-          4. Click **Stop Recording**. PadForge opens the recording for you to review, part by part.
+          4. Click **Stop Recording**. PadMorph opens the recording for you to review, part by part.
           5. Click **Save…** and pick where it goes.
-          6. File a new report and drag that file, `PadForge-recording-(date).zip`, into its **Log files** box as it is. If PadForge crashed, add `crash.log` from PadForge's own folder.
+          6. File a new report and drag that file, `PadMorph-recording-(date).zip`, into its **Log files** box as it is. If PadMorph crashed, add `crash.log` from PadMorph's own folder.
 
-          For a problem you cannot make happen on demand, turn on **Keep the Last 60 Seconds** under the Diagnostics card's **More**. When the problem comes, click **Save the Last 60 Seconds**, then **Save…** in the review. **Save a Snapshot** takes PadForge, Windows, your devices and settings as they are now and opens them in the same review.
+          For a problem you cannot make happen on demand, turn on **Keep the Last 60 Seconds** under the Diagnostics card's **More**. When the problem comes, click **Save the Last 60 Seconds**, then **Save…** in the review. **Save a Snapshot** takes PadMorph, Windows, your devices and settings as they are now and opens them in the same review.
 
           Details are in the [Logs and diagnostics](https://padforge.org/docs/troubleshooting/#logs-and-diagnostics) section of the docs.
           EOF

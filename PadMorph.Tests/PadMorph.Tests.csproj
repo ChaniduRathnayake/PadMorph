@@ -1,0 +1,78 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Matches PadMorph.App's TFM (the more specific of App/Engine) so both the
+         Windows-targeted engine assembly and the WPF app assembly can be referenced
+         directly. The macro QOL tests (#112) exercise App-layer DTO round-trips and
+         the device-rewrite logic, which live in PadMorph.App. -->
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Jint" Version="4.17.0" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PadMorph.Engine\PadMorph.Engine.csproj" />
+    <ProjectReference Include="..\PadMorph.App\PadMorph.App.csproj" />
+    <ProjectReference Include="..\PadMorph.NativeChecks\PadMorph.NativeChecks.csproj" ReferenceOutputAssembly="false" />
+    <!-- The plugin helper (#597): the kit's C# plugin built as a console
+         program, and the program the plugin launcher's real start runs. It
+         is copied into PluginProbe beside the tests, the one folder the
+         launcher's fence lets it start from. -->
+    <ProjectReference Include="..\PadMorph.PluginProbe\PadMorph.PluginProbe.csproj" ReferenceOutputAssembly="false"
+                      OutputItemType="PluginProbeBuilt" Private="false" />
+    <!-- Same pre-built SDK DLL the App references. Reference items don't
+         flow transitively, and the FFB LFE-lane tests construct
+         HMaestroFfbDecoder, whose ctor parameter is the SDK's
+         HMController type. -->
+    <Reference Include="HIDMaestro.Core">
+      <HintPath>..\PadMorph.App\Resources\HIDMaestro\HIDMaestro.Core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <None Update="TestData\GyroTiltReference.csv" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="TestData\Sbc\*" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="TestData\Recordings\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- MSBuild copies a referenced project's satellite assemblies only for the
+       culture names it knows, and it does not know chk, tzo, nv, ksw, hyw, kos,
+       sto, cuk or apw. Every translation the app builds is copied here, so the
+       tests read each one as the app does (#505). -->
+  <Target Name="CopyEveryAppSatellite" AfterTargets="CopyFilesToOutputDirectory">
+    <ItemGroup>
+      <_PadMorphAppAssembly Include="@(ReferencePath)" Condition="'%(Filename)%(Extension)' == 'PadMorph.dll'" />
+    </ItemGroup>
+    <PropertyGroup>
+      <_PadMorphAppDirectory>@(_PadMorphAppAssembly->'%(RootDir)%(Directory)')</_PadMorphAppDirectory>
+    </PropertyGroup>
+    <ItemGroup>
+      <_PadMorphAppSatellite Include="$(_PadMorphAppDirectory)**\PadMorph.resources.dll" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_PadMorphAppSatellite)"
+          DestinationFiles="@(_PadMorphAppSatellite->'$(OutDir)%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+  </Target>
+
+  <Target Name="CopyPluginProbe" AfterTargets="CopyFilesToOutputDirectory">
+    <PropertyGroup>
+      <_PluginProbeDirectory>@(PluginProbeBuilt->'%(RootDir)%(Directory)')</_PluginProbeDirectory>
+    </PropertyGroup>
+    <ItemGroup>
+      <_PluginProbeFile Include="$(_PluginProbeDirectory)PadMorph.PluginProbe.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_PluginProbeFile)" DestinationFolder="$(OutDir)PluginProbe\" SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

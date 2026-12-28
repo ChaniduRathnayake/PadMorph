@@ -111,7 +111,7 @@ jobs:
           cat > "$COMMENT_FILE" <<'EOF'
           Thanks for filing.
 
-          This bug report does not include a link to a Discussion thread. The PadForge issue tracker accepts bug reports only after the question has been raised in [Discussions](https://github.com/hifihedgehog/PadForge/discussions) and either went unanswered or was confirmed as a bug.
+          This bug report does not include a link to a Discussion thread. The PadMorph issue tracker accepts bug reports only after the question has been raised in [Discussions](https://github.com/hifihedgehog/PadForge/discussions) and either went unanswered or was confirmed as a bug.
 
           Most reports that look like bugs at first turn out to be setup-order or configuration issues. The Discussion step catches those without filling the tracker.
 

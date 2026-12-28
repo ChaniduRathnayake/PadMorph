@@ -384,11 +384,11 @@ P0
 p4io-mdxfdrv
 p4ken
 P5
-PadForge
-PadForge.App
-PadForge.Control
-PadForge.exe
-PadForge.xml
+PadMorph
+PadMorph.App
+PadMorph.Control
+PadMorph.exe
+PadMorph.xml
 PashOK7
 Paul Strack
 PC/SC

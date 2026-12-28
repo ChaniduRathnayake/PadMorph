@@ -1,8 +1,8 @@
 using HIDMaestro;
-using PadForge.Engine;
-using PadForge.Models2D;
+using PadMorph.Engine;
+using PadMorph.Models2D;
 
-namespace PadForge.Tools.OutputFamilyProbe
+namespace PadMorph.Tools.OutputFamilyProbe
 {
     /// <summary>The one state every family submits, and its neutral twin.
     ///
@@ -33,7 +33,7 @@ namespace PadForge.Tools.OutputFamilyProbe
             if (neutral) return default;
             return new Gamepad
             {
-                Buttons = PadForge.Engine.Gamepad.A,
+                Buttons = PadMorph.Engine.Gamepad.A,
                 ThumbLX = 32767,
                 ThumbLY = 16384,
                 ThumbRX = -8192,

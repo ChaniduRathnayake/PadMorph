@@ -1,6 +1,6 @@
-"""Builds the ten starter themes inside PadForge (#591).
+"""Builds the ten starter themes inside PadMorph (#591).
 
-Each starter is a theme file, PadForge.App/Resources/Themes/<slug>.pftheme: a zip that holds
+Each starter is a theme file, PadMorph.App/Resources/Themes/<slug>.pftheme: a zip that holds
 theme.json and picture.png, the same file Settings' Save a Copy writes and Add Theme lists.
 
 usage:
@@ -19,7 +19,7 @@ import sys
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, 'PadForge.App', 'Resources', 'Themes')
+OUT = os.path.join(ROOT, 'PadMorph.App', 'Resources', 'Themes')
 
 # slug, name, look, base, background, accent, secondary, attention, tile, credits
 # tile: where the gallery tile's window into the picture starts, as a share of its width.
@@ -66,7 +66,7 @@ def manifest(name, look, base, background, accent, secondary, attention, tile, c
     data = {
         'name': name,
         'look': look,
-        'author': 'PadForge',
+        'author': 'PadMorph',
         'base': base,
         'colors': {'background': background, 'accent': accent, 'secondary': secondary, 'attention': attention},
         'picture': PICTURE,

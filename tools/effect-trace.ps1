@@ -24,7 +24,7 @@
 #                                           Either the effect is latched in
 #                                           the pad's firmware (expected: DS5
 #                                           trigger state persists until
-#                                           overwritten), or PadForge's own
+#                                           overwritten), or PadMorph's own
 #                                           30 Hz effect pass is the writer.
 #   no lines at all                         the dispatcher never started, so
 #                                           this slot is not passthrough at all.
@@ -33,31 +33,31 @@
 # the trace to -Log.
 
 param(
-    [string]$Exe = 'C:\PadForge\PadForge.exe',
-    [string]$Log = "C:\tmp\padforge-effects-$(Get-Date -Format yyyyMMdd-HHmmss).log"
+    [string]$Exe = 'C:\PadMorph\PadMorph.exe',
+    [string]$Log = "C:\tmp\padmorph-effects-$(Get-Date -Format yyyyMMdd-HHmmss).log"
 )
 
 $ErrorActionPreference = 'Stop'
-if (-not (Test-Path $Exe)) { throw "PadForge not found at $Exe" }
+if (-not (Test-Path $Exe)) { throw "PadMorph not found at $Exe" }
 $dir = Split-Path $Log
 if (-not (Test-Path $dir)) { New-Item -ItemType Directory -Force -Path $dir | Out-Null }
 
-Write-Host "Stopping any running PadForge..."
+Write-Host "Stopping any running PadMorph..."
 $n = 0
-while ((Get-Process PadForge -ErrorAction SilentlyContinue) -and $n -lt 20) {
-    taskkill /F /IM PadForge.exe 2>$null | Out-Null
+while ((Get-Process PadMorph -ErrorAction SilentlyContinue) -and $n -lt 20) {
+    taskkill /F /IM PadMorph.exe 2>$null | Out-Null
     Start-Sleep -Milliseconds 400
     $n++
 }
 
-# PadForge with rights takes PADFORGE_DIAG only when it names diag.log
+# PadMorph with rights takes PADMORPH_DIAG only when it names diag.log
 # directly in its own folder (SdlDiagLog.MirrorPathWithRights), so the mirror is
 # diag.log beside the exe, and -Log is its copy, made when the tail stops.
 # The elevated shell deletes the last run's mirror, which only an
-# administrator may do in PadForge's folder, and this script waits for it.
+# administrator may do in PadMorph's folder, and this script waits for it.
 $mirror = Join-Path (Split-Path -Parent $Exe) 'diag.log'
 Write-Host "Log: $Log (copied from $mirror when the trace stops)"
-$cmd = "Remove-Item -LiteralPath '$mirror' -Force -ErrorAction SilentlyContinue; `$env:PADFORGE_DIAG = '$mirror'; Start-Process '$Exe'"
+$cmd = "Remove-Item -LiteralPath '$mirror' -Force -ErrorAction SilentlyContinue; `$env:PADMORPH_DIAG = '$mirror'; Start-Process '$Exe'"
 $elevated = Start-Process powershell -Verb RunAs -PassThru -ArgumentList '-NoProfile', '-WindowStyle', 'Hidden', '-Command', $cmd
 $elevated.WaitForExit()
 
@@ -80,7 +80,7 @@ Write-Host ""
 $deadline = (Get-Date).AddSeconds(60)
 while (-not (Test-Path $mirror) -and (Get-Date) -lt $deadline) { Start-Sleep -Milliseconds 500 }
 if (-not (Test-Path $mirror)) {
-    Write-Warning "No log file appeared. PadForge may not have started, or the elevation prompt was declined."
+    Write-Warning "No log file appeared. PadMorph may not have started, or the elevation prompt was declined."
     return
 }
 try { Get-Content $mirror -Wait -Tail 0 | Where-Object { $_ -match 'DS5EFFECT|BTAUDIO' } }

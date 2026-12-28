@@ -2,9 +2,9 @@ using System.Globalization;
 using System.Text;
 using HIDMaestro;
 using HIDMaestro.Internal;
-using PadForge.Engine;
+using PadMorph.Engine;
 
-namespace PadForge.Tools.OutputFamilyProbe
+namespace PadMorph.Tools.OutputFamilyProbe
 {
     /// <summary>The outcome of one comparison: whether the report carries the
     /// known state, the fields it compared, and the first field that did not
@@ -20,7 +20,7 @@ namespace PadForge.Tools.OutputFamilyProbe
     /// <summary>Compares what Windows delivered with the known state
     /// (<see cref="KnownState"/>). Every offset comes from the consumer's
     /// side or from HIDMaestro's own definition of the report, never from a
-    /// PadForge packer, so the self-check can catch a packer and the probe
+    /// PadMorph packer, so the self-check can catch a packer and the probe
     /// disagreeing.</summary>
     internal static class Expect
     {
@@ -448,7 +448,7 @@ namespace PadForge.Tools.OutputFamilyProbe
             return b.Done("nothing");
         }
 
-        /// <summary>The report of a descriptor PadForge built for an Extended
+        /// <summary>The report of a descriptor PadMorph built for an Extended
         /// slot (Step 5's CreateHMaestroController, its HidDescriptorBuilder
         /// block): one
         /// AddStick per stick, two 16-bit unsigned axes, then one 16-bit axis
@@ -501,7 +501,7 @@ namespace PadForge.Tools.OutputFamilyProbe
 
         /// <summary>The report through Windows' own HID parser on the
         /// virtual device's preparsed data: the profile's stick and trigger
-        /// usages (HMProfile.Sticks and Triggers, the keys PadForge writes,
+        /// usages (HMProfile.Sticks and Triggers, the keys PadMorph writes,
         /// the axis keys HMaestroVirtualController's constructor caches and
         /// BuildRawHidState writes) and its button
         /// usages (by the layout's face roles on a fixed-layout slot, else

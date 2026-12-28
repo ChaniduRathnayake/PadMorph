@@ -2,7 +2,7 @@ using System.Diagnostics;
 using Microsoft.Win32;
 using Microsoft.Win32.SafeHandles;
 
-namespace PadForge.Tools.OutputFamilyProbe
+namespace PadMorph.Tools.OutputFamilyProbe
 {
     /// <summary>The host start a Switch 2 Pro Controller waits for. The
     /// composite persona, as the pad itself on USB, sends no input report

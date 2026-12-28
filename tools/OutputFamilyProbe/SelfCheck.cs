@@ -2,14 +2,14 @@ using System.Reflection;
 using System.Runtime.InteropServices;
 using HIDMaestro;
 using HIDMaestro.Internal;
-using PadForge.Common.Input;
-using PadForge.Engine;
+using PadMorph.Common.Input;
+using PadMorph.Engine;
 
-namespace PadForge.Tools.OutputFamilyProbe
+namespace PadMorph.Tools.OutputFamilyProbe
 {
     /// <summary>Records what a controller hands HIDMaestro, in place of the
     /// SDK controller (HMaestroVirtualController.SubmitTargetSeam, the seam
-    /// PadForge's own tests record frames through).</summary>
+    /// PadMorph's own tests record frames through).</summary>
     internal sealed class Recorder : IHMaestroSubmitTarget
     {
         public readonly object Lock = new();
@@ -45,7 +45,7 @@ namespace PadForge.Tools.OutputFamilyProbe
         public void Dispose() { }
     }
 
-    /// <summary>Every family's comparison run on what PadForge's own code
+    /// <summary>Every family's comparison run on what PadMorph's own code
     /// makes for the known state, with no device: the same Submitter pass the
     /// run with rights makes, into a controller whose frames go to a
     /// recorder. A frame is turned into the bytes Windows hands a reader (the
@@ -70,8 +70,8 @@ namespace PadForge.Tools.OutputFamilyProbe
                 log($"{(ok ? "PASS" : "FAIL")} {name}: {text}");
             }
 
-            string missing = PadForgePath.Resolve();
-            Line("PadForge members reached by name", missing == null, missing == null ? "CreateVirtualController, CaptureExtendedBuild, DisposeHMaestroContextOnShutdown(IReadOnlyList<Task>), HMaestroVirtualController._profile" : "missing " + missing);
+            string missing = PadMorphPath.Resolve();
+            Line("PadMorph members reached by name", missing == null, missing == null ? "CreateVirtualController, CaptureExtendedBuild, DisposeHMaestroContextOnShutdown(IReadOnlyList<Task>), HMaestroVirtualController._profile" : "missing " + missing);
             string sdk = ResolveSdk();
             Line("HIDMaestro members reached by name", sdk == null, sdk ?? "VendorBlobCodec.EncodeInput, HMController.ResolveCanonicalAxis, HMController.ResolveTrigger");
 
@@ -81,7 +81,7 @@ namespace PadForge.Tools.OutputFamilyProbe
             (swapped.Gamepad.sThumbLX, swapped.Gamepad.sThumbLY) = (swapped.Gamepad.sThumbLY, swapped.Gamepad.sThumbLX);
             Line("xinput comparison, X and Y swapped", !Expect.XInput(in swapped).Pass, Expect.XInput(in swapped).ToString());
             // The read goes through the copy a game loads, never through the
-            // OpenXInput fork PadForge.App puts beside the probe, which skips
+            // OpenXInput fork PadMorph.App puts beside the probe, which skips
             // HIDMaestro's controllers.
             string xinputRead = Native.ModulePath(Native.XInputModule);
             bool fromSystem = string.Equals(System.IO.Path.GetDirectoryName(xinputRead), Environment.SystemDirectory, StringComparison.OrdinalIgnoreCase);
@@ -191,7 +191,7 @@ namespace PadForge.Tools.OutputFamilyProbe
         }
 
         /// <summary>The six values HMController.SubmitState resolves before it
-        /// encodes, as PadForge.Tests Switch2ProCompositeTests.Resolved reads
+        /// encodes, as PadMorph.Tests Switch2ProCompositeTests.Resolved reads
         /// them: each declared stick axis, 0.5 when the state has none, and the
         /// two triggers through ResolveTrigger on ResolveCanonicalAxis.</summary>
         private static float[] Resolved(HMProfile p, in HMGamepadState s)

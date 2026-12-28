@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
-  <!-- Creates one virtual controller of each family through PadForge's own
+  <!-- Creates one virtual controller of each family through PadMorph's own
        code path, submits a known state the way the poll loop does, and reads
        what Windows delivers. Run it with administrator rights only when that
        is the point: see Program.cs for the guards. Not part of the solution,
@@ -13,11 +13,11 @@
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <PlatformTarget>x64</PlatformTarget>
     <SelfContained>false</SelfContained>
-    <!-- PadForge.App publishes self-contained, and the probe loads its
-         assembly as a library on the shared runtime, as PadForge.Tests
+    <!-- PadMorph.App publishes self-contained, and the probe loads its
+         assembly as a library on the shared runtime, as PadMorph.Tests
          does. -->
     <ValidateExecutableReferencesMatchSelfContained>false</ValidateExecutableReferencesMatchSelfContained>
-    <!-- PadForge.App is a WPF program, so the probe runs on the desktop
+    <!-- PadMorph.App is a WPF program, so the probe runs on the desktop
          runtime it was built for. -->
     <UseWPF>true</UseWPF>
     <UseWindowsForms>true</UseWindowsForms>
@@ -25,18 +25,18 @@
     <Nullable>disable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <LangVersion>latest</LangVersion>
-    <RootNamespace>PadForge.Tools.OutputFamilyProbe</RootNamespace>
+    <RootNamespace>PadMorph.Tools.OutputFamilyProbe</RootNamespace>
     <AssemblyName>OutputFamilyProbe</AssemblyName>
     <NoWarn>$(NoWarn);CA1416;WFO0003</NoWarn>
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\PadForge.Engine\PadForge.Engine.csproj" />
-    <ProjectReference Include="..\..\PadForge.App\PadForge.App.csproj" />
+    <ProjectReference Include="..\..\PadMorph.Engine\PadMorph.Engine.csproj" />
+    <ProjectReference Include="..\..\PadMorph.App\PadMorph.App.csproj" />
     <!-- The pre-built SDK DLL the App references. Reference items do not
-         flow through a project reference, as PadForge.Tests.csproj notes. -->
+         flow through a project reference, as PadMorph.Tests.csproj notes. -->
     <Reference Include="HIDMaestro.Core">
-      <HintPath>..\..\PadForge.App\Resources\HIDMaestro\HIDMaestro.Core.dll</HintPath>
+      <HintPath>..\..\PadMorph.App\Resources\HIDMaestro\HIDMaestro.Core.dll</HintPath>
     </Reference>
   </ItemGroup>
 

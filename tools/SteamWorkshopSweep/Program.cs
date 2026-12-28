@@ -1,12 +1,12 @@
 using System.Globalization;
 using System.Security.Cryptography;
 using System.Text;
-using PadForge.SteamWorkshop;
-using PadForge.SteamWorkshop.Api;
-using PadForge.SteamWorkshop.Model;
-using PadForge.SteamWorkshop.Tests;
-using PadForge.SteamWorkshop.Translation;
-using PadForge.SteamWorkshop.Vdf;
+using PadMorph.SteamWorkshop;
+using PadMorph.SteamWorkshop.Api;
+using PadMorph.SteamWorkshop.Model;
+using PadMorph.SteamWorkshop.Tests;
+using PadMorph.SteamWorkshop.Translation;
+using PadMorph.SteamWorkshop.Vdf;
 using SteamKit2;
 
 // Mass wild-corpus sweep for the Workshop config translator (#9 follow-up).

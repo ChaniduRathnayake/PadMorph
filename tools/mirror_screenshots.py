@@ -22,10 +22,10 @@ import sys
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PADFORGE = os.path.dirname(HERE)
-SITE = os.path.join(os.path.dirname(PADFORGE), "padforge.org")
+PADMORPH = os.path.dirname(HERE)
+SITE = os.path.join(os.path.dirname(PADMORPH), "padforge.org")
 SRC = os.path.join(SITE, "wiki", "images")
-REPO_SHOTS = os.path.join(PADFORGE, "screenshots")
+REPO_SHOTS = os.path.join(PADMORPH, "screenshots")
 SITE_ASSETS = os.path.join(SITE, "assets")
 
 # Site asset base name -> source PNG base name, where they differ.

@@ -1,10 +1,10 @@
 using System.Diagnostics;
 using HIDMaestro;
-using PadForge.Common;
-using PadForge.Common.Input;
-using PadForge.Engine;
+using PadMorph.Common;
+using PadMorph.Common.Input;
+using PadMorph.Engine;
 
-namespace PadForge.Tools.OutputFamilyProbe
+namespace PadMorph.Tools.OutputFamilyProbe
 {
     /// <summary>One family's line: created or the error, what was submitted,
     /// what Windows delivered, and the verdict.</summary>
@@ -24,7 +24,7 @@ namespace PadForge.Tools.OutputFamilyProbe
     /// created, read and disposed before the next.</summary>
     internal sealed class DeviceRun
     {
-        private readonly PadForgePath _path;
+        private readonly PadMorphPath _path;
         private readonly RawInputReader _rawInput;
         private readonly CancellationToken _cancel;
         private readonly Action<string> _log;
@@ -33,7 +33,7 @@ namespace PadForge.Tools.OutputFamilyProbe
         /// disposes.</summary>
         internal volatile IVirtualController Current;
 
-        public DeviceRun(PadForgePath path, RawInputReader rawInput, CancellationToken cancel, Action<string> log)
+        public DeviceRun(PadMorphPath path, RawInputReader rawInput, CancellationToken cancel, Action<string> log)
         {
             _path = path;
             _rawInput = rawInput;
@@ -143,7 +143,7 @@ namespace PadForge.Tools.OutputFamilyProbe
             finally
             {
                 Current = null;
-                PadForgePath.Destroy(vc);
+                PadMorphPath.Destroy(vc);
                 // Every family of a type is made under one identity key, so the
                 // next one comes back at the same paths. It is found by the
                 // paths that are new after its create, so this one's paths must
@@ -210,7 +210,7 @@ namespace PadForge.Tools.OutputFamilyProbe
         /// family passes only when both do.</summary>
         private void CheckHidIdentity(Family f, IVirtualController vc, List<HidInterface> before, FamilyResult r)
         {
-            var effective = vc is HMaestroVirtualController hm ? PadForgePath.EffectiveProfile(hm) : f.Profile;
+            var effective = vc is HMaestroVirtualController hm ? PadMorphPath.EffectiveProfile(hm) : f.Profile;
             var open = OpenOwnInterfaces(effective.VendorId, effective.HidProductId, before, out string notes);
             Verdict v;
             try
@@ -241,7 +241,7 @@ namespace PadForge.Tools.OutputFamilyProbe
         }
 
         /// <summary>The virtual device's own HID interfaces: present now and
-        /// not before the create, HIDMaestro's by PadForge's own test
+        /// not before the create, HIDMaestro's by PadMorph's own test
         /// (HidHideController.IsHidMaestroDeviceInstance), and of the
         /// controller's vendor and product ids. A real pad of the same ids
         /// was present before and so is never one of them.</summary>
@@ -285,7 +285,7 @@ namespace PadForge.Tools.OutputFamilyProbe
         private void ReadHid(Family f, IVirtualController vc, Submitter s, List<HidInterface> before, FamilyResult r)
         {
             var hm = vc as HMaestroVirtualController;
-            var effective = hm != null ? PadForgePath.EffectiveProfile(hm) : f.Profile;
+            var effective = hm != null ? PadMorphPath.EffectiveProfile(hm) : f.Profile;
             HMButton expected = ExpectedButtons(f, effective);
             using var loop = new Loop(s);
             // The HID device's product id, which differs from the USB one on

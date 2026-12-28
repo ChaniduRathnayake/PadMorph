@@ -2,23 +2,23 @@ using System.Diagnostics;
 using System.IO;
 using System.Security.Principal;
 using System.Text;
-using PadForge.Common.Input;
+using PadMorph.Common.Input;
 
-namespace PadForge.Tools.OutputFamilyProbe
+namespace PadMorph.Tools.OutputFamilyProbe
 {
     /// <summary>
-    /// Creates one virtual controller of each family through PadForge's own
+    /// Creates one virtual controller of each family through PadMorph's own
     /// code path, submits a known state the way the poll loop does, and reads
     /// what Windows delivers.
     ///
     ///   OutputFamilyProbe --list
     ///       each family, its profile, its lane and how it is read. No rights.
     ///   OutputFamilyProbe --self-check
-    ///       every family's comparison on what PadForge's own code makes for the
+    ///       every family's comparison on what PadMorph's own code makes for the
     ///       known state, with no device. No rights.
     ///   OutputFamilyProbe --create-devices [--out DIR] [--only NAME,...] [--skip-usbip]
-    ///       the run. Needs administrator rights and no PadForge running from
-    ///       C:\PadForge\PadForge.exe.
+    ///       the run. Needs administrator rights and no PadMorph running from
+    ///       C:\PadMorph\PadMorph.exe.
     ///
     /// Writes nothing anywhere unless --out names a folder, and then only
     /// OutputFamilyProbe.txt in it. Exit code 0 only when every check
@@ -26,14 +26,14 @@ namespace PadForge.Tools.OutputFamilyProbe
     /// </summary>
     internal static class Program
     {
-        private const string PadForgeExe = @"C:\PadForge\PadForge.exe";
+        private const string PadMorphExe = @"C:\PadMorph\PadMorph.exe";
 
         private static int Main(string[] args)
         {
-            // The diagnostic logs of HIDMaestro and PadForge write files of
+            // The diagnostic logs of HIDMaestro and PadMorph write files of
             // their own when these are set, so the probe clears them for its
             // own process before either library reads them.
-            foreach (var v in new[] { "HIDMAESTRO_DIAG", "HIDMAESTRO_DIAG_READS", "HIDMAESTRO_TIMING", "PADFORGE_DIAG" })
+            foreach (var v in new[] { "HIDMAESTRO_DIAG", "HIDMAESTRO_DIAG_READS", "HIDMAESTRO_TIMING", "PADMORPH_DIAG" })
                 Environment.SetEnvironmentVariable(v, null);
 
             bool list = args.Contains("--list");
@@ -90,7 +90,7 @@ namespace PadForge.Tools.OutputFamilyProbe
         {
             foreach (var f in Families.All())
             {
-                string layout = f.Type is PadForge.Engine.VirtualControllerType.Extended or PadForge.Engine.VirtualControllerType.Nintendo
+                string layout = f.Type is PadMorph.Engine.VirtualControllerType.Extended or PadMorph.Engine.VirtualControllerType.Nintendo
                     ? $" layout {f.Layout.Sticks} sticks, {f.Layout.Triggers} triggers, {f.Layout.Povs} hats, {f.Layout.Buttons} buttons{(f.Customize ? ", customized" : "")};"
                     : string.Empty;
                 log($"{f.Name}: {f.Type} profile {f.ProfileId} ({f.Profile?.Name}){(f.Usbip ? ", USB/IP" : "")};{layout} lane {f.Lane}; read: {f.ReadHow}");
@@ -116,16 +116,16 @@ namespace PadForge.Tools.OutputFamilyProbe
                     return 2;
                 }
             }
-            string running = PadForgeRunning();
+            string running = PadMorphRunning();
             if (running != null)
             {
                 log($"Refused: {running}.");
                 return 2;
             }
-            string missing = PadForgePath.Resolve();
+            string missing = PadMorphPath.Resolve();
             if (missing != null)
             {
-                log($"Refused: PadForge no longer has {missing}. Run --self-check.");
+                log($"Refused: PadMorph no longer has {missing}. Run --self-check.");
                 return 2;
             }
 
@@ -145,14 +145,14 @@ namespace PadForge.Tools.OutputFamilyProbe
             log($"XInput is read through {Native.ModulePath(Native.XInputModule)}.");
             log("It presses A and moves the sticks and the left trigger of each controller. The virtual keyboard presses and releases F24 only.");
             log("The virtual mouse moves one count right and one count back. Nothing else is pressed, typed or clicked.");
-            log("PadForge's own create path runs first: HIDMaestro's sweep of controllers that ended programs left, and InstallDriver,");
+            log("PadMorph's own create path runs first: HIDMaestro's sweep of controllers that ended programs left, and InstallDriver,");
             log("which takes its fast path when this build's driver is installed.");
             if (families.Any(f => f.Usbip))
                 log("The USB/IP families run last. If usbip-win2 is not deployed yet, the first of them deploys it, and that restarts the USB root hubs once.");
             log(string.Empty);
 
             using var cts = new CancellationTokenSource();
-            var path = new PadForgePath();
+            var path = new PadMorphPath();
             using var rawInput = new RawInputReader();
             var run = new DeviceRun(path, rawInput, cts.Token, log);
             var results = new List<FamilyResult>();
@@ -161,7 +161,7 @@ namespace PadForge.Tools.OutputFamilyProbe
             {
                 var vc = run.Current;
                 run.Current = null;
-                PadForgePath.Destroy(vc);
+                PadMorphPath.Destroy(vc);
                 path.DisposeContext();
             }
             ConsoleCancelEventHandler onCancel = (_, e) =>
@@ -199,26 +199,26 @@ namespace PadForge.Tools.OutputFamilyProbe
             return passed == families.Count && !cts.IsCancellationRequested ? 0 : 1;
         }
 
-        /// <summary>Null when no PadForge runs from C:\PadForge\PadForge.exe,
-        /// else the refusal. A PadForge whose path cannot be read is taken as
+        /// <summary>Null when no PadMorph runs from C:\PadMorph\PadMorph.exe,
+        /// else the refusal. A PadMorph whose path cannot be read is taken as
         /// running from there.</summary>
-        private static string PadForgeRunning()
+        private static string PadMorphRunning()
         {
-            foreach (var p in Process.GetProcessesByName("PadForge"))
+            foreach (var p in Process.GetProcessesByName("PadMorph"))
             {
                 using (p)
                 {
                     IntPtr h = Native.OpenProcess(Native.PROCESS_QUERY_LIMITED_INFORMATION, false, p.Id);
-                    if (h == IntPtr.Zero) return $"a PadForge process {p.Id} runs and its path cannot be read";
+                    if (h == IntPtr.Zero) return $"a PadMorph process {p.Id} runs and its path cannot be read";
                     try
                     {
                         var buf = new char[1024];
                         int size = buf.Length;
                         if (!Native.QueryFullProcessImageNameW(h, 0, buf, ref size))
-                            return $"a PadForge process {p.Id} runs and its path cannot be read";
+                            return $"a PadMorph process {p.Id} runs and its path cannot be read";
                         string image = new string(buf, 0, size);
-                        if (string.Equals(image, PadForgeExe, StringComparison.OrdinalIgnoreCase))
-                            return $"PadForge runs from {PadForgeExe} (process {p.Id})";
+                        if (string.Equals(image, PadMorphExe, StringComparison.OrdinalIgnoreCase))
+                            return $"PadMorph runs from {PadMorphExe} (process {p.Id})";
                     }
                     finally { Native.CloseHandle(h); }
                 }

@@ -1,7 +1,7 @@
 using System.Runtime.InteropServices;
 using Microsoft.Win32.SafeHandles;
 
-namespace PadForge.Tools.OutputFamilyProbe
+namespace PadMorph.Tools.OutputFamilyProbe
 {
     /// <summary>The Windows calls the probe makes: SetupAPI over the HID
     /// interface class, the HID parser, kernel32's overlapped read, XInput and
@@ -224,10 +224,10 @@ namespace PadForge.Tools.OutputFamilyProbe
             public XINPUT_GAMEPAD Gamepad;
         }
 
-        /// <summary>Windows' own xinput1_4.dll, the one a game loads. PadForge.App
+        /// <summary>Windows' own xinput1_4.dll, the one a game loads. PadMorph.App
         /// puts its OpenXInput fork, which skips every HIDMaestro controller
         /// when it assigns user indexes, beside the probe as it puts it beside
-        /// PadForge.exe (PadForge.App.csproj, the comment above its
+        /// PadMorph.exe (PadMorph.App.csproj, the comment above its
         /// xinput1_4.dll content item), and a load by name takes that copy
         /// first. A load by full path takes the file named, beside any copy of
         /// the same name.</summary>

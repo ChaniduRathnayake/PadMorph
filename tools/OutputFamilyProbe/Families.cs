@@ -1,12 +1,12 @@
 using System.Runtime.CompilerServices;
 using HIDMaestro;
 using HIDMaestro.Internal;
-using PadForge.Common.Input;
-using PadForge.Engine;
-using PadForge.Models2D;
-using PadForge.ViewModels;
+using PadMorph.Common.Input;
+using PadMorph.Engine;
+using PadMorph.Models2D;
+using PadMorph.ViewModels;
 
-namespace PadForge.Tools.OutputFamilyProbe
+namespace PadMorph.Tools.OutputFamilyProbe
 {
     /// <summary>The submit lanes of Step 5's Pass 3
     /// (InputManager.Step5's UpdateVirtualDevicesLocked), one per branch of
@@ -102,7 +102,7 @@ namespace PadForge.Tools.OutputFamilyProbe
         private string HidHow()
         {
             if (Route == Route.SInputPacked) return "HID read, SInput report 0x01 table (SINPUT-LIB-HID, SDL_hidapi_sinput.c)";
-            if (Type == VirtualControllerType.Extended && Customize) return "HID read, the descriptor PadForge built (ExtendedReportPacker layout)";
+            if (Type == VirtualControllerType.Extended && Customize) return "HID read, the descriptor PadMorph built (ExtendedReportPacker layout)";
             string s = Spec != null ? $"HID read, HIDMaestro extendedReport {Spec.ReportId} of {SpecFrom}" : "HID read";
             if (ProfileId == "switch-pro") s += ", report 0x30 table (switch-pro.json stateBlock)";
             if (ProfileId == Expect.SixaxisProfileId) s += ", the id-less joystick report table (DsHidMini DsHid.c)";
@@ -114,13 +114,13 @@ namespace PadForge.Tools.OutputFamilyProbe
     internal static class Families
     {
         /// <summary>The pad index every family is created on: the last of
-        /// PadForge's sixteen, so its HIDMaestro identity key
-        /// ("padforge:pad15:...", HMaestroVirtualController.IdentityKeyForPad)
-        /// is one no PadForge slot of a group order uses.</summary>
+        /// PadMorph's sixteen, so its HIDMaestro identity key
+        /// ("padmorph:pad15:...", HMaestroVirtualController.IdentityKeyForPad)
+        /// is one no PadMorph slot of a group order uses.</summary>
         internal const int Pad = InputManager.MaxPads - 1;
 
         /// <summary>An unconnected controller, made as the tests make one
-        /// (PadForge.Tests Switch2ProCompositeTests.Controller): its
+        /// (PadMorph.Tests Switch2ProCompositeTests.Controller): its
         /// constructor reads the profile and only stores the context, so an
         /// empty context shell serves.</summary>
         internal static HMaestroVirtualController Unconnected(HMProfile profile, VirtualControllerType type)
@@ -224,7 +224,7 @@ namespace PadForge.Tools.OutputFamilyProbe
         /// xinputhid, and the USB/IP persona.</summary>
         internal static readonly string[] XboxHidIdentityProfiles = { "xbox-one-s", "xbox-series-xs", "xbox-one-s-full" };
 
-        /// <summary>Every family, read from PadForge's own lists: each slot
+        /// <summary>Every family, read from PadMorph's own lists: each slot
         /// type's default profile (InputManager.GetDefaultProfileId), the
         /// wired Xbox One and Series presets of
         /// <see cref="XboxHidIdentityProfiles"/>, every

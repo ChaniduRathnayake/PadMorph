@@ -2,7 +2,7 @@
 # The GitHub wiki was retired 2026-07-30; the live docs source is the
 # padforge.org repo, which is where capture_all.ps1 now writes.
 $srcDir = "C:\Users\sonic\OneDrive\Documents\GitHub\padforge.org\wiki\images"
-$dstDir = "C:\Users\sonic\OneDrive\Documents\GitHub\PadForge\screenshots"
+$dstDir = "C:\Users\sonic\OneDrive\Documents\GitHub\PadMorph\screenshots"
 
 $map = @{
     'settings-steamvr'       = 'settings-steamvr'

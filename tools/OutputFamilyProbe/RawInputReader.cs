@@ -1,7 +1,7 @@
 using System.Collections.Concurrent;
 using System.Runtime.InteropServices;
 
-namespace PadForge.Tools.OutputFamilyProbe
+namespace PadMorph.Tools.OutputFamilyProbe
 {
     /// <summary>One Raw Input event: the device it came from, by the
     /// instance ID its name gives, and what it carried.</summary>
@@ -20,7 +20,7 @@ namespace PadForge.Tools.OutputFamilyProbe
         private IntPtr _hwnd;
         private string _error;
         private Native.WndProc _proc;
-        private const string ClassName = "PadForgeOutputFamilyProbeRawInput";
+        private const string ClassName = "PadMorphOutputFamilyProbeRawInput";
 
         public RawInputReader()
         {

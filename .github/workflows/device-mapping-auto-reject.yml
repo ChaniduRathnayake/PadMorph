@@ -86,9 +86,9 @@ jobs:
           cat > "$COMMENT_FILE" <<'EOF'
           Thanks for taking the time to submit this. It cannot go into the database as it stands, so it is being closed automatically.
 
-          The mapping tables still contain `FILL IN` placeholders, so there is nothing here to integrate. The form needs the actual raw indices read from PadForge's Devices page, one number per row, with `none` for any input the controller does not have.
+          The mapping tables still contain `FILL IN` placeholders, so there is nothing here to integrate. The form needs the actual raw indices read from PadMorph's Devices page, one number per row, with `none` for any input the controller does not have.
 
-          The easiest way to fill it in is the **Submit Mapping** button on the device's card in PadForge's Devices page. It pre-fills the name, IDs, counts, and SDL GUID, and leaves you only the per-input tables to complete by pressing each control and reading the raw index that lights up.
+          The easiest way to fill it in is the **Submit Mapping** button on the device's card in PadMorph's Devices page. It pre-fills the name, IDs, counts, and SDL GUID, and leaves you only the per-input tables to complete by pressing each control and reading the raw index that lights up.
 
           A generic controller does not come with an automatic Xbox 360 layout. Which physical button or axis becomes A, B, a stick, or a trigger is something only you can see on your own device.
 

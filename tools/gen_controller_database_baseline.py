@@ -9,7 +9,7 @@ WHEN TO RUN IT
 - At each release prep: run `git fetch` in the community clone, then the
   --since-pin mode. It prints how many Windows rows the community added,
   changed and removed since the fork's pin, and how many rows and bytes a
-  download of the community's current copy puts in PadForge.xml. When the
+  download of the community's current copy puts in PadMorph.xml. When the
   first count is above zero, the pin moves in the fork (its
   build-scripts/gen_community_mappings.c says how), and the take that follows
   runs the write mode again.
@@ -17,8 +17,8 @@ WHEN TO RUN IT
 WHY THE LIST EXISTS
 SDL3.dll carries a pinned copy of the community database (SDL_GameControllerDB)
 less the rows SDL reads some other way. Settings, Updates, Controller Database
-downloads the current copy and keeps, inside PadForge.xml, only the rows that
-are new or changed against what the release carries. PadForge cannot ask
+downloads the current copy and keeps, inside PadMorph.xml, only the rows that
+are new or changed against what the release carries. PadMorph cannot ask
 SDL3.dll which rows those are, so this list says it: one line per controller
 ID of the pinned copy's Windows rows, with a hash of the row and a verdict.
 
@@ -46,8 +46,8 @@ writing and no git command that writes is run:
 The counts are checked against the ones the fork's generator wrote into the
 community header. A mismatch stops the run.
 
-WHAT IT WRITES: PadForge.App/gamecontrollerdb_baseline.txt, with CRLF line
-endings, and with --drop-own PadForge.App/gamecontrollerdb_padforge.txt. The
+WHAT IT WRITES: PadMorph.App/gamecontrollerdb_baseline.txt, with CRLF line
+endings, and with --drop-own PadMorph.App/gamecontrollerdb_padmorph.txt. The
 --check and --since-pin modes write nothing else.
 
 Usage:
@@ -62,7 +62,7 @@ Usage:
                         run with no community clone at hand (pass "-" for
                         COMMUNITY)
   REF                   what --since-pin compares with (default: origin/master)
-  --drop-own            take out of gamecontrollerdb_padforge.txt each row the
+  --drop-own            take out of gamecontrollerdb_padmorph.txt each row the
                         fork now carries word for word (#600), with its comment
 
 Exit status: 0 on success. --check exits 1 when the file differs from what the
@@ -79,8 +79,8 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8")
 
 PROJ_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUTPUT = os.path.join(PROJ_ROOT, "PadForge.App", "gamecontrollerdb_baseline.txt")
-OWN_ROWS = os.path.join(PROJ_ROOT, "PadForge.App", "gamecontrollerdb_padforge.txt")
+OUTPUT = os.path.join(PROJ_ROOT, "PadMorph.App", "gamecontrollerdb_baseline.txt")
+OWN_ROWS = os.path.join(PROJ_ROOT, "PadMorph.App", "gamecontrollerdb_padmorph.txt")
 
 PINNED = "build-scripts/gamecontrollerdb/gamecontrollerdb.txt"
 SOURCE = "build-scripts/gamecontrollerdb/source.txt"
@@ -356,7 +356,7 @@ def baseline_text(fork, when, rows, entries):
 
 
 def own_rows():
-    """PadForge's own rows, as (guid, row)."""
+    """PadMorph's own rows, as (guid, row)."""
     try:
         with open(OWN_ROWS, encoding="utf-8-sig") as f:
             lines = [l.strip() for l in f.read().split("\n")]
@@ -379,7 +379,7 @@ def what_is_stored(listed, own_ids, key, row):
     if not usb_form(key):
         return None, "not kept: its ID is not in the USB form"
     if key in own_ids:
-        return None, "not kept: PadForge's own file carries this controller"
+        return None, "not kept: PadMorph's own file carries this controller"
     digest, verdict = listed.get(key, (None, None))
     if verdict is None:
         return "New", "kept as New"
@@ -414,15 +414,15 @@ def report(fork, when, rows, entries, usb):
         name = row.split(",")[1] if "," in row else ""
         if verdict == "K":
             same = digest == row_hash(row)
-            print("  PadForge's own row %s (%s): the fork carries %s. %s" % (
+            print("  PadMorph's own row %s (%s): the fork carries %s. %s" % (
                 guid, name, "the same row" if same else "another row for it",
-                "Remove it from gamecontrollerdb_padforge.txt." if same else "PadForge's row replaces the fork's."))
+                "Remove it from gamecontrollerdb_padmorph.txt." if same else "PadMorph's row replaces the fork's."))
         elif verdict == "S":
-            print("  PadForge's own row %s (%s): SDL maps this ID in its Windows section, and PadForge's row replaces SDL's." % (guid, name))
+            print("  PadMorph's own row %s (%s): SDL maps this ID in its Windows section, and PadMorph's row replaces SDL's." % (guid, name))
 
 
 def carried_own_rows(entries):
-    """PadForge's own rows the fork now carries word for word: verdict K and
+    """PadMorph's own rows the fork now carries word for word: verdict K and
     the same hash. Each is a row the release carries twice."""
     listed = {guid: (digest, verdict) for guid, digest, verdict in entries}
     carried = []
@@ -434,7 +434,7 @@ def carried_own_rows(entries):
 
 
 def drop_own_rows(rows):
-    """Takes rows out of gamecontrollerdb_padforge.txt, each with the comment
+    """Takes rows out of gamecontrollerdb_padmorph.txt, each with the comment
     lines right above it and the blank line before them. The file's header
     and every other row stay as they are. Returns how many went."""
     if not rows:
@@ -492,7 +492,7 @@ def since_pin(fork, community, ref):
             name = source[key].split(",")[1] if "," in source[key] else ""
             print("  %s %s %s%s" % (mark, key, name, "" if mark == "-" else "  [" + stored(key) + "]"))
 
-    # What a download of REF puts in PadForge.xml: one Row element per kept
+    # What a download of REF puts in PadMorph.xml: one Row element per kept
     # row, as XmlSerializer writes it under the section, and the section's
     # own element with its attributes. Each line ends in CR LF, two bytes.
     kinds = {"New": 0, "Changed": 0}
@@ -508,7 +508,7 @@ def since_pin(fork, community, ref):
                      'WindowsRows="%d" BaselinePin="%s" AppVersion="6.0.1">'
                      % ("0" * 40, "0" * 64, len(now), fork.pin)).encode("utf-8")) + 2
         size += len("  </ControllerDatabase>") + 2
-    print("a download of %s stores %d rows (%d New, %d Changed), about %d bytes of PadForge.xml" % (
+    print("a download of %s stores %d rows (%d New, %d Changed), about %d bytes of PadMorph.xml" % (
         ref, kinds["New"] + kinds["Changed"], kinds["New"], kinds["Changed"], size))
     return 1 if added or changed or removed else 0
 
@@ -533,7 +533,7 @@ def main():
     if args.drop_own:
         carried = carried_own_rows(entries)
         for row in carried:
-            print("dropped from gamecontrollerdb_padforge.txt, the fork carries it: %s" % row.split(",")[1])
+            print("dropped from gamecontrollerdb_padmorph.txt, the fork carries it: %s" % row.split(",")[1])
         print("dropped %d rows" % drop_own_rows(carried))
         # The run goes on to write or check the baseline as it would without
         # the switch.

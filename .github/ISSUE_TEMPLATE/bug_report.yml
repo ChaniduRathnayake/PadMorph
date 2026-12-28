@@ -1,5 +1,5 @@
 name: Bug Report
-description: Report a verified bug or unexpected behavior in PadForge
+description: Report a verified bug or unexpected behavior in PadMorph
 title: "[Bug] "
 labels: ["bug"]
 body:
@@ -8,7 +8,7 @@ body:
       value: |
         ## Before You Start
 
-        Most "it does not work" reports turn out to be setup-order or configuration questions, not bugs. The PadForge issue tracker is for behavior that has already been raised in Discussions and either went unanswered or was confirmed as a bug.
+        Most "it does not work" reports turn out to be setup-order or configuration questions, not bugs. The PadMorph issue tracker is for behavior that has already been raised in Discussions and either went unanswered or was confirmed as a bug.
 
         If you are not certain this is a bug, open a [Q&A Discussion](https://github.com/hifihedgehog/PadForge/discussions/new?category=q-a) first. Bug reports filed without a prior Discussion link will be closed and redirected automatically.
 
@@ -39,7 +39,7 @@ body:
       label: Steps to Reproduce
       description: How can we reproduce this issue?
       placeholder: |
-        1. Open PadForge
+        1. Open PadMorph
         2. Go to...
         3. Click on...
         4. See error
@@ -49,7 +49,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: PadForge Version
+      label: PadMorph Version
       description: Found in Settings or the title bar
       placeholder: "e.g., v2.0.0-beta6"
     validations:
@@ -91,14 +91,14 @@ body:
     attributes:
       label: Log files
       description: >-
-        Required. Reports without a log file are closed automatically. In PadForge, open Settings and find
+        Required. Reports without a log file are closed automatically. In PadMorph, open Settings and find
         the Diagnostics card. Click Start Recording on the Record a Problem row, make the problem happen,
-        then click Stop Recording. PadForge opens the recording for you to review, part by part. Click
-        Save…, pick where it goes, and drag that one file, PadForge-recording-(date).zip, into this box as
-        it is. If PadForge crashed, add crash.log from PadForge's own folder. Copy Summary puts the
+        then click Stop Recording. PadMorph opens the recording for you to review, part by part. Click
+        Save…, pick where it goes, and drag that one file, PadMorph-recording-(date).zip, into this box as
+        it is. If PadMorph crashed, add crash.log from PadMorph's own folder. Copy Summary puts the
         recording's summary on the clipboard for the Description box above. For a problem you cannot make
         happen on demand, turn on Keep the Last 60 Seconds under the card's More, then click Save the Last
-        60 Seconds when the problem comes. Save a Snapshot takes PadForge, Windows, your devices and
+        60 Seconds when the problem comes. Save a Snapshot takes PadMorph, Windows, your devices and
         settings as they are now and opens them in the same review.
         See https://padforge.org/docs/troubleshooting/#logs-and-diagnostics
       placeholder: Drag the recording here.
@@ -121,7 +121,7 @@ body:
           required: true
         - label: I opened a Q&A Discussion first, and the question was not resolved as a setup issue. The Discussion link is in the field above.
           required: true
-        - label: I am running the latest PadForge release and can reproduce on a clean PadForge.xml.
+        - label: I am running the latest PadMorph release and can reproduce on a clean PadMorph.xml.
           required: true
         - label: This is a verified bug, not a usage question.
           required: true

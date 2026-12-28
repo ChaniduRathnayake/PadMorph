@@ -8,6 +8,11 @@ Glory, honor, and praise to the Lord Jesus Christ, the source of all truth and s
 
 Copyright (c) 2025-2026 PadForge Contributors
 
+PadMorph is a modified version of PadForge
+(https://github.com/hifihedgehog/PadForge) by hifihedgehog and the PadForge
+Contributors. It was renamed and changed from PadForge 6.1.4. The PadForge
+Contributors do not endorse it.
+
 This work is licensed under the Creative Commons
 Attribution-NonCommercial-ShareAlike 4.0 International License.
 
@@ -85,7 +90,7 @@ Aurebesh font
   Copyright (c) 2022, SilvinoR, with Reserved Font Name AUREBESH
   Aurebesh.ttf, the repository's dist/Aurebesh.ttf at commit
   1aeb227950f2555923485fb586534cbba8c4a979, ships unmodified inside the
-  executable. PadForge draws its interface in it while the interface
+  executable. PadMorph draws its interface in it while the interface
   language is Galactic Basic.
   Licensed under the SIL Open Font License, Version 1.1 (full text at the
   end of this file)
@@ -101,13 +106,13 @@ Bouncy Castle (bc-csharp)
 bs2b
   https://github.com/kcat/openal-soft/blob/master/core/bs2b.cpp
   Copyright (c) 2005 Boris Mikhaylov. MIT License. Bauer
-  stereophonic-to-binaural crossfeed. PadForge ports the filter to C# for
+  stereophonic-to-binaural crossfeed. PadMorph ports the filter to C# for
   headphone output on the controller audio path.
 
 BthPS3 + BthPS3PSM
   https://github.com/nefarius/BthPS3
   Copyright (c) 2018-2026, Nefarius Software Solutions e.U.
-  PadForge bundles the Microsoft-attestation-signed BthPS3 profile driver
+  PadMorph bundles the Microsoft-attestation-signed BthPS3 profile driver
   and BthPS3PSM filter driver binaries unmodified and installs them on
   demand for DualShock 3 Bluetooth support.
   Licensed under the BSD 3-Clause License (full text at the end of this file)
@@ -131,7 +136,7 @@ Concentus
 DS4AudioStreamer
   https://github.com/nefarius/DS4AudioStreamer
   By nefarius. Reference for the DualShock 4 Bluetooth audio report
-  framing (0x14/0x17 layout, frame counter, volume enables). PadForge's
+  framing (0x14/0x17 layout, frame counter, volume enables). PadMorph's
   SBC encoder is an original C# implementation from the public
   Bluetooth A2DP specification and contains no libsbc (GPL) code.
   Licensed under MIT License
@@ -140,7 +145,7 @@ ds4mac
   https://github.com/khallmark/ds4mac
   By khallmark. DualShock 4 audio protocol documentation (SBC
   parameters, packet layouts, Bluetooth-only audio finding). Read as
-  documentation only. PadForge's implementation is original C# and
+  documentation only. PadMorph's implementation is original C# and
   contains no GPL code.
   Licensed under the GNU General Public License v2.0
 
@@ -149,7 +154,7 @@ DS5_Bridge
   By SundayMoments. Behavioral reference for jack-detect audio
   routing (the Follow Headphone Jack mode's switch-on-plug pattern)
   and for one-sink-at-a-time Bluetooth audio routing. Read as
-  documentation only. PadForge's implementation is original C# and
+  documentation only. PadMorph's implementation is original C# and
   contains no AGPL code.
   Licensed under AGPL-3.0
 
@@ -158,7 +163,7 @@ DsHidMini
   Copyright (c) 2020-2026, Benjamin Höglinger-Stelzer
   DualShock 3 protocol reference: sixpair feature reports, Bluetooth
   output-report template, enable ordering, battery status map.
-  PadForge's implementation is original C#. HIDMaestro.Core.dll carries
+  PadMorph's implementation is original C#. HIDMaestro.Core.dll carries
   DsHidMini's SXS-mode HID report descriptor for its DualShock 3
   (SIXAXIS): Full controller, and its driver derives that mode's input
   and feature reports from the native DualShock 3 report the way
@@ -170,35 +175,35 @@ duaLib
   By WujekFoliarz. The DualSense output-report byte map and Sony's
   scePad semantics (LightFadeAnimation, validFlag bit roles, the
   volume windows, audio output paths, and the reconnect re-arm
-  discipline) that ground PadForge's DualSense effect and audio
-  writers. PadForge's implementation is original C#.
+  discipline) that ground PadMorph's DualSense effect and audio
+  writers. PadMorph's implementation is original C#.
   Licensed under MIT License
 
 dualsense-bt-haptics
   https://github.com/awalol/dualsense-bt-haptics
   By awalol. The HeadsetPlayMusic tool documented the Opus framing and
-  packet layout PadForge's Bluetooth speaker stream re-implements.
+  packet layout PadMorph's Bluetooth speaker stream re-implements.
   Licensed under MIT License
 
 dualsense-tester
   https://github.com/daidr/dualsense-tester (https://ds.daidr.me/)
   Copyright (c) 2023 Xuezhou Dai (daidr)
   Reference for the Sony Bluetooth feature-report CRC framing and the
-  vendor test commands PadForge forwards from virtual to physical pads.
+  vendor test commands PadMorph forwards from virtual to physical pads.
   Licensed under MIT License
 
 DualSenseY-v2
   https://github.com/WujekFoliarz/DualSenseY-v2
   Copyright (c) 2026 WujekFoliarz
   Behavioral reference for USB controller audio passthrough and adaptive
-  trigger effects. PadForge's implementation is original C#.
+  trigger effects. PadMorph's implementation is original C#.
   Licensed under the MIT License
 
 DualShock 3 Bluetooth research
   ScpToolkit (https://github.com/nefarius/ScpToolkit), sixad
   (https://github.com/RetroPie/sixad), and transbt
   (https://github.com/null-dev/transbt) were read as protocol
-  documentation only. All three are GPL-licensed. PadForge's pairing and
+  documentation only. All three are GPL-licensed. PadMorph's pairing and
   reader code is original C# and contains no GPL code.
 
 Flydigi Apex references
@@ -215,7 +220,7 @@ Flydigi Apex references
   screen frame format and fitting, and the screen's serial upload follow
   its flydigi/ sources and its PROTOCOL.md.
   Licensed per file: flydigi/ under the MIT License (text below),
-  PROTOCOL.md under CC0-1.0, and gui/ under GPL-3.0-or-later. PadForge
+  PROTOCOL.md under CC0-1.0, and gui/ under GPL-3.0-or-later. PadMorph
   uses nothing from gui/.
 
   flydigi-space-station-mac
@@ -255,7 +260,7 @@ GestureSign
   https://github.com/TransposonY/GestureSign
   By TransposonY. The touchpad angular-margin scoring follows the algorithm
   its PointPatternAnalyzer describes. GestureSign was read for the algorithm
-  only, and PadForge's implementation is original C# with no GPL code.
+  only, and PadMorph's implementation is original C# with no GPL code.
   Licensed under the GNU General Public License v2.0
 
 HallJoy
@@ -277,8 +282,8 @@ HIDAPI
   https://github.com/libusb/hidapi
   Copyright (c) 2010, Alan Ott, Signal 11 Software
   Compiled into the bundled SDL3.dll as SDL's HID layer (src/hidapi).
-  PadForge's own raw HID writes follow its Windows backend. HIDAPI offers
-  three licenses, and PadForge uses its BSD-style license (LICENSE-bsd.txt).
+  PadMorph's own raw HID writes follow its Windows backend. HIDAPI offers
+  three licenses, and PadMorph uses its BSD-style license (LICENSE-bsd.txt).
   Licensed under that BSD-style license, the BSD 3-Clause terms reproduced
   at the end of this file
 
@@ -299,7 +304,7 @@ HIDMaestro
 hitboxer
   https://github.com/valignatev/hitboxer
   By valignatev. Semantics reference for the Keyboard & Mouse SOCD
-  cleaning modes. PadForge's state machine is original C#.
+  cleaning modes. PadMorph's state machine is original C#.
   Licensed under the MIT License
 
 Icon sources
@@ -381,10 +386,10 @@ libusb
   2012-2013 Martin Pieuchot, 2012-2013 Toby Gray and 2013-2018 Chris
   Dickens, with the other contributors its AUTHORS file lists.
   USB access library used by the bundled SDL3 fork for the Switch 2 Pro
-  wired driver and the controllers PadForge binds to WinUSB. Ships
+  wired driver and the controllers PadMorph binds to WinUSB. Ships
   unmodified inside the executable as libusb-1.0.dll, extracted on startup
   and loaded dynamically by the SDL3 fork. Source code for the shipped
-  binary is available at the project page above, and PadForge's own source
+  binary is available at the project page above, and PadMorph's own source
   is public, so the executable can be rebuilt against a modified libusb.
   Licensed under the GNU Lesser General Public License v2.1 or later
   (full text below)
@@ -392,8 +397,8 @@ libusb
 MCP C# SDK (ModelContextProtocol.Core)
   https://github.com/modelcontextprotocol/csharp-sdk
   Copyright (c) 2024-2026 Model Context Protocol a Series of LF Projects,
-  LLC. The Model Context Protocol server inside PadForge and the client
-  and server of PadForge.exe --mcp. Version 2.4.0 ships unmodified inside
+  LLC. The Model Context Protocol server inside PadMorph and the client
+  and server of PadMorph.exe --mcp. Version 2.4.0 ships unmodified inside
   the executable as ModelContextProtocol.Core.dll. Licensed under the
   Apache License 2.0 (text below), with contributions made before the
   project's relicensing under the MIT License (text below). It descends from
@@ -411,7 +416,7 @@ Microsoft Visual C++ Runtime
   The x64 msvcp140.dll, vcruntime140.dll, and vcruntime140_1.dll files and
   the ARM64 msvcp140.dll and vcruntime140.dll files (version 14.51.36247.0)
   are redistributed unmodified under the Microsoft Visual Studio license
-  terms. Each build of PadForge.exe bundles the set for its architecture.
+  terms. Each build of PadMorph.exe bundles the set for its architecture.
 
 Microsoft.Extensions abstractions
   https://github.com/dotnet/extensions and https://github.com/dotnet/runtime
@@ -467,7 +472,7 @@ NAudio
   Copyright 2020 Mark Heath
   By Mark Heath and contributors. WASAPI loopback capture for the
   controller-audio Windows-output mirror and the audio-bass trigger rumble.
-  Its NAudio.Midi package, which PadForge does not ship, was also read as
+  Its NAudio.Midi package, which PadMorph does not ship, was also read as
   documentation for the legacy MIDI API's WinMM declarations and port
   sequences, for the rule that a Note On with velocity 0 is a Note Off, and
   for the on/off controllers such as sustain.
@@ -523,7 +528,7 @@ OpenHMD
 OpenVR API
   https://github.com/ValveSoftware/openvr
   Copyright (c) 2015, Valve Corporation
-  C# client binding (openvr_api.cs) compiled into PadForge for consuming
+  C# client binding (openvr_api.cs) compiled into PadMorph for consuming
   VR headsets and motion controllers as input sources (#287). The native
   openvr_api.dll is not distributed. It is loaded from the user's own
   SteamVR installation.
@@ -532,8 +537,8 @@ OpenVR API
 OpenXInput
   https://github.com/hifihedgehog/OpenXinput (forked for HIDMaestro filtering)
   Upstream's LICENSE file is a Microsoft trademark disclaimer, and the
-  sources that build xinput1_4.dll, the file PadForge ships, carry no
-  license grant. Upstream's devobj stub, a separate library that PadForge
+  sources that build xinput1_4.dll, the file PadMorph ships, carry no
+  license grant. Upstream's devobj stub, a separate library that PadMorph
   does not ship, is GPL-3.0-or-later (Copyright (C) Nemirtingas).
   Redistributed as-is under the same terms as upstream.
 
@@ -605,11 +610,11 @@ Protocol documentation references (no code from these projects ships)
   (https://github.com/nathaniel-daniel/logitech-led-sdk-rs, MIT OR
   Apache-2.0) and RGB.NET (https://github.com/DarthAffe/RGB.NET, LGPL-2.1):
   the Logitech LED SDK engine entry points, calling convention and zone
-  layout behind Logitech lighting through G HUB. PadForge loads G HUB's own
+  layout behind Logitech lighting through G HUB. PadMorph loads G HUB's own
   engine at run time and ships no Logitech binary.
   AudioEndPointLibrary (https://github.com/Belphemur/AudioEndPointLibrary,
   MIT): the layout of Windows' undocumented IPolicyConfig interface, which
-  PadForge uses to re-enable a controller's audio endpoint.
+  PadMorph uses to re-enable a controller's audio endpoint.
   AutoEq (https://github.com/jaakkopasanen/AutoEq, MIT): the parametric EQ
   profile format a controller's Parametric EQ card imports.
   AutoHotkey (https://github.com/AutoHotkey/AutoHotkey, GPL-2.0-or-later):
@@ -750,7 +755,7 @@ Protocol documentation references (no code from these projects ships)
   DualShock idle-disconnect, touchpad boundary and battery decode behavior,
   the Bluetooth disconnect IOCTL, the DualSense rumble-mode bits, the gyro
   jitter curve, the stick-as-mouse scale and the Bluetooth output-report CRC
-  seed. Its virtual keyboard's key table guided PadForge's.
+  seed. Its virtual keyboard's key table guided PadMorph's.
   DS4Windows, hbashton fork (https://github.com/hbashton/DS4Windows,
   GPL-3.0): DualSense audio volume ranges, signed-8 haptic sample
   corroboration, and the combined Bluetooth transport layout.
@@ -812,7 +817,7 @@ Protocol documentation references (no code from these projects ships)
   Gamepad Battery Monitor (https://github.com/fruel/GamepadBatteryMonitor,
   MIT): the low-battery notification rule and the Identify rumble pattern.
   GunCon references: the GunCon 2 reports behind the SDL fork's driver and
-  PadForge's screen scaling, read from guncon2 by beardypig
+  PadMorph's screen scaling, read from guncon2 by beardypig
   (https://github.com/beardypig/guncon2, GPL-2.0), guncon2 by psakhis
   (https://github.com/psakhis/guncon2, no top-level license, GPL-2.0 in its
   linux folder), GunconUSB (https://github.com/sonik-br/GunconUSB, GPL-2.0),
@@ -923,7 +928,7 @@ Protocol documentation references (no code from these projects ships)
   GPL-2.0), G15Interface (https://github.com/madscientist42/G15Interface,
   GPL-2.0), lcdproc (https://github.com/lcdproc/lcdproc, GPL-2.0), gnome15
   (https://github.com/achilleas-k/gnome15, GPL-3.0) and G19USB
-  (https://github.com/MagicMau/G19USB, Apache-2.0). PadForge loads Logitech
+  (https://github.com/MagicMau/G19USB, Apache-2.0). PadMorph loads Logitech
   Gaming Software's libraries and the Strike7API.dll the user downloads or
   chooses.
   Klingon and Sindarin references: the words of the Klingon and Sindarin
@@ -1003,7 +1008,7 @@ Protocol documentation references (no code from these projects ships)
   Linux kernel (https://github.com/torvalds/linux, GPL-2.0-or-later): the
   hid-sony, hid-playstation, hid-steam and hid-pidff report and force-feedback
   facts, and the ACPI WMI _WDG block layout in drivers/platform/x86/wmi.c.
-  PadForge reads keyboard and mouse descriptors by hid-core.c's rules, and the
+  PadMorph reads keyboard and mouse descriptors by hid-core.c's rules, and the
   keyboard and mouse reports it reads by itself as hid-core.c, hid-input.c and
   usbmouse.c read them.
   linuxmotehook (https://github.com/v1993/linuxmotehook, Apache-2.0) and
@@ -1019,7 +1024,7 @@ Protocol documentation references (no code from these projects ships)
   Mumble (https://github.com/mumble-voip/mumble, BSD 3-Clause): the
   Logitech G-key SDK library search order and shutdown lifecycle, read
   alongside LogitechGkeyLib.h from the SDK itself, which defines the event
-  word. PadForge loads the library Logitech Gaming Software installs at
+  word. PadMorph loads the library Logitech Gaming Software installs at
   run time and ships no Logitech binary.
   Nintendo_Switch_Reverse_Engineering
   (https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering, no
@@ -1035,18 +1040,18 @@ Protocol documentation references (no code from these projects ships)
   (https://github.com/Cyclops-11B/FalconJoyForce1.0), both by Cyclops-11B with
   no license published, CHAI3D (https://github.com/chai3d/chai3d, BSD
   3-Clause) and libnifalcon (https://github.com/libnifalcon/libnifalcon, BSD).
-  PadForge loads the Force Dimension library the user installs.
+  PadMorph loads the Force Dimension library the user installs.
   obs-browser (https://github.com/obsproject/obs-browser, GPL-2.0-or-later):
   OBS's browser cancels a page whose certificate it does not trust, so the
   controller picture page for an OBS browser source is served on the plain
   address.
   OpenRGB (https://gitlab.com/CalcProgrammer1/OpenRGB, GPL-2.0-or-later):
   detection rules, report frames, LED tables and key layouts for the lighting
-  families PadForge drives directly, ported and generated from OpenRGB at commit
+  families PadMorph drives directly, ported and generated from OpenRGB at commit
   252dbed4, DualSense and DualShock 4 lightbar output-report byte usage, and the
   Logitech HID++ 0x8070 lighting frames and collection layout.
   The generated tables, whose header comments name OpenRGB, and the family
-  classes that cite OpenRGB source lines are GPL-2.0-or-later. PadForge's
+  classes that cite OpenRGB source lines are GPL-2.0-or-later. PadMorph's
   other files stay under the license at the top of this file.
   OpenTabletDriver (https://github.com/OpenTabletDriver/OpenTabletDriver,
   LGPL-3.0): the elevated update-verb pattern behind the in-app updater's
@@ -1057,7 +1062,7 @@ Protocol documentation references (no code from these projects ships)
   VirtualDesktop-OpenXR (https://github.com/mbucchia/VirtualDesktop-OpenXR,
   MIT): the runtime negotiation interface, structure layout, registry keys
   and performance-counter time conversion behind headset and motion
-  controller input. PadForge talks to the runtime installed on the user's
+  controller input. PadMorph talks to the runtime installed on the user's
   own machine and ships no Khronos binary.
   Peripheral output references: the Logitech HID++ haptic, lighting, pairing
   and battery frames, read from Solaar (https://github.com/pwr-Solaar/Solaar,
@@ -1082,7 +1087,7 @@ Protocol documentation references (no code from these projects ships)
   OpenRGB (https://gitlab.com/CalcProgrammer1/OpenRGB, GPL-2.0-or-later) and
   checked against uncoil (https://github.com/justinthevoid/uncoil,
   GPL-3.0-or-later), OpenSynapse (https://github.com/A1mAssist/OpenSynapse,
-  AGPL-3.0-only, MIT when PadForge read it), openrazer-win
+  AGPL-3.0-only, MIT when PadMorph read it), openrazer-win
   (https://github.com/Ar4ikov/openrazer-win, GPL-2.0-or-later), sanshoku
   (https://github.com/ushineko/sanshoku, MIT, ushineko), razer_test
   (https://github.com/z3ntu/razer_test, GPL-3.0-or-later, Luca Weiss) and
@@ -1187,7 +1192,7 @@ Protocol documentation references (no code from these projects ships)
   wider screen, as its overlays move their two halves, and the Touch
   Controller's touch rules, as its overlay reads a touch (input_driver.c).
   Ring-Con references: the Ring-Con start and stop sequences behind the SDL
-  fork's Switch driver and the strain scale PadForge reads, read from
+  fork's Switch driver and the strain scale PadMorph reads, read from
   demo-of-ring-con-with-web-hid
   (https://github.com/mascii/demo-of-ring-con-with-web-hid, no license
   published), Eden (https://git.eden-emu.dev/eden-emu/eden,
@@ -1306,7 +1311,7 @@ Protocol documentation references (no code from these projects ships)
   TUM Institute of Automotive Technology). The tire's trail, from Hans B.
   Pacejka, Tire and Vehicle Dynamics. The road grip figures, from J. Y. Wong,
   Theory of Ground Vehicles, 2nd ed. (1993), as reproduced at
-  https://hpwizard.com/tire-friction-coefficient.html. PadForge takes
+  https://hpwizard.com/tire-friction-coefficient.html. PadMorph takes
   figures from them and ships none of their code.
   Thumbstick Deadzones (https://github.com/Minimuino/thumbstick-deadzones,
   GFDL-1.3-or-later for its article and GPL-3.0-or-later for its code, Carlos
@@ -1380,7 +1385,7 @@ Protocol documentation references (no code from these projects ships)
   impulse-trigger 9-byte report and its write path.
   Xbox controller references: the protocols behind the SDL fork's original
   Xbox, Steel Battalion, Xbox 360 chatpad and Xbox 360 uDraw drivers, and
-  the Xbox 360 receivers PadForge binds to Windows' own driver, read from
+  the Xbox 360 receivers PadMorph binds to Windows' own driver, read from
   brandonw.net (https://brandonw.net/udraw/, no license published), Chatpad
   Super Driver (https://github.com/GAFBlizzard/chatpad-super-driver, MIT),
   Cxbx-Reloaded (https://github.com/Cxbx-Reloaded/Cxbx-Reloaded,
@@ -1417,7 +1422,7 @@ Protocol documentation references (no code from these projects ships)
   xone and xow (https://github.com/medusalix/xone,
   https://github.com/medusalix/xow, GPL-2.0-or-later): GIP LED command
   documentation corroborating xbledctl.
-  PadForge's implementations are original C# and contain no code from
+  PadMorph's implementations are original C# and contain no code from
   these projects.
 
 psmoveapi
@@ -1428,7 +1433,7 @@ psmoveapi
   EXT accessory handshake behind the Sharp Shooter and Racing Wheel,
   cross-checked against the moveonpc wiki
   (https://github.com/nitsch/moveonpc/wiki, no license published).
-  PadForge's implementation is original C#.
+  PadMorph's implementation is original C#.
   Licensed under the BSD 2-Clause License
 
 $Q Super-Quick Recognizer
@@ -1457,13 +1462,13 @@ QR-Code-generator
   https://github.com/nayuki/QR-Code-generator
   Copyright (c) Project Nayuki. The byte-mode QR encoder for the Web
   Controller's addresses is a C# port of this reference implementation
-  (PadForge.Services.QrCode).
+  (PadMorph.Services.QrCode).
   Licensed under the MIT License
 
 SAxense
   https://apps.sdore.me/SAxense (https://github.com/egormanga/SAxense)
   By egormanga. DualSense Bluetooth audio research: the multiplexed
-  packet transport the controller speaker stream rides on. PadForge's
+  packet transport the controller speaker stream rides on. PadMorph's
   implementation is original C#.
   Licensed under MPL-2.0
 
@@ -1475,8 +1480,8 @@ SDL3
 SDL_GameControllerDB
   https://github.com/mdqinc/SDL_GameControllerDB
   Copyright (C) 1997-2025 Sam Lantinga <slouken@libsdl.org>
-  Community gamepad mapping database. PadForge's bundled
-  gamecontrollerdb_padforge.txt extends it.
+  Community gamepad mapping database. PadMorph's bundled
+  gamecontrollerdb_padmorph.txt extends it.
   Licensed under the zlib License
 
 SIPSorcery
@@ -1518,7 +1523,7 @@ SteamKit2
 Theme pictures
   Each of the ten starter themes ships one picture inside the executable,
   cropped, toned and faded to fit behind the page, with its franchise's
-  logo. The pictures keep their own terms and are not under PadForge's
+  logo. The pictures keep their own terms and are not under PadMorph's
   license.
 
   Sonic the Hedgehog, Blue Blur: a frame of the Sonic Frontiers trailer
@@ -1614,7 +1619,7 @@ Valve Steam Controller CAD
   Valve's March 2016 Steam Controller CAD release (2015 pad)
   Copyright 2016 and 2026 Valve Corporation
   The Steam Controller (2015) and Steam Controller (2026) 3D models are
-  meshed from Valve's published STEP files. PadForge is not associated
+  meshed from Valve's published STEP files. PadMorph is not associated
   with or endorsed by Valve.
   Licensed under CC BY-NC-SA 4.0
 
@@ -1663,7 +1668,7 @@ xbledctl
 
 Zacksly Icon Pack
   https://zacksly.itch.io/
-  By Zacksly. PadForge's stick and trigger icon geometry derives from the
+  By Zacksly. PadMorph's stick and trigger icon geometry derives from the
   pack's Xbox Series icons.
   Licensed under CC BY 3.0
 
@@ -1671,7 +1676,7 @@ Zergatul.Obs.InputOverlay
   https://github.com/Zergatul/Zergatul.Obs.InputOverlay
   Copyright (c) 2021 Igor Budzhak. The mouse artwork in the
   Keyboard + Mouse visualization is rendered from this project's
-  mouse.svg (PadForge.App/Views/MouseArt.g.cs).
+  mouse.svg (PadMorph.App/Views/MouseArt.g.cs).
   Licensed under the MIT License
 
 ZstdSharp
@@ -1685,7 +1690,7 @@ ZstdSharp
 Special Thanks
   TechAntohere (https://github.com/TechAntohere, u/Idkiamaguy645)
   Shared his DualSense Bluetooth findings and testing, and pointed
-  PadForge to the working speaker recipe.
+  PadMorph to the working speaker recipe.
 
 --------------------------------------------------------------------------------
 
@@ -1928,7 +1933,7 @@ DEALINGS IN THE SOFTWARE.
 --------------------------------------------------------------------------------
 
 BSD 2-Clause License (the pcsc-sharp WinSCard interop compiled into
-PadForge, and usbip-win2, redistributed in binary form inside
+PadMorph, and usbip-win2, redistributed in binary form inside
 HIDMaestro.Core.dll)
 ===================================================================
 
@@ -2144,7 +2149,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-GNU Affero General Public License v3.0 (HallJoy, the source of PadForge's ported analog keyboard routes)
+GNU Affero General Public License v3.0 (HallJoy, the source of PadMorph's ported analog keyboard routes)
 ========================================================================================================
 
                     GNU AFFERO GENERAL PUBLIC LICENSE
@@ -3156,7 +3161,7 @@ Public License instead of this License.
 
 --------------------------------------------------------------------------------
 
-GNU General Public License v3.0 (ApexSenseBridge, the source of PadForge's ported Flydigi Apex trigger, haptic and lighting code)
+GNU General Public License v3.0 (ApexSenseBridge, the source of PadMorph's ported Flydigi Apex trigger, haptic and lighting code)
 ===================================================================================================================================
 
                     GNU GENERAL PUBLIC LICENSE
@@ -4611,8 +4616,8 @@ easyloggingpp, Microsoft Detours, neflib and Windows Implementation
 Libraries code inside it, the .NET runtime and WinRT.Runtime, the Windows
 MIDI Services projection, winpthreads, WPF UI with the components inside
 Wpf.Ui.dll, and ZstdSharp, all redistributed in binary form, and xbledctl,
-whose packet layout PadForge's writer derives. The same notice covers the
-other MIT-licensed code and artwork that PadForge ports or embeds, each
+whose packet layout PadMorph's writer derives. The same notice covers the
+other MIT-licensed code and artwork that PadMorph ports or embeds, each
 named above)
 ==========================================================================
 
@@ -4662,7 +4667,7 @@ Copyright (c) 2019 S. Bäumlisberger
 Copyright (c) 2020 Microsoft Corporation
   (fluentui-system-icons, inside Wpf.Ui.dll)
 Copyright (c) 2026 Leclowndu93150
-  (xbledctl, from which PadForge's Guide button LED writer derives its
+  (xbledctl, from which PadMorph's Guide button LED writer derives its
   packet layout)
 Copyright (c) 2021 Oleg Stepanischev
   (ZstdSharp)

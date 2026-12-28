@@ -1,0 +1,1994 @@
+[
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableWebController_1488",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableWebController"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableWebControllerPlainHttp_1608",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableWebControllerPlainHttp"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_WebControllerPlainHttpLocalOnly_1615",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "WebControllerPlainHttpLocalOnly"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableRemoteLink_1578",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableRemoteLink"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_AutoReconnect_1581",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "AutoReconnect"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_SettingsViewModel_IdentityProtectionModeIndex_1638",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "IdentityProtectionModeIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_RemoteLinkTrustedPeer_Name_1678",
+    "Owner": "PadMorph.ViewModels.RemoteLinkTrustedPeer",
+    "Property": "Name"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_RemoteLinkTrustedPeer_AllowRemoteAssignments_1685",
+    "Owner": "PadMorph.ViewModels.RemoteLinkTrustedPeer",
+    "Property": "AllowRemoteAssignments"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableDsuMotionServer_1896",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableDsuMotionServer"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableGameModServer_2230",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableGameModServer"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_GameModDsxStandIn_2246",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "GameModDsxStandIn"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableGameTelemetry_2300",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableGameTelemetry"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableTwitchChat_2245",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableTwitchChat"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TwitchChatClaimApprovalIndex_2289",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TwitchChatClaimApprovalIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableMenuOverlay_2023",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableMenuOverlay"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableShiftLayerFlyout_2026",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableShiftLayerFlyout"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableProfileOverlay_2029",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableProfileOverlay"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableControllersOverlay_2039",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableControllersOverlay"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableDeviceDisconnectedOverlay_2032",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableDeviceDisconnectedOverlay"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableDeviceConnectedOverlay_2035",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableDeviceConnectedOverlay"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableUnmappedDeviceOverlay_62301",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableUnmappedDeviceOverlay"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_UnmappedDeviceOverlayKinds_62302",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "UnmappedDeviceOverlayKinds"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_OverlayDurationSeconds_62303",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "OverlayDurationSeconds"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_OverlayOutputIndex_62304",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "OverlayOutputIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableTouchpadOverlay_2045",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableTouchpadOverlay"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamRapidTriggerDistance_4316",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamRapidTriggerDistance"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamRate_4305",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamRate"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamSticky_4308",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamSticky"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamMin_4311",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamMin"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamMax_4314",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamMax"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamAttackTime_4288",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamAttackTime"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamReleaseTime_4292",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamReleaseTime"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamReverseMultiplier_4296",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamReverseMultiplier"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamAutocenter_4299",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamAutocenter"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_InvertOutput_5776",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "InvertOutput"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_ParamMouseSpeedSensitivity",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "ParamMouseSpeedSensitivity"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_ParamMouseBackToCenter",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "ParamMouseBackToCenter"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_ParamAxisRelative",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "ParamAxisRelative"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_ParamTravelCounts",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "ParamTravelCounts"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_ParamTravelCentering",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "ParamTravelCentering"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_ParamTravelReturnTime",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "ParamTravelReturnTime"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_ParamTravelSteer",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "ParamTravelSteer"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_TravelSteerInputChoice",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "TravelSteerInputChoice"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_ParamMousePositionAnchor",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "ParamMousePositionAnchor"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_ParamTravelSmoothingMs",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "ParamTravelSmoothingMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_ParamTravelLockAtSpeed",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "ParamTravelLockAtSpeed"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_Kind_4282",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "Kind"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamUpInputChoice_5577",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamUpInputChoice"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamDownInputChoice_5618",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamDownInputChoice"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_ParamModifierInputChoice_5659",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "ParamModifierInputChoice"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_LineInvert_6001",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "LineInvert"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_LineHalf_6002",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "LineHalf"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingSourceItem_LineBidirectional_6003",
+    "Owner": "PadMorph.ViewModels.MappingSourceItem",
+    "Property": "LineBidirectional"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_CombineMode_4340",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "CombineMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_NoInherit_5788",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "NoInherit"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_MotionResponse_4614",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "MotionResponse"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_MotionSpeed_4624",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "MotionSpeed"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_MotionMinSpeed_4630",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "MotionMinSpeed"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_MotionAngle_4639",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "MotionAngle"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_MotionDeadzone_4646",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "MotionDeadzone"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MappingItem_CombineExpression_4415",
+    "Owner": "PadMorph.ViewModels.MappingItem",
+    "Property": "CombineExpression"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_ProfileId_490",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "ProfileId"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_KbmSurfaces_531",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "KbmSurfaces"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_KbmKeyboardDevice",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "KbmKeyboardDevice"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_KbmMouseDevice",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "KbmMouseDevice"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_SteeringLockLightbarColorSource_6735",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "SteeringLockLightbarColorSource"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_SteeringLockLightbarColor_6775",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "SteeringLockLightbarColor"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_FalconFeel_13111",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "FalconFeel"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_FalconKickButton_13112",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "FalconKickButton"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_FalconBraceButton_13113",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "FalconBraceButton"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_FalconPreloadButton_13114",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "FalconPreloadButton"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_TriggerRumbleFold_7249",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "TriggerRumbleFold"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_SwapMotors_7252",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "SwapMotors"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_ConstantForceEnabled_7429",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "ConstantForceEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_AudioRumbleEnabled_7522",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "AudioRumbleEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_ImpulseSwapTriggers_10319",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "ImpulseSwapTriggers"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_AtVibrationToImpulse_10325",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "AtVibrationToImpulse"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_ConstantTriggerForceEnabled_10404",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "ConstantTriggerForceEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_AudioRumbleTriggersEnabled_10447",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "AudioRumbleTriggersEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_WheelRotationRangeEnabled_12112",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "WheelRotationRangeEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_CenteringMode",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "CenteringMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_CenteringVehicle",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "CenteringVehicle"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_CenteringSpeedSource",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "CenteringSpeedSource"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_CenteringWeight",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "CenteringWeight"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_CenteringWheelRange",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "CenteringWheelRange"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_CenteringOnCenter",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "CenteringOnCenter"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_CenteringAssist",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "CenteringAssist"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_CenteringDamping",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "CenteringDamping"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_CenteringFriction",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "CenteringFriction"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_CenteringGrip",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "CenteringGrip"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_CenteringFixedSpeed",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "CenteringFixedSpeed"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_PadViewModel_CenteringWheelTorque",
+    "Owner": "PadMorph.ViewModels.PadViewModel",
+    "Property": "CenteringWheelTorque"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_DeviceSlotConfig_MicLedFollowDeviceId_9489",
+    "Owner": "PadMorph.ViewModels.DeviceSlotConfig",
+    "Property": "MicLedFollowDeviceId"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_EqBandVm_Enabled_11933",
+    "Owner": "PadMorph.ViewModels.EqBandVm",
+    "Property": "Enabled"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_EqBandVm_Type_11940",
+    "Owner": "PadMorph.ViewModels.EqBandVm",
+    "Property": "Type"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_EqBandVm_FrequencyHz_11948",
+    "Owner": "PadMorph.ViewModels.EqBandVm",
+    "Property": "FrequencyHz"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_EqBandVm_GainDb_11950",
+    "Owner": "PadMorph.ViewModels.EqBandVm",
+    "Property": "GainDb"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_EqBandVm_Q_11952",
+    "Owner": "PadMorph.ViewModels.EqBandVm",
+    "Property": "Q"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroItem_IsEnabled_1284",
+    "Owner": "PadMorph.ViewModels.MacroItem",
+    "Property": "IsEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_TriggerInputEntry_Invert_1825",
+    "Owner": "PadMorph.ViewModels.MacroItem+TriggerInputEntry",
+    "Property": "Invert"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_TriggerInputEntry_HalfAxis_1828",
+    "Owner": "PadMorph.ViewModels.MacroItem+TriggerInputEntry",
+    "Property": "HalfAxis"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_TriggerInputEntry_Bidirectional_1833",
+    "Owner": "PadMorph.ViewModels.MacroItem+TriggerInputEntry",
+    "Property": "Bidirectional"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroItem_TriggerMode_1297",
+    "Owner": "PadMorph.ViewModels.MacroItem",
+    "Property": "TriggerMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroItem_TriggerExpression_1419",
+    "Owner": "PadMorph.ViewModels.MacroItem",
+    "Property": "TriggerExpression"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroExpressionVariable_Source_1644",
+    "Owner": "PadMorph.ViewModels.MacroExpressionVariable",
+    "Property": "Source"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroExpressionVariable_TelemetryChannel_1648",
+    "Owner": "PadMorph.ViewModels.MacroExpressionVariable",
+    "Property": "TelemetryChannel"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroExpressionVariable_ScriptValue_1649",
+    "Owner": "PadMorph.ViewModels.MacroExpressionVariable",
+    "Property": "ScriptValue"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroExpressionVariable_DeviceGuid_1650",
+    "Owner": "PadMorph.ViewModels.MacroExpressionVariable",
+    "Property": "DeviceGuid"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroExpressionVariable_OutputChannel_1658",
+    "Owner": "PadMorph.ViewModels.MacroExpressionVariable",
+    "Property": "OutputChannel"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_DisconnectTarget_2024",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "DisconnectTarget"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_DisconnectDeviceGuid_2038",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "DisconnectDeviceGuid"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ProgramPath_2054",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ProgramPath"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ProgramArgs_2062",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ProgramArgs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ProgramWorkingDir_2070",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ProgramWorkingDir"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_TextContent_2091",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "TextContent"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_TextPerCharDelayMs_2103",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "TextPerCharDelayMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SetGyroEngagedMode_2116",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SetGyroEngagedMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_CursorRecenterMode_2159",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "CursorRecenterMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_CursorPinMode_2175",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "CursorPinMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_CursorPinX_2185",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "CursorPinX"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_CursorPinY_2191",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "CursorPinY"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_CursorClampMode_2207",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "CursorClampMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_MouseX_2239",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "MouseX"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_MouseY_2245",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "MouseY"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_NudgeDx_2264",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "NudgeDx"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_NudgeDy_2270",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "NudgeDy"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_CycleStepsCsv_2286",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "CycleStepsCsv"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_CycleWrap_2289",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "CycleWrap"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_PulseWhileLatched_2301",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "PulseWhileLatched"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_PressureScaledRate_2326",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "PressureScaledRate"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_TurboRateCurve_2344",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "TurboRateCurve"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SourceDeviceGuid_2373",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SourceDeviceGuid"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SourceDeviceAxisIndex_2383",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SourceDeviceAxisIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_KeyString_2436",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "KeyString"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_DurationMs_2459",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "DurationMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_KeyColorTargets_55701",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "KeyColorTargets"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_KeyColorStyle_55702",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "KeyColorStyle"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_KeyColorHold_55703",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "KeyColorHold"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_KeyColorMs_55704",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "KeyColorMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_KeyColorRest_55705",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "KeyColorRest"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_KeyRestColor_55706",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "KeyRestColor"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_KeyColorTargets_55707",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "KeyColorTargets"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_DreamcastFrames_3301",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "DreamcastFrames"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_DreamcastFrameMs_3302",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "DreamcastFrameMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_DreamcastRepeat_3303",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "DreamcastRepeat"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ScreenKind_13101",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ScreenKind"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ProfileShortcutMode_2980",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ProfileShortcutMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ScreenOverlayNumber_55709",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ScreenOverlayNumber"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_CrosshairNumber_14090",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "CrosshairNumber"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_TouchControllerPadStep_14852",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "TouchControllerPadStep"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ScreenFrames_13102",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ScreenFrames"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ScreenFrameMs_13103",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ScreenFrameMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ScreenRepeat_13104",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ScreenRepeat"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ScreenMode_13105",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ScreenMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_StopwatchAction_13106",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "StopwatchAction"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_PanDirection_13107",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "PanDirection"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_PanStep_13108",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "PanStep"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_LightbarHoldMode_2473",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "LightbarHoldMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_LightbarColorSource_2484",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "LightbarColorSource"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_LightbarHoldMs_2559",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "LightbarHoldMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_LightbarFadeMs_2570",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "LightbarFadeMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_LightbarTargetMode_2599",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "LightbarTargetMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_PointerSetMode_2687",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "PointerSetMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SwitchLayerMask_2712",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SwitchLayerMask"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_GuideLedPercent_2729",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "GuideLedPercent"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_RumbleHoldMode_2749",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "RumbleHoldMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_RumbleStrengthLeft_2760",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "RumbleStrengthLeft"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_RumbleStrengthRight_2770",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "RumbleStrengthRight"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_RumbleHoldMs_2781",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "RumbleHoldMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_RumbleFadeMs_2792",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "RumbleFadeMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_TriggerEffectSide_3300",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "TriggerEffectSide"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_TriggerEffectMode_3312",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "TriggerEffectMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_TriggerEffectHold_3349",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "TriggerEffectHold"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_TriggerEffectMs_3362",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "TriggerEffectMs"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_TriggerEffectSide_3384",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "TriggerEffectSide"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SoundFilePath_2824",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SoundFilePath"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SoundVolume_2834",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SoundVolume"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SoundLoop_2841",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SoundLoop"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_AxisTarget_2866",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "AxisTarget"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_AxisValuePercent_2882",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "AxisValuePercent"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_AxisTarget_2915",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "AxisTarget"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_AxisYieldToPhysical_2933",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "AxisYieldToPhysical"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_AxisValue_2943",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "AxisValue"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_WheelHorizontal_2946",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "WheelHorizontal"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_AxisSource_2957",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "AxisSource"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_AxisTarget_2968",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "AxisTarget"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SourceDeviceGuid_2988",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SourceDeviceGuid"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SourceDeviceAxisIndex_2998",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SourceDeviceAxisIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_VolumeLimit_3024",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "VolumeLimit"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_InvertAxis_3031",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "InvertAxis"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ShowVolumeOsd_3033",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ShowVolumeOsd"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ProcessName_3051",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ProcessName"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_AxisSource_3058",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "AxisSource"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_AxisTarget_3069",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "AxisTarget"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SourceDeviceGuid_3089",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SourceDeviceGuid"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SourceDeviceAxisIndex_3099",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SourceDeviceAxisIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_VolumeLimit_3125",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "VolumeLimit"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_InvertAxis_3132",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "InvertAxis"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_AxisSource_3146",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "AxisSource"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_AxisTarget_3157",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "AxisTarget"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SourceDeviceGuid_3177",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SourceDeviceGuid"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_SourceDeviceAxisIndex_3187",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "SourceDeviceAxisIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_MouseSensitivity_3214",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "MouseSensitivity"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_InvertAxis_3219",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "InvertAxis"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_MouseButton_3233",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "MouseButton"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_Type_1980",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "Type"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroItem_LayerMask_1350",
+    "Owner": "PadMorph.ViewModels.MacroItem",
+    "Property": "LayerMask"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroItem_TriggerSource_1724",
+    "Owner": "PadMorph.ViewModels.MacroItem",
+    "Property": "TriggerSource"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroItem_TriggerAxisThreshold_1873",
+    "Owner": "PadMorph.ViewModels.MacroItem",
+    "Property": "TriggerAxisThreshold"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroItem_TriggerAxisDirectionIndex_1884",
+    "Owner": "PadMorph.ViewModels.MacroItem",
+    "Property": "TriggerAxisDirectionIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroItem_ConsumeTriggerButtons_1894",
+    "Owner": "PadMorph.ViewModels.MacroItem",
+    "Property": "ConsumeTriggerButtons"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroItem_RepeatMode_3262",
+    "Owner": "PadMorph.ViewModels.MacroItem",
+    "Property": "RepeatMode"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroItem_RepeatCount_3273",
+    "Owner": "PadMorph.ViewModels.MacroItem",
+    "Property": "RepeatCount"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_Enabled_12483",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "Enabled"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_OpenOnTextFocus",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "OpenOnTextFocus"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_HotbarWrap",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "HotbarWrap"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_HotbarDismissOnFire",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "HotbarDismissOnFire"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_HotbarRecenter",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "HotbarRecenter"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuCellItem_Label",
+    "Owner": "PadMorph.ViewModels.MenuCellItem",
+    "Property": "Label"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuCellItem_BindingKind",
+    "Owner": "PadMorph.ViewModels.MenuCellItem",
+    "Property": "BindingKind"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuCellItem_IconName",
+    "Owner": "PadMorph.ViewModels.MenuCellItem",
+    "Property": "IconName"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuCellItem_IconScalePercent_13029",
+    "Owner": "PadMorph.ViewModels.MenuCellItem",
+    "Property": "IconScalePercent"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_CellCount",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "CellCount"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_FunctionRow",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "FunctionRow"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_Suggestions",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "Suggestions"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_ShowOnWebController",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "ShowOnWebController"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_HasCenter",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "HasCenter"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_ShowLabels_12924",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "ShowLabels"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_PosXPercent_12937",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "PosXPercent"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_PosYPercent_12939",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "PosYPercent"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_ScalePercent_12954",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "ScalePercent"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MenuEditorItem_OpacityPercent_12971",
+    "Owner": "PadMorph.ViewModels.MenuEditorItem",
+    "Property": "OpacityPercent"
+  },
+  {
+    "File": "PadMorph.App/Views/ProfilesPage.xaml",
+    "Id": "Reset_SettingsViewModel_EnableAutoProfileSwitching_75",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "EnableAutoProfileSwitching"
+  },
+  {
+    "File": "PadMorph.App/Views/ProfilesPage.xaml",
+    "Id": "Reset_ProfileShortcutViewModel_SwitchMode_808",
+    "Owner": "PadMorph.ViewModels.ProfileShortcutViewModel",
+    "Property": "SwitchMode"
+  },
+  {
+    "File": "PadMorph.App/Views/ProfilesPage.xaml",
+    "Id": "Reset_ProfileShortcutViewModel_TargetProfileId_826",
+    "Owner": "PadMorph.ViewModels.ProfileShortcutViewModel",
+    "Property": "TargetProfileId"
+  },
+  {
+    "File": "PadMorph.App/Views/ProfilesPage.xaml",
+    "Id": "Reset_ProfileShortcutViewModel_TriggerDeviceGuid_835",
+    "Owner": "PadMorph.ViewModels.ProfileShortcutViewModel",
+    "Property": "TriggerDeviceGuid"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_SelectedLanguage_80",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "SelectedLanguage"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_SelectedThemeIndex_96",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "SelectedThemeIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_MinimizeToTray_118",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "MinimizeToTray"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_AlwaysShowTrayIcon_139",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "AlwaysShowTrayIcon"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_CheckForUpdatesAutomatically_4571",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "CheckForUpdatesAutomatically"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_InstallUpdatesAutomatically_4572",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "InstallUpdatesAutomatically"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_IncludePreReleaseUpdates_4573",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "IncludePreReleaseUpdates"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_ControllerDatabaseStatus_5971",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "ControllerDatabaseStatus"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_StartMinimized_132",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "StartMinimized"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_StartAtLogin_135",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "StartAtLogin"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_AutoStartEngine_151",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "AutoStartEngine"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_EnablePollingOnFocusLoss_154",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "EnablePollingOnFocusLoss"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_FlydigiEnhancedProtocol_158",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "FlydigiEnhancedProtocol"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_GKeysEnabled_186",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "GKeysEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_AnalogKeyboardsEnabled_188",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "AnalogKeyboardsEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_BlissBoxEnabled_189",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "BlissBoxEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_PollingRateHz_179",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "PollingRateHz"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_HmInactivityDestroyTimeoutSeconds_197",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "HmInactivityDestroyTimeoutSeconds"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_AssignOfferNewDevice_221",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "AssignOfferNewDevice"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_AssignOfferEmptySlot_225",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "AssignOfferEmptySlot"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_AssignOfferHome",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "AssignOfferHome"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_HandheldButtonsEnabled_245",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "HandheldButtonsEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_BatteryNotifyEnabled_261",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "BatteryNotifyEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_BatteryNotifyThreshold_269",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "BatteryNotifyThreshold"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_BatteryNotifyVibrate_276",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "BatteryNotifyVibrate"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_BatteryNotifyRepeatMinutes_277",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "BatteryNotifyRepeatMinutes"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_BatteryNotifyFull_278",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "BatteryNotifyFull"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_EnableInputHiding_348",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "EnableInputHiding"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_KeepHidHideCloaksBetweenLaunches_355",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "KeepHidHideCloaksBetweenLaunches"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_SteamVrInstallDir_535",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "SteamVrInstallDir"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_EnableCommunityConfigLookup_573",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "EnableCommunityConfigLookup"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_ShowLegacyWorkshopConfigs_581",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "ShowLegacyWorkshopConfigs"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_DiagnosticsLoggingEnabled_674",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "DiagnosticsLoggingEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_KeyboardScreensEnabled_13109",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "KeyboardScreensEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_NovintFalconEnabled_13110",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "NovintFalconEnabled"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_Enabled_58501",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "Enabled"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_StyleIndex_58502",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "StyleIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_Display_58503",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "Display"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_OffsetX_58504",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "OffsetX"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_Length_58505",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "Length"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_Radius_58510",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "Radius"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_Sides_58511",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "Sides"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_Thickness_58506",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "Thickness"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_Gap_58507",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "Gap"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_CenterDot_58508",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "CenterDot"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_TShape_58509",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "TShape"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_DotSize_58512",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "DotSize"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_ImagePath_58513",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "ImagePath"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_ImageWidth_58514",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "ImageWidth"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_KeepProportions_58515",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "KeepProportions"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_ColorHex_58516",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "ColorHex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_OpacityPercent_58517",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "OpacityPercent"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_Outline_58518",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "Outline"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_OutlineThickness_58519",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "OutlineThickness"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_OutlineHex_58520",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "OutlineHex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_Rotation_58521",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "Rotation"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_CrosshairItem_SmoothEdges_58522",
+    "Owner": "PadMorph.ViewModels.CrosshairItem",
+    "Property": "SmoothEdges"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_Enabled_58530",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "Enabled"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_ModeIndex_58531",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "ModeIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_FollowIndex_58532",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "FollowIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_Display_58533",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "Display"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_ZoomPercent_58534",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "ZoomPercent"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_LensShapeIndex_58535",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "LensShapeIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_LensWidth_58536",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "LensWidth"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_LensHeight_58538",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "LensHeight"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_Border_58539",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "Border"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_BorderThickness_58540",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "BorderThickness"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_BorderHex_58541",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "BorderHex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_SpotlightSize_58542",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "SpotlightSize"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_MagnifierItem_SpotlightDimPercent_58543",
+    "Owner": "PadMorph.ViewModels.MagnifierItem",
+    "Property": "SpotlightDimPercent"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_ProblemRecordingKeepLastMinute_59701",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "ProblemRecordingKeepLastMinute"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_ProblemRecordingHideTypedKeys_59702",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "ProblemRecordingHideTypedKeys"
+  },
+  {
+    "File": "PadMorph.App/Views/SettingsPage.xaml",
+    "Id": "Reset_SettingsViewModel_ProblemRecordingLeaveOut_60001",
+    "Owner": "PadMorph.ViewModels.SettingsViewModel",
+    "Property": "ProblemRecordingLeaveOut"
+  },
+  {
+    "File": "PadMorph.App/Views/PadPage.xaml",
+    "Id": "Reset_MacroAction_ProblemRecordingMode_59703",
+    "Owner": "PadMorph.ViewModels.MacroAction",
+    "Property": "ProblemRecordingMode"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableAutomation_59701",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableAutomation"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_AutomationLevel_59702",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "AutomationLevel"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnablePlugins_59703",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnablePlugins"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TestControllerOn_59704",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TestControllerOn"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_ReplayOn_59706",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "ReplayOn"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_ReplayRepeat_59707",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "ReplayRepeat"
+  },
+  {
+    "File": "PadMorph.App/Views/AssistantsWebSwitch.xaml",
+    "Id": "Reset_WebAccessViewModel_IsOn_60011",
+    "Owner": "PadMorph.ViewModels.WebAccessViewModel",
+    "Property": "IsOn"
+  },
+  {
+    "File": "PadMorph.App/Views/AssistantsWebSwitch.xaml",
+    "Id": "Reset_WebAccessViewModel_IsNetworkOn_60053",
+    "Owner": "PadMorph.ViewModels.WebAccessViewModel",
+    "Property": "IsNetworkOn"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_EnableTouchController_59901",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "EnableTouchController"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerOpacityPercent_59902",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerOpacityPercent"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerFadeIdleSeconds_59903",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerFadeIdleSeconds"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerFadeWhileOtherPlays_59904",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerFadeWhileOtherPlays"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerSizePercent_59905",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerSizePercent"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerLabelsIndex_59906",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerLabelsIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerNewSticksIndex_59907",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerNewSticksIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerNewDpadsIndex_59908",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerNewDpadsIndex"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerSlideBetweenButtons_59909",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerSlideBetweenButtons"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerPressSound_59910",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerPressSound"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerPressRumble_59911",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerPressRumble"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerDisplay_59912",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerDisplay"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerHideFromRecordings_59913",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerHideFromRecordings"
+  },
+  {
+    "File": "PadMorph.App/Views/ExtrasPage.xaml",
+    "Id": "Reset_DashboardViewModel_TouchControllerPadId_59914",
+    "Owner": "PadMorph.ViewModels.DashboardViewModel",
+    "Property": "TouchControllerPadId"
+  }
+]
