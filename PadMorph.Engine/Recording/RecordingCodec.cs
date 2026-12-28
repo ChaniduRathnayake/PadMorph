@@ -29,6 +29,16 @@ namespace PadMorph.Engine.Recording
         /// <summary>What the first line of every format starts with.</summary>
         public const string FirstLineStart = "PadMorph problem recording";
 
+        /// <summary>The same, in a recording PadForge made. PadMorph comes
+        /// from it and writes the same formats.</summary>
+        public const string PadForgeFirstLineStart = "PadForge problem recording";
+
+        /// <summary>True for the first line of a problem recording, one made
+        /// by PadMorph or by PadForge.</summary>
+        public static bool IsFirstLine(string line)
+            => line != null && (line.StartsWith(FirstLineStart, System.StringComparison.Ordinal)
+                || line.StartsWith(PadForgeFirstLineStart, System.StringComparison.Ordinal));
+
         /// <summary>The line under the status that says which parts the file
         /// holds (#600).</summary>
         public const string HoldsPrefix = "Holds: ";

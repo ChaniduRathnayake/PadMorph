@@ -87,6 +87,38 @@ namespace PadMorph.Engine.Common.Mapping
         private Dictionary<(int slot, string target, string layer, int srcIdx), RapidTriggerState> _rapidTriggerState
             = new();
 
+        // Turbo, Long Press, Short Press and Double Press, the Toggle latch's
+        // key, for the same reason.
+        private sealed class PressModeState
+        {
+            public string Kind;              // a change of mode starts over
+            public long Seq = -1;            // frame of the last read
+            public double Now;               // that frame's time, one for all its reads
+            public bool PrevPressed;         // previous frame's press, the OR of its reads
+            public bool CurPressed;          // this frame's press so far
+            public bool HeldOver;            // down since before reads began, so no press of its own
+            public bool Second;              // this press is a Double Press's second
+            public double PressedAt;
+            public double DownAt;            // the last frame the input was down
+            public double FirstPressAt = double.NegativeInfinity;
+            public double PulseUntil = double.NegativeInfinity;
+            public double Level;             // output while on, signed on an axis
+        }
+        private Dictionary<(int slot, string target, string layer, int srcIdx), PressModeState> _pressModeState
+            = new();
+
+        /// <summary>How long a Short Press holds its output, since the input
+        /// is already up when it is known to have been short. Long enough for
+        /// a game that reads at 30 frames a second.</summary>
+        internal const double ShortPressPulseMs = 50;
+
+        /// <summary>The press modes' clock, in milliseconds. A test's
+        /// seam.</summary>
+        internal System.Func<double> PressClock = PressClockNow;
+
+        private static double PressClockNow()
+            => System.Diagnostics.Stopwatch.GetTimestamp() * 1000.0 / System.Diagnostics.Stopwatch.Frequency;
+
         /// <summary>The layer part of a per-row state key: the row's shift
         /// layer, with an unset one read as Base, the way the evaluator reads
         /// a row's layer.</summary>
@@ -372,6 +404,7 @@ namespace PadMorph.Engine.Common.Mapping
             _rampedReplay = new();
             _toggleState = new();
             _rapidTriggerState = new();
+            _pressModeState = new();
         }
 
         /// <summary>Drops all steering + flick state for a slot. Called on profile switch.</summary>
@@ -394,6 +427,7 @@ namespace PadMorph.Engine.Common.Mapping
             _rampedReplay = Without(_rampedReplay, slot, null);
             _toggleState = Without(_toggleState, slot, null);
             _rapidTriggerState = Without(_rapidTriggerState, slot, null);
+            _pressModeState = Without(_pressModeState, slot, null);
         }
 
         /// <summary>Drops steering state for one (slot, target). The
@@ -414,6 +448,7 @@ namespace PadMorph.Engine.Common.Mapping
             _rampedReplay = Without(_rampedReplay, slot, target ?? "");
             _toggleState = Without(_toggleState, slot, target ?? "");
             _rapidTriggerState = Without(_rapidTriggerState, slot, target ?? "");
+            _pressModeState = Without(_pressModeState, slot, target ?? "");
         }
 
         /// <summary>Drops the captured MotionLean neutral orientations (the
@@ -824,6 +859,85 @@ namespace PadMorph.Engine.Common.Mapping
             }
             st.Mode = mode;
             st.Extremum = extremum;
+        }
+
+        /// <summary>
+        /// Advances a press mode with one read of its input and returns the
+        /// output: <paramref name="level"/>, or 0 while off.
+        /// <paramref name="ms"/> is the mode's time.
+        /// <list type="bullet">
+        /// <item>Turbo: on for the first half of each period, from the press
+        /// on, for as long as the input is held.</item>
+        /// <item>LongPress: on once the input has been held that long, until
+        /// it is let go.</item>
+        /// <item>ShortPress: a pulse (<see cref="ShortPressPulseMs"/>) once
+        /// the input is let go sooner than that.</item>
+        /// <item>DoublePress: on for a press that starts within that long of
+        /// the press before it, until it is let go. A third press starts a
+        /// new pair.</item>
+        /// </list>
+        /// The press is the OR of every read in one frame, as Toggle's is
+        /// (<see cref="TickToggle"/>), so its end shows on the next frame's
+        /// first read. A frame with no read at all puts the mode at rest. An
+        /// input already down when reads resume counts as held from then for
+        /// Turbo and LongPress, and is no press for the other two.
+        /// </summary>
+        public double TickPressMode(int slotIndex, string target, int sourceIndex,
+            string kind, int ms, bool pressed, double level, string layer = null)
+        {
+            var key = (slotIndex, target ?? "", LayerKey(layer), sourceIndex);
+            if (!_pressModeState.TryGetValue(key, out var st))
+                _pressModeState[key] = st = new PressModeState();
+            if (st.Seq != FrameSeq || !string.Equals(st.Kind, kind, System.StringComparison.Ordinal))
+            {
+                double now = PressClock();
+                if (st.Seq < 0 || FrameSeq - st.Seq > 1
+                    || !string.Equals(st.Kind, kind, System.StringComparison.Ordinal))
+                {
+                    st.Kind = kind;
+                    st.CurPressed = false;
+                    st.HeldOver = true;
+                    st.Second = false;
+                    st.FirstPressAt = st.PulseUntil = double.NegativeInfinity;
+                }
+                else if (!st.CurPressed)
+                {
+                    // Up on the last frame. Let go on it, if down before. The
+                    // press is as long as LongPress saw it, so of the two on
+                    // one button exactly one comes on.
+                    if (st.PrevPressed && !st.HeldOver && st.DownAt - st.PressedAt < ms)
+                        st.PulseUntil = now + ShortPressPulseMs;
+                    st.HeldOver = false;
+                    st.Second = false;
+                }
+                st.PrevPressed = st.CurPressed;
+                st.CurPressed = false;
+                st.Now = now;
+                st.Seq = FrameSeq;
+            }
+            if (pressed && !st.CurPressed)
+            {
+                st.CurPressed = true;
+                st.DownAt = st.Now;
+                if (!st.PrevPressed)
+                {
+                    st.PressedAt = st.Now;
+                    st.Level = level;
+                    if (!st.HeldOver)
+                    {
+                        st.Second = st.Now - st.FirstPressAt <= ms;
+                        st.FirstPressAt = st.Second ? double.NegativeInfinity : st.Now;
+                    }
+                }
+            }
+            bool on = kind switch
+            {
+                "Turbo" => st.CurPressed && (st.Now - st.PressedAt) % ms < ms / 2.0,
+                "LongPress" => st.CurPressed && st.Now - st.PressedAt >= ms,
+                "ShortPress" => st.Now < st.PulseUntil,
+                _ => st.CurPressed && st.Second,
+            };
+            return on ? st.Level : 0;
         }
 
         // ── Steering kind ticks (v3.4 #94) ──

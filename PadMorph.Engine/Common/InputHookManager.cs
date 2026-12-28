@@ -136,6 +136,7 @@ namespace PadMorph.Engine.Common
         private const int WM_SYSKEYUP = 0x0105;
 
         // Mouse messages
+        private const int WM_MOUSEMOVE = 0x0200;
         private const int WM_LBUTTONDOWN = 0x0201;
         private const int WM_LBUTTONUP = 0x0202;
         private const int WM_RBUTTONDOWN = 0x0204;
@@ -727,6 +728,9 @@ namespace PadMorph.Engine.Common
             // prefix key is replayed later with the tag above, as the
             // physical key it was, at which point it re-enters here and
             // takes the normal consumption path below.
+            // AltGr reaches the hook with a left Ctrl nobody pressed, under
+            // its own scan code.
+            if (scanCode != 0x21D) CtrlAltTracker.Note(vk, isDown);
             if (ChordSwallows(vk, isDown, extraInfo, (flags & LLKHF_INJECTED) != 0,
                     ReplayIdentity(scanCode, flags)))
                 return true;
@@ -782,6 +786,17 @@ namespace PadMorph.Engine.Common
             if (nCode == HC_ACTION)
             {
                 int msg = (int)wParam;
+                if (msg == WM_MOUSEMOVE)
+                {
+                    // The common message by far: nothing is read off it unless
+                    // a mapping holds the pointer still.
+                    if (!_consumePaused && _suppressedMouseButtons.Contains(MouseMotionId))
+                    {
+                        var move = Marshal.PtrToStructure<MSLLHOOKSTRUCT>(lParam);
+                        if (HandleMouseMove(move.dwExtraInfo, move.flags)) return (IntPtr)1;
+                    }
+                    return CallNextHookEx(_mouseHook, nCode, wParam, lParam);
+                }
                 int buttonId = MouseMessageToButtonId(msg, lParam);
                 if (buttonId >= 0)
                 {
@@ -792,6 +807,31 @@ namespace PadMorph.Engine.Common
             }
             return CallNextHookEx(_mouseHook, nCode, wParam, lParam);
         }
+
+        /// <summary>The mouse's movement in the mouse sets, after its five
+        /// buttons: a mapping reads it and the mouse has Mute Mouse Movement
+        /// on.</summary>
+        public const int MouseMotionId = 5;
+
+        /// <summary>The mouse hook's decision for one move: true when the hook
+        /// swallows it, and the pointer stays where it is. Raw Input still
+        /// reports the movement, so the mapping goes on reading it.</summary>
+        internal static bool HandleMouseMove(IntPtr extraInfo, uint flags)
+        {
+            if (_consumePaused || !_suppressedMouseButtons.Contains(MouseMotionId)) return false;
+            // PadMorph's own pointer output moves on: SendInput's by its tag,
+            // the virtual HID mouse's by the report it noted.
+            if (extraInfo == OutputTag) return false;
+            // Touch and pen move the pointer too, and are not this mouse.
+            if (((ulong)extraInfo.ToInt64() & 0xFFFFFF00UL) == TouchOrPenSignature) return false;
+            // Another program's pointer output is no mouse movement either.
+            if ((flags & LLMHF_INJECTED) != 0) return false;
+            return !OwnHidOutput.TakeOwnMotion();
+        }
+
+        /// <summary>What Windows puts in the extra information of a mouse
+        /// event made from touch or pen (MI_WP_SIGNATURE).</summary>
+        private const ulong TouchOrPenSignature = 0xFF515700UL;
 
         /// <summary>The mouse hook's decision for one button event: true when
         /// the hook swallows it. Split from the callback so it runs without a

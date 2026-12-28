@@ -135,7 +135,7 @@ namespace PadMorph.Engine.Recording
         public string FirstLine { get; private set; } = string.Empty;
         public string StatusLine { get; private set; } = string.Empty;
         public bool IsRecording => StatusLine.StartsWith(RecordingCodec.StatusRecording, StringComparison.Ordinal);
-        public bool IsRecordingFile => FirstLine.StartsWith("PadMorph problem recording", StringComparison.Ordinal);
+        public bool IsRecordingFile => RecordingCodec.IsFirstLine(FirstLine);
 
         /// <summary>The parts the file says it holds. A format 1 file, which
         /// has no Holds line, holds every part.</summary>

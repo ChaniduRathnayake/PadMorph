@@ -31,6 +31,9 @@ namespace PadMorph.Engine.Data
         /// <c>"Toggle"</c> (#461, the Direct read latched by each press),
         /// <c>"RapidTrigger"</c> (#482, the Direct read, released and pressed
         /// again by small moves while the input stays past the deadzone),
+        /// <c>"Turbo"</c>, <c>"LongPress"</c>, <c>"ShortPress"</c> and
+        /// <c>"DoublePress"</c> (the Direct read, turned into output by when
+        /// it is pressed, see <see cref="ParamPressMs"/>),
         /// <c>"Incremental"</c>, <c>"InvertOnHold"</c>, <c>"Ramped"</c>, plus the
         /// steering kinds. Forward-compatible: unknown values treated as Direct.</summary>
         [XmlAttribute] public string Kind { get; set; } = "Direct";
@@ -228,6 +231,27 @@ namespace PadMorph.Engine.Data
         /// the input would release and press again on sensor noise.</summary>
         public static int EffectiveRapidTriggerDistance(int stored)
             => stored < 1 ? DefaultRapidTriggerDistance : System.Math.Min(stored, MaxRapidTriggerDistance);
+
+        // ─── Turbo, Long Press, Short Press and Double Press ───
+
+        /// <summary>The time of a press mode, in milliseconds: Turbo's
+        /// period, how long Long Press waits, how long a Short Press may
+        /// last, and the window for Double Press's second press. 0 is the
+        /// mode's default. Read through <see cref="EffectivePressMs"/>, by
+        /// those four kinds only.</summary>
+        [XmlAttribute, System.ComponentModel.DefaultValue(0)] public int ParamPressMs { get; set; }
+
+        /// <summary>The ends of <see cref="ParamPressMs"/>. A shorter Turbo
+        /// period than the low end is over before a game reads it.</summary>
+        public const int MinPressMs = 20, MaxPressMs = 5000;
+
+        /// <summary>The time the engine and the editors read for a stored
+        /// value: the kind's default for 0 or less, otherwise the value
+        /// inside its range. Long and Short Press share a default, so a
+        /// button with one of each always does one of the two.</summary>
+        public static int EffectivePressMs(string kind, int stored)
+            => stored > 0 ? System.Math.Clamp(stored, MinPressMs, MaxPressMs)
+                : kind switch { "Turbo" => 100, "DoublePress" => 300, _ => 400 };
 
         /// <summary>v3.2 per-source gyro sensitivity multiplier. Applied
         /// to the calibrated gyro rate during bipolar / unipolar coercion

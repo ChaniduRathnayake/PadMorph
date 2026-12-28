@@ -217,6 +217,39 @@ namespace PadMorph.Engine.Common
             }
         }
 
+        // Moves sent by the virtual HID mice that the hook has not seen yet,
+        // and when the last one went out.
+        private static int s_moves;
+        private static long s_movesUntil;
+
+        /// <summary>How long a sent move waits for its event. Short, so a move
+        /// Windows merged or dropped lets little physical movement
+        /// through.</summary>
+        internal const long MotionWindowMs = 100;
+
+        /// <summary>A virtual HID mouse is about to send a report that moves
+        /// the pointer.</summary>
+        public static void NoteMotion()
+        {
+            Volatile.Write(ref s_movesUntil, Clock() + MotionWindowMs);
+            // With no hook taking them the count would only grow.
+            if (Volatile.Read(ref s_moves) < 256) Interlocked.Increment(ref s_moves);
+        }
+
+        /// <summary>The mouse hook's question for a move: one sent move is
+        /// used up by a yes.</summary>
+        public static bool TakeOwnMotion()
+        {
+            if (Volatile.Read(ref s_moves) <= 0) return false;
+            if (Clock() > Volatile.Read(ref s_movesUntil))
+            {
+                Volatile.Write(ref s_moves, 0);
+                return false;
+            }
+            Interlocked.Decrement(ref s_moves);
+            return true;
+        }
+
         /// <summary>Forgets everything. For the tests only: a sender that
         /// goes away records its releases instead, since other slots may still
         /// hold keys.</summary>
@@ -225,6 +258,7 @@ namespace PadMorph.Engine.Common
             lock (s_lock)
             {
                 Clock = () => Environment.TickCount64;
+                Volatile.Write(ref s_moves, 0);
                 s_keys.Clear();
                 Array.Clear(s_buttonHeld);
                 Array.Clear(s_buttonPendingUps);

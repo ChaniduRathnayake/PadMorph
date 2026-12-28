@@ -2002,6 +2002,7 @@ namespace PadMorph.Engine
             // Keyboard sets on its records (RawInputDeviceKeyboard.cpp
             // 239-244), so its Shift lands on a side.
             state[KeyIndex(vk, makeCode & 0x7F, isE0)] = isDown;
+            PadMorph.Engine.Common.CtrlAltTracker.Note(vk, isDown);
         }
 
         /// <summary>The keyboard state index of Numpad Enter. Windows reports

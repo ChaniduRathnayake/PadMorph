@@ -593,6 +593,12 @@ namespace PadMorph.Engine.Data
         [XmlElement]
         public bool ConsumeInputEnabled { get; set; }
 
+        /// <summary>Whether the pointer stays still while a mapping reads this
+        /// mouse's movement (low-level hook, mice only).</summary>
+        [XmlElement]
+        public bool MuteMouseMovement { get; set; }
+        public bool ShouldSerializeMuteMouseMovement() => MuteMouseMovement;
+
         /// <summary>Whether the Devices page keeps this device in its Hidden
         /// fold rather than in its group (#611). Two readers: the Devices
         /// page folds it under Hidden, and the Unmapped Device Overlay leaves

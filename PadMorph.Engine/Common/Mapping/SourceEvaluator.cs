@@ -40,7 +40,14 @@ namespace PadMorph.Engine.Common.Mapping
             => string.IsNullOrEmpty(kind)
             || string.Equals(kind, "Direct", StringComparison.Ordinal)
             || string.Equals(kind, "Toggle", StringComparison.Ordinal)
-            || string.Equals(kind, "RapidTrigger", StringComparison.Ordinal);
+            || string.Equals(kind, "RapidTrigger", StringComparison.Ordinal)
+            || IsPressModeKind(kind);
+
+        /// <summary>True for the kinds that turn the Direct read into output
+        /// by when it is pressed: Turbo, Long Press, Short Press and Double
+        /// Press (<see cref="SourceKindRuntime.TickPressMode"/>).</summary>
+        public static bool IsPressModeKind(string kind)
+            => kind is "Turbo" or "LongPress" or "ShortPress" or "DoublePress";
 
         /// <summary>True for the Toggle kind (#461). Its read advances a
         /// latch, so a caller walking the slot's devices must read them
@@ -58,7 +65,7 @@ namespace PadMorph.Engine.Common.Mapping
         /// any-device source reads them all rather than stop at the first one
         /// that answers.</summary>
         public static bool ReadsEveryDevice(MappingSource source)
-            => IsToggleKind(source) || IsRapidTriggerKind(source);
+            => IsToggleKind(source) || IsRapidTriggerKind(source) || IsPressModeKind(source?.Kind);
 
         /// <summary>True for the kinds read through an Up and a Down key,
         /// Incremental and Ramp. Each key reads the controller it names
@@ -414,6 +421,19 @@ namespace PadMorph.Engine.Common.Mapping
                     return runtime.TickRapidTrigger(slotIndex, target, sourceIndex,
                         past, depth, RapidTriggerDistance(src), layer);
                 }
+                case "Turbo":
+                case "LongPress":
+                case "ShortPress":
+                case "DoublePress":
+                {
+                    // The Direct read decides the press, and its timing the
+                    // output. With no runtime (a preview) the press itself.
+                    bool pressed = DirectButton(state, src, globalThresholdPercent,
+                        slotIndex, target, sourceIndex, runtime, frameDeltaSeconds, evaluatedDeviceGuid, layer);
+                    if (runtime == null) return pressed;
+                    return runtime.TickPressMode(slotIndex, target, sourceIndex, src.Kind,
+                        MappingSource.EffectivePressMs(src.Kind, src.ParamPressMs), pressed, 1.0, layer) != 0;
+                }
                 case "Ramped":
                     // A ramped axis envelope has no defensible boolean reading; a
                     // button target gets nothing (issue #111). Picking a threshold
@@ -457,15 +477,21 @@ namespace PadMorph.Engine.Common.Mapping
             // is proportional movement, so the row reads it as Direct, the
             // Motion rows' one-way read included.
             if (kind == "RapidTrigger") kind = "Direct";
-            if (kind != "Toggle")
+            bool pressMode = IsPressModeKind(kind);
+            if (kind != "Toggle" && !pressMode)
                 return EvaluateBipolarKind(kind, state, src, slotIndex, target, sourceIndex,
                     runtime, frameDeltaSeconds, evaluatedDeviceGuid, oneWay, layer, rowSign);
 
             // Toggle latches the Direct read of the same input at full
-            // scale, in the direction the latching press pointed.
+            // scale, in the direction the latching press pointed. The press
+            // modes hold the same full scale while their timing says so.
             if (runtime == null) return 0f;
             float direct = EvaluateBipolarKind("Direct", state, src, slotIndex, target, sourceIndex,
                 runtime, frameDeltaSeconds, evaluatedDeviceGuid, oneWay, layer, rowSign);
+            if (pressMode)
+                return (float)runtime.TickPressMode(slotIndex, target, sourceIndex, kind,
+                    MappingSource.EffectivePressMs(kind, src.ParamPressMs),
+                    Math.Abs(direct) >= TogglePressLevel(src), direct < 0 ? -1.0 : 1.0, layer);
             return (float)runtime.TickToggle(slotIndex, target, sourceIndex,
                 Math.Abs(direct) >= TogglePressLevel(src), direct < 0 ? -1.0 : 1.0, layer);
         }
@@ -724,6 +750,19 @@ namespace PadMorph.Engine.Common.Mapping
                     float pull = DirectTrigger(state, src,
                         slotIndex, target, sourceIndex, runtime, frameDeltaSeconds, evaluatedDeviceGuid, layer);
                     return (float)runtime.TickToggle(slotIndex, target, sourceIndex,
+                        pull >= TogglePressLevel(src), 1.0, layer);
+                }
+                case "Turbo":
+                case "LongPress":
+                case "ShortPress":
+                case "DoublePress":
+                {
+                    // Full while the press's timing says so, at Toggle's press level.
+                    float pull = DirectTrigger(state, src,
+                        slotIndex, target, sourceIndex, runtime, frameDeltaSeconds, evaluatedDeviceGuid, layer);
+                    if (runtime == null) return pull;
+                    return (float)runtime.TickPressMode(slotIndex, target, sourceIndex, src.Kind,
+                        MappingSource.EffectivePressMs(src.Kind, src.ParamPressMs),
                         pull >= TogglePressLevel(src), 1.0, layer);
                 }
                 case "RapidTrigger":
