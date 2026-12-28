@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>இன்ஜின் நிறுத்தப்பட்டது</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>சாதனங்களுக்காகக் காத்திருக்கிறது</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>மெய்நிகர் கட்டுப்படுத்தி தோல்வியடைந்தது</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>செயலில்</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>இயங்குகிறது</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>துவக்குகிறது</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>மெய்நிகர் கட்டுப்படுத்திகள் இயக்கப்பட்டன</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>மெய்நிகர் கட்டுப்படுத்திகள் முடக்கப்பட்டன</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>குறிப்பிட்ட சுயவிவரம்</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>PadMorph-ஐக் காட்டு அல்லது மறை</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>மெய்நிகர் கட்டுப்படுத்திகளை ஆன் அல்லது ஆஃப் செய்</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>எல்லா மேக்ரோக்களையும் நிறுத்து அல்லது தொடர்</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>மேப்பிங்குகளைக் காட்டு அல்லது மறை</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>மேக்ரோக்கள் நிறுத்தப்பட்டன</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>மேக்ரோக்கள் தொடர்கின்றன</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Ctrl+Alt+Del அழுத்தினால் மறுமேப்பிங்கை நிறுத்து</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del எல்லா மேக்ரோக்களையும் நிறுத்தி, மெய்நிகர் கட்டுப்படுத்திகளை ஆஃப் செய்யும்.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del மறுமேப்பிங்கை நிறுத்தியது. தொடர மெய்நிகர் கட்டுப்படுத்திகளை மீண்டும் ஆன் செய்யவும்.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>சுட்டி இயக்கத்தைத் தடு</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>ஒரு மேப்பிங் இந்தச் சுட்டியின் இயக்கத்தைப் படிக்கும்போது சுட்டிக்காட்டியை அசையாமல் வைக்கும். எல்லாச் சுட்டிகளும் தடுக்கப்படும், சில கேம்கள் இயக்கத்தை இன்னும் காணும்.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>இணைக்கப்பட்ட எந்தச் சாதனமும்</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (இணைக்கப்படவில்லை)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>சாதனங்கள் பக்கத்தில் இல்லாத ஒரு சாதனம்</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>ஒரு ஜோடியின் இரு விசைகளும் பிடிக்கப்படும்போது கேம் எந்த அழுத்தத்தைப் பார்க்கும்</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>சிறிய ஸ்டிக் விலகலைப் பிடித்து, கேம்கள் கட்டுப்படுத்தி குறிப்புகளையே காட்டச் செய்யும்</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>செயலில்</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>இயங்குகிறது</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>செயலில்: {0} / {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>பட்டியலில் ஒரு மேக்ரோவைத் தேர்ந்தெடுக்கவும், அல்லது புதிதாக உருவாக்க மேக்ரோக்கள் என்பதன் அருகிலுள்ள + பொத்தானை அழுத்தவும்.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>மூலம்</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>ஷிஃப்ட் அடுக்குகள்</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>தலைகீழ்</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>உச்சம்</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>அணைந்துள்ளது</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>செயலற்றது</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>முன்னோட்டம்</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>கட்டுப்படுத்தி சோதனை</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>எல்லா பொத்தான்களையும் அழுத்தி, இரு ஸ்டிக்குகளையும் முழு வட்டமாகச் சுழற்றி, இரு ட்ரிகர்களையும் இழுக்கவும்.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>சோதிக்க ஒரு கட்டுப்படுத்தி அல்லது விசைப்பலகையை இணைக்கவும்.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>எஞ்சின் நிறுத்தப்பட்டுள்ளது, எனவே எதுவும் படிக்கப்படவில்லை.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>சோதித்த அனைத்தும் செயல்படுகின்றன.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} தானாகவே மீண்டும் அழுத்தப்பட்டது. பொத்தான் தேய்ந்திருக்கலாம்.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} சோதனை தொடங்கியதிலிருந்து அழுத்தப்பட்டுள்ளது.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>முழு வட்டமாகச் சுழற்றி, பின் விடவும்.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>நன்றாக மையத்திற்குத் திரும்புகிறது, எல்லா பக்கமும் விளிம்பை அடைகிறது.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>மையத்திலிருந்து {0}% விலகி நிற்கிறது. {1}% டெட்ஸோன் இதை மறைக்கும்.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>பலவீனமான திசையில் {0}% மட்டுமே அடைகிறது.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>முழுவதும் இழுத்து, பின் விடவும்.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>முழுவதும் இழுக்கிறது, பூஜ்ஜியத்திற்குத் திரும்புகிறது.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>{0}% மட்டுமே அடைகிறது.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>பூஜ்ஜியத்திற்குப் பதில் {0}% இல் நிற்கிறது.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>கூடுதல்</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>விருப்ப அம்சங்கள். ஒவ்வொன்றும் நீங்கள் இயக்கும் வரை ஒதுங்கியே இருக்கும்.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{1}-இல் {0} ஆன்</value></data>
@@ -2425,7 +2450,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>விடுவிக்க உள்ளீடு எவ்வளவு மேலெழ வேண்டும், அல்லது மீண்டும் அழுத்த எவ்வளவு கீழே செல்ல வேண்டும் என்பது, அதன் முழு நகர்வின் சதவீதமாக. உள்ளீடு டெட்ஜோனைக் கடந்து இருக்கும்போது இது பொருந்தும்.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>படிப்படி</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>பிடித்திருக்கும்போது தலைகீழாக்கு</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>நேரடி - மூல விவரிப்பியைப் படிக்கும். நிலைமாற்று - ஓர் அழுத்தம் வெளியீட்டை ஆன் நிலையில் வைத்திருக்கும், அடுத்த அழுத்தம் அதை விடுவிக்கும். ரேபிட் டிரிகர் - டெட்ஜோனைக் கடந்த பிறகு, சிறிய மேலெழுச்சி விடுவிக்கும், சிறிய அழுத்தம் மீண்டும் அழுத்தும். படிப்படி - மேல்/கீழ் பொத்தான்கள் மூலம் ஒரு திரட்டியைப் படிப்படியாக மாற்றும். பிடித்திருக்கும்போது தலைகீழாக்கு - ஒரு மாற்றிப் பொத்தான் பிடிக்கப்பட்டிருக்கும்போது வரிசையின் வெளியீட்டைத் திருப்பும். ரேம்ப் - மேல்/கீழ் திசை விசைகளால் இயக்கப்படும், நேர அடிப்படையிலான அச்சு என்வலப் (ஏற்றம் மற்றும் விடுவிப்பு).</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>நேரடி - மூல விவரிப்பியைப் படிக்கும். நிலைமாற்று - ஓர் அழுத்தம் வெளியீட்டை ஆன் நிலையில் வைத்திருக்கும், அடுத்த அழுத்தம் அதை விடுவிக்கும். ரேபிட் டிரிகர் - டெட்ஜோனைக் கடந்த பிறகு, சிறிய மேலெழுச்சி விடுவிக்கும், சிறிய அழுத்தம் மீண்டும் அழுத்தும். படிப்படி - மேல்/கீழ் பொத்தான்கள் மூலம் ஒரு திரட்டியைப் படிப்படியாக மாற்றும். பிடித்திருக்கும்போது தலைகீழாக்கு - ஒரு மாற்றிப் பொத்தான் பிடிக்கப்பட்டிருக்கும்போது வரிசையின் வெளியீட்டைத் திருப்பும். ரேம்ப் - மேல்/கீழ் திசை விசைகளால் இயக்கப்படும், நேர அடிப்படையிலான அச்சு என்வலப் (ஏற்றம் மற்றும் விடுவிப்பு). டர்போ - தூண்டி பிடிக்கப்பட்டிருக்கும் வரை, கீழே உள்ள இடைவெளியில் செயல்களை மீண்டும் மீண்டும் செய்யும். நீண்ட அழுத்தத்தில் - பிடிப்பு நேரம் முழுவதும் தூண்டி தொடர்ந்து பிடிக்கப்பட்ட பிறகு ஒருமுறை தூண்டப்படும். அதைவிடக் குறுகிய தட்டல் எதுவும் செய்யாது. குறுகிய அழுத்தத்தில் - பிடிப்பு நேரம் கடப்பதற்கு முன் தூண்டி விடப்படும்போது ஒருமுறை தூண்டப்படும். வரம்பைக் கடந்து பிடித்திருந்தால் எதுவும் தூண்டப்படாது, எனவே அதே பொத்தானில் நீண்ட அழுத்தத்தில் என்பதுடன் இணைத்தால் தட்டல்-அல்லது-பிடிப்பு கிடைக்கும். இரட்டை அழுத்தத்தில் - அழுத்தக் கால வரம்புக்குள் தூண்டி இருமுறை அழுத்தப்படும்போது தூண்டப்படும். இரண்டாவது அழுத்தத்தில் பிடித்திருந்தால், விடும் வரை செயலில் இருக்கும்.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>பிடித்திருக்கும்போது திரட்டியைப் படிப்படியாக உயர்த்தும் பொத்தான்</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>மேல்: பிடித்திருக்கும்போது திரட்டியைப் படிப்படியாக உயர்த்தும் பொத்தான்.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>பிடித்திருக்கும்போது திரட்டியைப் படிப்படியாகக் குறைக்கும் பொத்தான்</value></data>
@@ -2693,6 +2718,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>புதிய மேக்ரோ</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>மேக்ரோ {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>தூண்டியைப் பதிவுசெய்</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>கன்ட்ரோலர் அல்லது விசைப்பலகையில் ஒருமுறை செய்யுங்கள். Esc அல்லது நிறுத்து பதிவை முடிக்கும்.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>செயல்களைப் பதிவுசெய்</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>அமைக்கப்படவில்லை. பதிவுசெய் என்பதைக் கிளிக் செய்யவும்.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>பொத்தான் {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(ஏதுமில்லை)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph-ஆல் PadMorph.exe அருகில் உள்ள crash.log இ
   <data name="GetProfiles_Community" xml:space="preserve"><value>சமூகம்</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>கோப்பை இறக்குமதி செய்</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>சேமித்தால் நீங்கள் திருத்தக்கூடிய ஒரு சாதாரண சுயவிவரம் சேர்க்கப்படும்.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>உலை அணைந்துள்ளது</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>சமூக உள்ளமைவுகள்</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>சமூக உள்ளமைவுகளை உலாவும்போது PadMorph நேரடியாக Steam-உடன் இணையும், அதுவும் நீங்கள் தேடும்போது மட்டுமே, தொடக்கத்தில் ஒருபோதும் இல்லை.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>சமூக உள்ளமைவுகளை இயக்கு</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>கேம்களைத் தேடு</value></data>
@@ -6529,7 +6556,7 @@ PadMorph இப்போதே அவற்றை நிறுவல் நீ�
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>ஏற்றப்படும்போது இது இந்த நிரலைத் தொடங்கும்: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD இந்தக் கண்ட்ரோலரை கேம்களிடமிருந்து மறைத்தது. சாதனங்கள் பக்கத்தில் இதற்கு கேம்களிடமிருந்து மறை என்பதை இயக்குங்கள்.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph-இல் அப்படி ஒரு அமைப்பு இல்லை: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD சுட்டி இயக்கம் Windows-ஐ அடைவதைத் தடுத்தது. PadMorph விசைகளையும் சுட்டி பொத்தான்களையும் தடுக்கும், ஆனால் இயக்கத்தைத் தடுக்காது, எனவே சுட்டி தொடர்ந்து நகரும்.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD சுட்டி இயக்கம் Windows-ஐ அடைவதைத் தடுத்தது. அதையே செய்ய, சாதனங்கள் பக்கத்தில் சுட்டிக்கு “சுட்டி இயக்கத்தைத் தடு” என்பதை ஆன் செய்யவும்.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Xbox மெய்நிகர் கண்ட்ரோலரில் இயக்கம் இல்லை. இயக்கத்தை அனுப்ப PlayStation அல்லது Nintendo கண்ட்ரோலர் வகையைத் தேர்ந்தெடுங்கள்.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows ஒரு பொத்தான் மூலம் {0} சுயவிவரத்திலிருந்து இந்தச் சுயவிவரத்துக்குத் திரும்பியது. PadMorph-இல் இதைச் செய்ய, சுயவிவரங்கள் பக்கத்தில் இந்தச் சுயவிவரத்துக்கு ஒரு சுயவிவரக் குறுக்குவழியைச் சேர்க்கவும்.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

@@ -1803,7 +1803,7 @@ namespace PadMorph.Services
         {
             using var reader = new StreamReader(new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite), Encoding.UTF8);
             var lines = RecordingStore.FirstLines(reader, 2);
-            return lines.Count == 2 && lines[0].StartsWith(RecordingCodec.FirstLineStart, StringComparison.Ordinal)
+            return lines.Count == 2 && RecordingCodec.IsFirstLine(lines[0])
                 && lines[1].StartsWith(RecordingCodec.StatusRecording, StringComparison.Ordinal);
         }
     }

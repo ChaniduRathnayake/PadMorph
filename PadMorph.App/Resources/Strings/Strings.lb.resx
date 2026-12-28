@@ -428,7 +428,7 @@
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Live: {0} vun {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Wielt e Makro an der Lëscht aus, oder dréckt op + nieft Makroen, fir een unzeleeën.</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>Ausgab</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Kal</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Leerlaf</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Virschau</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Extraen</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Optional Funktiounen. Jiddereng bleift am Hannergrond, bis Dir se uschalt.</value></data>
@@ -2287,7 +2287,7 @@ Eng Kopie vun der viregter Versioun ass an dësem Dossier: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Wéi wäit d'Agab eropgoe muss, fir lasszeloossen, oder nees erofgedréckt muss ginn, fir nees ze drécken, a Prozent vun hirem ganze Wee. Gëllt, soulaang d'Agab iwwer der Doudzon bleift.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Inkrementell</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Beim Halen invertéieren</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direkt - liest de Quelldeskriptor. Ëmschalten - een Drock hält d'Ausgab un, deen nächsten Drock léisst se lass. Rapid Trigger - iwwer der Doudzon léisst e klengt Zréckgoe lass an e klengen Drock dréckt nees. Inkrementell - en Akkumulator mat Erop/Erof-Knäppercher no an no änneren. Beim Halen invertéieren - d'Ausgab vun der Zeil ëmdréinen, soulaang e Modifikatorknäppchen gehale gëtt. Rampe - eng zäitbaséiert Achskurv (Opbau an Ofbau), gesteiert vun Erop/Erof-Richtungstasten.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direkt - liest de Quelldeskriptor. Ëmschalten - een Drock hält d'Ausgab un, deen nächsten Drock léisst se lass. Rapid Trigger - iwwer der Doudzon léisst e klengt Zréckgoe lass an e klengen Drock dréckt nees. Inkrementell - en Akkumulator mat Erop/Erof-Knäppercher no an no änneren. Beim Halen invertéieren - d'Ausgab vun der Zeil ëmdréinen, soulaang e Modifikatorknäppchen gehale gëtt. Rampe - eng zäitbaséiert Achskurv (Opbau an Ofbau), gesteiert vun Erop/Erof-Richtungstasten. Turbo - Widderhëlt d'Aktiounen am Intervall ënnen, soulaang den Ausléiser gehale gëtt. Bei laangem Drock - Léist eemol aus, nodeems den Ausléiser ouni Ënnerbriechung fir d'Haltzäit gehale gouf. E méi kuerzt Tippen mécht näischt. Bei kuerzem Drock - Léist eemol aus, wann den Ausléiser lassgelooss gëtt, ier d'Haltzäit eriwwer ass. Wann een iwwer d'Schwell eraus hält, gëtt näischt ausgeléist, also gëtt d'Kombinatioun mat „Bei laangem Drock“ um selwechte Knäppchen Tippen oder Halen. Bei duebelem Drock - Léist aus, wann den Ausléiser zweemol bannent der Drockfënster gedréckt gëtt. Gëtt den zweeten Drock gehalen, bleift en aktiv bis zum Lassloossen.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Knäppchen, dat den Akkumulator beim Halen no an no erhéicht</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Erop: Knäppchen, dat den Akkumulator beim Halen no an no erhéicht.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Knäppchen, dat den Akkumulator beim Halen no an no reduzéiert</value></data>
@@ -4799,7 +4799,7 @@ PadMorph konnt d'Detailer net an crash.log nieft PadMorph.exe schreiwen. Fir dë
   <data name="GetProfiles_Community" xml:space="preserve"><value>Community</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Fichier importéieren</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Beim Späicheren entsteet en normaalt Profil, dat Dir ännere kënnt.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>D'Schmëdd ass kal</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Community-Konfiguratiounen</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>D'Duerchsiche vu Community-Konfiguratiounen verbënnt PadMorph direkt mat Steam, nëmme wann Dir sicht, ni beim Start.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Community-Konfiguratiounen aktivéieren</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Spiller sichen</value></data>

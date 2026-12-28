@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>ইঞ্জিন থেমে আছে</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>ডিভাইসের অপেক্ষায়</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>ভার্চুয়াল কন্ট্রোলার ব্যর্থ হয়েছে</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>গড়া চলছে</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>চলছে</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>প্রস্তুত হচ্ছে</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>ভার্চুয়াল কন্ট্রোলার সক্ষম</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>ভার্চুয়াল কন্ট্রোলার অক্ষম</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>নির্দিষ্ট প্রোফাইল</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>PadMorph দেখান বা লুকান</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>ভার্চুয়াল কন্ট্রোলার চালু বা বন্ধ করুন</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>সব ম্যাক্রো থামান বা আবার চালু করুন</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>ম্যাপিং দেখান বা লুকান</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>ম্যাক্রো থামানো হয়েছে</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>ম্যাক্রো আবার চালু হয়েছে</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Ctrl+Alt+Del চাপলে রিম্যাপিং থামান</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del সব ম্যাক্রো থামায় এবং ভার্চুয়াল কন্ট্রোলার বন্ধ করে।</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del রিম্যাপিং থামিয়েছে। আবার চালাতে ভার্চুয়াল কন্ট্রোলার চালু করুন।</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>মাউসের নড়াচড়া আটকান</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>কোনো ম্যাপিং এই মাউসের নড়াচড়া পড়ার সময় পয়েন্টার স্থির রাখে। সব মাউসই আটকে যায়, আর কিছু গেম তবু নড়াচড়া দেখতে পায়।</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>যেকোনো সংযুক্ত ডিভাইস</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (সংযুক্ত নেই)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>ডিভাইস পাতায় নেই এমন একটি ডিভাইস</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>জোড়ার দুটি কী একসঙ্গে ধরে রাখলে গেম কোন চাপটি দেখবে</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>স্টিকের সামান্য বিক্ষেপ ধরে রাখে, যাতে গেম কন্ট্রোলারের নির্দেশনা দেখায়</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>গড়া চলছে</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>চলছে</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>লাইভ: {0}, মোট {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>তালিকা থেকে একটি ম্যাক্রো নির্বাচন করুন, অথবা নতুন একটি তৈরি করতে “ম্যাক্রো”-এর পাশের + চাপুন।</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>কাঁচা</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>শিফট লেয়ার</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>উল্টো</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>শীর্ষ</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>ঠান্ডা</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>নিষ্ক্রিয়</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>প্রিভিউ</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>কন্ট্রোলার পরীক্ষা</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>প্রতিটি বোতাম চাপুন, দুটি স্টিক পুরো বৃত্তে ঘোরান এবং দুটি ট্রিগার টানুন।</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>পরীক্ষা করতে একটি কন্ট্রোলার বা কীবোর্ড সংযুক্ত করুন।</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>ইঞ্জিন বন্ধ, তাই কিছুই পড়া হচ্ছে না।</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>পরীক্ষিত সবকিছু কাজ করে।</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} নিজে থেকে আবার চাপল। বোতামটি ক্ষয়ে গিয়ে থাকতে পারে।</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} পরীক্ষার শুরু থেকে চাপা আছে।</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>পুরো বৃত্তে ঘোরান, তারপর ছেড়ে দিন।</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>ঠিকমতো কেন্দ্রে ফেরে এবং সব দিকে প্রান্তে পৌঁছায়।</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>কেন্দ্র থেকে {0}% দূরে থামে। {1}% ডেডজোন তা ঢেকে দেয়।</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>সবচেয়ে দুর্বল দিকে মাত্র {0}% পৌঁছায়।</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>পুরোটা টানুন, তারপর ছেড়ে দিন।</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>পুরোটা টানা যায় এবং শূন্যে ফেরে।</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>মাত্র {0}% পর্যন্ত পৌঁছায়।</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>শূন্যের বদলে {0}%-এ থামে।</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>এক্সট্রা</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>ঐচ্ছিক ফিচার। চালু না করা পর্যন্ত প্রতিটি আড়ালে থাকে।</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{1}টির মধ্যে {0}টি চালু</value></data>
@@ -2425,7 +2450,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>ছেড়ে দিতে ইনপুটকে কতটা উঠতে হবে, কিংবা আবার চাপতে কতটা নিচে নামতে হবে, তার পূর্ণ চলনের শতাংশ হিসেবে। ইনপুট ডেডজোনের পরে থাকা অবস্থায় এটি প্রযোজ্য।</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>বাড়ানো-কমানো</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>ধরে রাখলে উল্টানো</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>সরাসরি - উৎসের ডেসক্রিপ্টর পড়ে। টগল - এক চাপে আউটপুট চালু থাকে, পরের চাপে ছেড়ে দেয়। দ্রুত ট্রিগার - ডেডজোনের পরে সামান্য উঠলেই ছেড়ে দেয়, সামান্য চাপলেই আবার চাপে। বাড়ানো-কমানো - উপর/নিচ বোতাম দিয়ে একটি সঞ্চিত মান ধীরে ধীরে বাড়ায় বা কমায়। ধরে রাখলে উল্টানো - একটি মডিফায়ার বোতাম ধরে রাখা অবস্থায় সারির আউটপুট উল্টে দেয়। ক্রমবৃদ্ধি - সময়ভিত্তিক অক্ষ এনভেলপ (অ্যাটাক ও রিলিজ), যা উপর/নিচ দিকের কী দিয়ে চলে।</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>সরাসরি - উৎসের ডেসক্রিপ্টর পড়ে। টগল - এক চাপে আউটপুট চালু থাকে, পরের চাপে ছেড়ে দেয়। দ্রুত ট্রিগার - ডেডজোনের পরে সামান্য উঠলেই ছেড়ে দেয়, সামান্য চাপলেই আবার চাপে। বাড়ানো-কমানো - উপর/নিচ বোতাম দিয়ে একটি সঞ্চিত মান ধীরে ধীরে বাড়ায় বা কমায়। ধরে রাখলে উল্টানো - একটি মডিফায়ার বোতাম ধরে রাখা অবস্থায় সারির আউটপুট উল্টে দেয়। ক্রমবৃদ্ধি - সময়ভিত্তিক অক্ষ এনভেলপ (অ্যাটাক ও রিলিজ), যা উপর/নিচ দিকের কী দিয়ে চলে। টার্বো - ট্রিগার যতক্ষণ ধরে রাখা হয় ততক্ষণ নিচের ব্যবধানে অ্যাকশনগুলো পুনরাবৃত্তি করে। দীর্ঘ চাপে - ট্রিগার ধরে রাখার সময়জুড়ে একটানা ধরে রাখার পর একবার চালু হয়। তার চেয়ে ছোট ট্যাপে কিছু হয় না। ছোট চাপে - ধরে রাখার সময় পেরোনোর আগে ট্রিগার ছেড়ে দিলে একবার চালু হয়। থ্রেশহোল্ড পেরিয়ে ধরে রাখলে কিছুই চালু হয় না, তাই একই বোতামে “দীর্ঘ চাপে”-র সঙ্গে ব্যবহার করলে ট্যাপ ও ধরে রাখার আলাদা কাজ পাওয়া যায়। দুবার চাপে - চাপের সময়সীমার মধ্যে ট্রিগার দুবার চাপলে চালু হয়। দ্বিতীয় চাপে ধরে রাখলে ছেড়ে দেওয়া পর্যন্ত সক্রিয় থাকে।</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>যে বোতাম ধরে রাখলে সঞ্চিত মান ধীরে ধীরে বাড়ে</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>উপর: যে বোতাম ধরে রাখলে সঞ্চিত মান ধীরে ধীরে বাড়ে।</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>যে বোতাম ধরে রাখলে সঞ্চিত মান ধীরে ধীরে কমে</value></data>
@@ -2693,6 +2718,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>নতুন ম্যাক্রো</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>ম্যাক্রো {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>ট্রিগার রেকর্ড করুন</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>কন্ট্রোলার বা কীবোর্ডে একবার করে দেখান। Esc বা থামান চাপলে রেকর্ডিং শেষ হয়।</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>অ্যাকশন রেকর্ড করুন</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>সেট করা নেই। “রেকর্ড করুন”-এ ক্লিক করুন।</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>বোতাম {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(কোনোটিই নয়)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph বিস্তারিত PadMorph.exe-এর পাশের crash.l
   <data name="GetProfiles_Community" xml:space="preserve"><value>কমিউনিটি</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>ফাইল ইমপোর্ট করুন</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>সংরক্ষণ করলে একটি সাধারণ প্রোফাইল যোগ হয়, যা আপনি সম্পাদনা করতে পারবেন।</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>চুল্লি ঠান্ডা</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>কমিউনিটি কনফিগ</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>কমিউনিটি কনফিগ ব্রাউজ করলে PadMorph সরাসরি Steam-এ সংযুক্ত হয়, কেবল আপনি অনুসন্ধান করলেই, চালু হওয়ার সময় কখনো নয়।</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>কমিউনিটি কনফিগ সক্ষম করুন</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>গেম অনুসন্ধান করুন</value></data>
@@ -6529,7 +6556,7 @@ PadMorph কি এখনই সেগুলো আনইনস্টল কর�
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>লোড হওয়ার সময় এটি এই প্রোগ্রামটি চালু করে: {0}।</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD এই কন্ট্রোলারটিকে গেম থেকে লুকিয়ে রেখেছিল। ডিভাইস পেজে এটির জন্য গেম থেকে লুকান চালু করুন।</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph-এ এমন কোনো সেটিং নেই: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD মাউসের নড়াচড়া Windows-এ পৌঁছাতে দিত না। PadMorph কী এবং মাউস বোতাম আটকে রাখে, কিন্তু নড়াচড়া আটকায় না, তাই পয়েন্টার আগের মতোই নড়ে।</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD মাউসের নড়াচড়া Windows-এ পৌঁছাতে দিত না। একই কাজ করতে ডিভাইস পৃষ্ঠায় মাউসের জন্য “মাউসের নড়াচড়া আটকান” চালু করুন।</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Xbox ভার্চুয়াল কন্ট্রোলারে মোশন নেই। মোশন পাঠাতে PlayStation বা Nintendo কন্ট্রোলার টাইপ বেছে নিন।</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows একটি বোতামের মাধ্যমে {0} থেকে এই প্রোফাইলে ফিরে আসত। PadMorph-এ এটি করতে প্রোফাইল পেজে এই প্রোফাইলের জন্য একটি প্রোফাইল শর্টকাট যোগ করুন।</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

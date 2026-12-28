@@ -56,6 +56,13 @@ namespace PadMorph.ViewModels
                     OnPropertyChanged(nameof(IsRampedKind));
                     OnPropertyChanged(nameof(IsToggleKind));
                     OnPropertyChanged(nameof(IsRapidTriggerKind));
+                    // A press mode's time is its own, so another mode starts
+                    // at its default.
+                    _paramPressMs = 0;
+                    OnPropertyChanged(nameof(IsTurboKind));
+                    OnPropertyChanged(nameof(IsHoldTimeKind));
+                    OnPropertyChanged(nameof(IsDoublePressKind));
+                    OnPropertyChanged(nameof(ParamPressMs));
                     // A trigger row shows the deadzone only for Rapid Trigger.
                     OnPropertyChanged(nameof(IsDeadZoneApplicable));
                     OnPropertyChanged(nameof(UsesUpDownKeys));
@@ -194,11 +201,19 @@ namespace PadMorph.ViewModels
         public bool IsToggleKind => string.Equals(_kind, "Toggle", StringComparison.Ordinal);
         public bool IsRapidTriggerKind => string.Equals(_kind, "RapidTrigger", StringComparison.Ordinal);
 
+        public bool IsTurboKind => string.Equals(_kind, "Turbo", StringComparison.Ordinal);
+        /// <summary>Long Press or Short Press, whose time is how long the
+        /// input is held.</summary>
+        public bool IsHoldTimeKind => _kind is "LongPress" or "ShortPress";
+        public bool IsDoublePressKind => string.Equals(_kind, "DoublePress", StringComparison.Ordinal);
+        internal bool IsPressModeKind => PadMorph.Engine.Common.Mapping.SourceEvaluator.IsPressModeKind(_kind);
+
         /// <summary>The kind this source saves as when it is a row's primary,
-        /// whose input lives in the row's own descriptor: Toggle and Rapid
-        /// Trigger keep their kind, anything else saves as Direct. One answer
-        /// for every place that rebuilds a primary into a source.</summary>
-        internal string DescriptorKind => IsToggleKind || IsRapidTriggerKind ? _kind : "Direct";
+        /// whose input lives in the row's own descriptor: Toggle, Rapid
+        /// Trigger and the press modes keep their kind, anything else saves as
+        /// Direct. One answer for every place that rebuilds a primary into a
+        /// source.</summary>
+        internal string DescriptorKind => IsToggleKind || IsRapidTriggerKind || IsPressModeKind ? _kind : "Direct";
 
         /// <summary>True for the kinds authored via a positive (Up) and negative
         /// (Down) key pair: Incremental and Ramped. Drives the inline Up/Down
@@ -256,6 +271,10 @@ namespace PadMorph.ViewModels
             // by Equals, and an item equal only to itself made the box write null and drop the pick.
             public override bool Equals(object obj) => obj is KindChoice o && string.Equals(o.Value, Value, System.StringComparison.Ordinal);
             public override int GetHashCode() => Value?.GetHashCode(System.StringComparison.Ordinal) ?? 0;
+
+            /// <summary>What a screen reader and an assistant read of a box's
+            /// choice that a template draws.</summary>
+            public override string ToString() => Name ?? string.Empty;
         }
 
         // Cached once per culture so the WPF Kind ComboBox bindings
@@ -278,6 +297,10 @@ namespace PadMorph.ViewModels
                     new KindChoice { Value = "Direct",       Name = Strings.Instance.Pad_Mapping_Kind_Direct },
                     new KindChoice { Value = "Toggle",       Name = Strings.Instance.Pad_Mapping_Kind_Toggle },
                     new KindChoice { Value = "RapidTrigger", Name = Strings.Instance.Pad_Mapping_Kind_RapidTrigger },
+                    new KindChoice { Value = "Turbo",        Name = Strings.Instance.Macro_Turbo },
+                    new KindChoice { Value = "LongPress",    Name = Strings.Instance.Macro_HoldForMs },
+                    new KindChoice { Value = "ShortPress",   Name = Strings.Instance.Macro_ShortPress },
+                    new KindChoice { Value = "DoublePress",  Name = Strings.Instance.Macro_DoublePress },
                     new KindChoice { Value = "Incremental",  Name = Strings.Instance.Pad_Mapping_Kind_Incremental },
                     new KindChoice { Value = "InvertOnHold", Name = Strings.Instance.Pad_Mapping_Kind_InvertOnHold },
                     new KindChoice { Value = "Ramped",       Name = Strings.Instance.Pad_Mapping_Kind_Ramped },
@@ -290,7 +313,8 @@ namespace PadMorph.ViewModels
 
         /// <summary>True for a mode the Mode picker lists (<see cref="KindOptions"/>).</summary>
         internal static bool IsEditorKind(string kind) => kind is
-            "Direct" or "Toggle" or "RapidTrigger" or "Incremental" or "InvertOnHold" or "Ramped";
+            "Direct" or "Toggle" or "RapidTrigger" or "Incremental" or "InvertOnHold" or "Ramped"
+            || PadMorph.Engine.Common.Mapping.SourceEvaluator.IsPressModeKind(kind);
 
         /// <summary>A stored source as the mapping editor holds it, a copy when
         /// it differs. A mode the picker does not list loads as Direct, so the
@@ -1258,6 +1282,23 @@ namespace PadMorph.ViewModels
             set => SetProperty(ref _paramRapidTriggerDistance,
                 System.Math.Clamp(value, 1, Engine.Data.MappingSource.MaxRapidTriggerDistance));
         }
+
+        private int _paramPressMs;
+
+        /// <summary>The time of a press mode in milliseconds (Turbo, Long
+        /// Press, Short Press, Double Press). Zero or less puts it at the
+        /// mode's default, which is what it then reads.</summary>
+        public int ParamPressMs
+        {
+            get => Engine.Data.MappingSource.EffectivePressMs(_kind, _paramPressMs);
+            set => SetProperty(ref _paramPressMs, value <= 0 ? 0
+                : System.Math.Clamp(value, Engine.Data.MappingSource.MinPressMs, Engine.Data.MappingSource.MaxPressMs));
+        }
+
+        /// <summary><see cref="ParamPressMs"/> as it is saved, 0 at the
+        /// mode's default.</summary>
+        internal int StoredPressMs => _paramPressMs;
+
         public string ParamModifier
         {
             get => _paramModifier;
@@ -1579,6 +1620,7 @@ namespace PadMorph.ViewModels
             ParamAutocenter = _paramAutocenter,
             ParamReverseMultiplier = _paramReverseMultiplier,
             ParamRapidTriggerDistance = _paramRapidTriggerDistance,
+            ParamPressMs = _paramPressMs,
         };
 
         /// <summary>Populates this VM from a domain
@@ -1625,6 +1667,8 @@ namespace PadMorph.ViewModels
                 ParamAutocenter = src.ParamAutocenter,
                 ParamReverseMultiplier = src.ParamReverseMultiplier >= 1 ? src.ParamReverseMultiplier : 4.0,
                 ParamRapidTriggerDistance = Engine.Data.MappingSource.EffectiveRapidTriggerDistance(src.ParamRapidTriggerDistance),
+                // After Kind, whose change puts the time at its default.
+                ParamPressMs = src.ParamPressMs,
             };
             item.LoadShapingAndGates(src);
             item.LoadMouseTravel(src);

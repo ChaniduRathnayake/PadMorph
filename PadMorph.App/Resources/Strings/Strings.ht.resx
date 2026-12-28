@@ -185,7 +185,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Motè a kanpe</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Ap tann aparèy</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Kontwolè vityèl la echwe</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Ap fòje</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Ap mache</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Ap inisyalize</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Kontwolè vityèl aktive</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Kontwolè vityèl dezaktive</value></data>
@@ -423,12 +423,12 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Ki peze jwèt yo wè lè de touch yon pè kenbe ansanm</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Kenbe yon ti deplasman stick pou jwèt yo kontinye montre endikasyon kontwolè</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Ap fòje</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Ap mache</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Aktif: {0} sou {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Chwazi yon makwo nan lis la, oswa peze + bò kote Makwo pou kreye youn.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Brit</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>Sòti</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Frèt</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Inaktif</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Apèsi</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Ekstra</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Fonksyon opsyonèl. Chak fonksyon rete trankil jiskaske ou aktive li.</value></data>
@@ -1991,7 +1991,7 @@ Gen yon kopi vèsyon anvan an nan dosye sa a: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Konbyen antre a dwe monte pou l lage, oswa desann ankò pou l peze ankò, an pousantaj tout kous li. Sa aplike pandan antre a rete pi lwen pase zòn mò a.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Pwogresif</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Envèse lè ou kenbe</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Dirèk: li deskriptè sous la. Baskile: yon peze kenbe sòti a limen epi pwochen peze a lage l. Rapid trigger: apre zòn mò a, yon ti monte lage epi yon ti pouse peze ankò. Pwogresif: ogmante oswa diminye yon akimilatè ak bouton anwo/anba. Envèse lè ou kenbe: envèse sòti liy lan pandan ou kenbe yon bouton modifikatè. Ranp: yon anvlòp aks ki baze sou tan (atak ak lage) ke touch direksyon anwo/anba kontwole.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Dirèk: li deskriptè sous la. Baskile: yon peze kenbe sòti a limen epi pwochen peze a lage l. Rapid trigger: apre zòn mò a, yon ti monte lage epi yon ti pouse peze ankò. Pwogresif: ogmante oswa diminye yon akimilatè ak bouton anwo/anba. Envèse lè ou kenbe: envèse sòti liy lan pandan ou kenbe yon bouton modifikatè. Ranp: yon anvlòp aks ki baze sou tan (atak ak lage) ke touch direksyon anwo/anba kontwole. Turbo - Repete aksyon yo ak entèval ki anba a toutotan ou kenbe deklanchè a. Lè ou peze lontan - Deklanche yon fwa apre ou fin kenbe deklanchè a san rete pandan tan kenbe a. Yon tape ki pi kout pa fè anyen. Lè ou peze kout - Deklanche yon fwa lè ou lage deklanchè a anvan tan kenbe a fini. Si ou kenbe l pi lontan pase limit la, anyen pa deklanche, kidonk si ou mete l ansanm ak Lè ou peze lontan sou menm bouton an, ou jwenn yon diferans ant tape ak kenbe. Lè ou peze de fwa - Deklanche lè ou peze deklanchè a de fwa nan fenèt peze a. Si ou kenbe l sou dezyèm peze a, li rete aktif jiskaske ou lage.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Bouton ki fè akimilatè a monte pandan ou kenbe l</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Anwo: bouton ki fè akimilatè a monte pandan ou kenbe l.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Bouton ki fè akimilatè a desann pandan ou kenbe l</value></data>
@@ -4430,7 +4430,7 @@ PadMorph pa t ka ekri detay yo nan crash.log bò kote PadMorph.exe. Pou rapòte 
   <data name="GetProfiles_Community" xml:space="preserve"><value>Kominote</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Enpòte yon fichye</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Lè w anrejistre, sa ajoute yon pwofil òdinè ou ka modifye.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Fòj la frèt</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Konfigirasyon kominote</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Lè ou gade konfigirasyon kominote yo, PadMorph konekte dirèkteman ak Steam, sèlman lè ou fè yon rechèch, janm lè l ap demare.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Aktive konfigirasyon kominote</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Chèche jwèt</value></data>

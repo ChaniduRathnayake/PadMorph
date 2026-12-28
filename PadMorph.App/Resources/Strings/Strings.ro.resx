@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Motor oprit</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Se așteaptă dispozitive</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Controlerul virtual a eșuat</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Forjare</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>În execuție</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Inițializare</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Controlere virtuale activate</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Controlere virtuale dezactivate</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Profil specific</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Afișare sau ascundere PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Pornire sau oprire controlere virtuale</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Oprește sau reia toate macrocomenzile</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Afișare sau ascundere mapări</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Macrocomenzi oprite</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Macrocomenzi reluate</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Oprește remaparea la Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del oprește toate macrocomenzile și controlerele virtuale.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del a oprit remaparea. Pornește din nou controlerele virtuale pentru a continua.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Blochează mișcarea mouse-ului</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Ține cursorul nemișcat cât timp o mapare citește mișcarea acestui mouse. Blochează toate mouse-urile, iar unele jocuri văd în continuare mișcarea.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Orice dispozitiv conectat</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (neconectat)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Un dispozitiv care nu se află în pagina Dispozitive</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Ce apăsare vede jocul când ambele taste ale unei perechi sunt ținute apăsate</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Menține o mică deplasare a stickului ca jocurile să afișeze în continuare indicațiile controlerului</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Forjare</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>În execuție</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Active: {0} din {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Selectați o macrocomandă din listă sau apăsați + de lângă Macrocomenzi pentru a crea una.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Brut</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Straturi Shift</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Inversat</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Vârf</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Rece</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Inactiv</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Previzualizare</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Test controler</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Apasă fiecare buton, rotește ambele stickuri într-un cerc complet și trage ambele declanșatoare.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Conectează un controler sau o tastatură pentru a testa.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Motorul este oprit, deci nu se citește nimic.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Tot ce a fost testat funcționează.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} s-a apăsat din nou singur. Butonul poate fi uzat.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} este apăsat de la începutul testului.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Rotește-l într-un cerc complet, apoi eliberează-l.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Se centrează bine și ajunge la margine peste tot.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>În repaus stă la {0}% de centru. O zonă moartă de {1}% ascunde asta.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Ajunge doar la {0}% în direcția cea mai slabă.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Trage-l până la capăt, apoi eliberează-l.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Merge până la capăt și revine la zero.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Ajunge doar la {0}%.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>În repaus stă la {0}% în loc de zero.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Extra</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Funcții opționale. Fiecare rămâne deoparte până când o activați.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} din {1} activate</value></data>
@@ -2425,7 +2450,7 @@ O copie a versiunii anterioare se află în acest folder: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Cât trebuie să urce intrarea pentru a se elibera sau să coboare din nou pentru a apăsa iar, ca procent din cursa completă. Se aplică cât timp intrarea rămâne dincolo de zona moartă.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Incremental</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Inversare la menținere</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct - citește descriptorul sursei. Comutare - o apăsare menține ieșirea activă, iar următoarea o eliberează. Rapid Trigger - dincolo de zona moartă, o mică ridicare eliberează, iar o mică apăsare apasă din nou. Incremental - crește sau scade un acumulator prin butoanele Sus/Jos. Inversare la menținere - inversează ieșirea rândului cât timp este ținut apăsat un buton modificator. Rampă - o anvelopă de axă în timp (atac și eliberare) controlată de tastele de direcție Sus/Jos.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct - citește descriptorul sursei. Comutare - o apăsare menține ieșirea activă, iar următoarea o eliberează. Rapid Trigger - dincolo de zona moartă, o mică ridicare eliberează, iar o mică apăsare apasă din nou. Incremental - crește sau scade un acumulator prin butoanele Sus/Jos. Inversare la menținere - inversează ieșirea rândului cât timp este ținut apăsat un buton modificator. Rampă - o anvelopă de axă în timp (atac și eliberare) controlată de tastele de direcție Sus/Jos. Turbo - Repetă acțiunile la intervalul de mai jos cât timp declanșatorul este ținut apăsat. La apăsare lungă - Se declanșează o dată după ce declanșatorul a fost ținut apăsat continuu pe durata timpului de menținere. O apăsare mai scurtă nu face nimic. La apăsare scurtă - Se declanșează o dată când declanșatorul este eliberat înainte să treacă timpul de menținere. Menținerea peste prag nu declanșează nimic, așa că, folosit împreună cu La apăsare lungă pe același buton, oferă comportamente diferite pentru apăsarea scurtă și menținere. La apăsare dublă - Se declanșează când declanșatorul este apăsat de două ori în fereastra de apăsare. Dacă este ținut apăsat la a doua apăsare, rămâne activ până la eliberare.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Butonul care crește treptat acumulatorul cât timp este ținut apăsat</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Sus: butonul care crește treptat acumulatorul cât timp este ținut apăsat.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Butonul care scade treptat acumulatorul cât timp este ținut apăsat</value></data>
@@ -2693,6 +2718,8 @@ O copie a versiunii anterioare se află în acest folder: {1}</value></data>
   <data name="Macro_NewMacro" xml:space="preserve"><value>Macrocomandă nouă</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Macrocomandă {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Înregistrare declanșator</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Execută-le o dată pe controler sau pe tastatură. Esc sau Oprire încheie înregistrarea.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Înregistrare acțiuni</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Nesetat. Faceți clic pe Înregistrare.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>But. {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(niciunul)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph nu a putut scrie detaliile în crash.log, lângă PadMorph.exe. Ca să 
   <data name="GetProfiles_Community" xml:space="preserve"><value>Comunitate</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Importare fișier</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Salvarea adaugă un profil obișnuit pe care îl puteți edita.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Forja este rece</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Configurații comunitare</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Răsfoirea configurațiilor comunitare conectează PadMorph direct la Steam, doar când căutați, niciodată la pornire.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Activare configurații comunitare</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Căutare jocuri</value></data>
@@ -6529,7 +6556,7 @@ Doriți ca PadMorph să le dezinstaleze acum? Este nevoie de drepturi de adminis
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Pornește acest program la încărcare: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD a ascuns acest controller față de jocuri. Activați Ascundere față de jocuri pentru el în pagina Dispozitive.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph nu are o astfel de setare: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD a împiedicat mișcarea mouse-ului să ajungă în Windows. PadMorph blochează tastele și butoanele mouse-ului, dar nu și mișcarea, deci cursorul se mișcă în continuare.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD a împiedicat mișcarea mouse-ului să ajungă în Windows. Pentru același lucru, activează „Blochează mișcarea mouse-ului” pentru mouse pe pagina de dispozitive.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Un controller virtual Xbox nu are mișcare. Alegeți un tip de controller PlayStation sau Nintendo pentru a trimite mișcarea.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows revenea la acest profil din {0} la apăsarea unui buton. Pentru a face acest lucru în PadMorph, adăugați o comandă rapidă pentru profiluri pentru acest profil în pagina Profiluri.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

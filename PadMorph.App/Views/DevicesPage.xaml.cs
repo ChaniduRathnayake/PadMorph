@@ -779,6 +779,16 @@ namespace PadMorph.Views
             vm.NotifyDeviceHidingChanged(dev.InstanceGuid);
         }
 
+        /// <summary>Mute Mouse Movement: the binding has already written the
+        /// row, so this saves it and applies it. It asks nothing first, since
+        /// the pointer is held only while a mapping reads the mouse, and
+        /// Ctrl+Alt+Del gives it back.</summary>
+        private void MuteMouseMovement_Click(object sender, RoutedEventArgs e)
+        {
+            if (DataContext is ViewModels.DevicesViewModel { SelectedDevice: { } dev } vm)
+                vm.NotifyDeviceHidingChanged(dev.InstanceGuid);
+        }
+
         /// <summary>The Mouse DPI box lost focus (#600): the number goes to the
         /// row and is saved, as the idle countdown's is.</summary>
         private void MouseDpi_LostFocus(object sender, RoutedEventArgs e)

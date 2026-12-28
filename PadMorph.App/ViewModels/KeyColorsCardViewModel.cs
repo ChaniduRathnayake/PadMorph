@@ -38,6 +38,10 @@ namespace PadMorph.ViewModels
         // by Equals, and an item equal only to itself made the box write null and drop the pick.
         public override bool Equals(object obj) => obj is KeyBackgroundChoice o && o.Rule.Equals(Rule);
         public override int GetHashCode() => Rule.GetHashCode();
+
+        /// <summary>What a screen reader and an assistant read of a box's
+        /// choice that a template draws.</summary>
+        public override string ToString() => Label ?? string.Empty;
     }
 
     /// <summary>

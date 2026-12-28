@@ -1589,7 +1589,7 @@ namespace PadMorph.Services
         /// <summary>The source kinds that read their input as a press (#461,
         /// #482), on a trigger the same as on a button.</summary>
         private static bool IsPressKind(string kind)
-            => kind is "Toggle" or "RapidTrigger";
+            => kind is "Toggle" or "RapidTrigger" || PadMorph.Engine.Common.Mapping.SourceEvaluator.IsPressModeKind(kind);
 
         /// <summary>A target the trigger lane reads, a pull from rest to full:
         /// a gamepad trigger, a one-way Extended axis, or one of the ten

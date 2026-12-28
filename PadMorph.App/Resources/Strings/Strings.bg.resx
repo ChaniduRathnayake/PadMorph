@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Двигателят е спрян</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Изчакване на устройства</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Грешка във виртуалния контролер</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Коване</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Работи</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Инициализиране</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Виртуалните контролери са включени</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Виртуалните контролери са изключени</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Конкретен профил</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Показване или скриване на PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Включване или изключване на виртуалните контролери</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Спиране или възобновяване на всички макроси</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Показване или скриване на съпоставянията</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Макросите са спрени</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Макросите са възобновени</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Спиране на пренасочването с Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del спира всички макроси и изключва виртуалните контролери.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del спря пренасочването. Включете отново виртуалните контролери, за да продължите.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Блокиране на движението на мишката</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Показалецът стои на място, докато съпоставяне чете движението на тази мишка. Блокират се всички мишки, а някои игри пак виждат движението.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Всяко свързано устройство</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (не е свързано)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Устройство, което не е на страницата Устройства</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Кое натискане вижда играта, когато и двата клавиша от двойката са задържани</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Задържа малко отклонение на стика, за да показват игрите подсказки за контролера</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Коване</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Работи</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>На живо: {0} от {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Изберете макрос от списъка или натиснете + до „Макроси“, за да създадете нов.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Необработено</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Слоеве на смяна</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Обърнато</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Връх</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Студен</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>В покой</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Преглед</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Тест на контролера</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Натиснете всеки бутон, завъртете двата стика в пълен кръг и натиснете двата тригера.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Свържете контролер или клавиатура, за да ги тествате.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Двигателят е спрян и нищо не се чете.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Всичко тествано работи.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} се натисна отново сам. Бутонът може да е износен.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} е натиснат от началото на теста.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Завъртете го в пълен кръг и го пуснете.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Центрира се добре и стига ръба навсякъде.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>В покой е на {0}% от центъра. Мъртва зона от {1}% го скрива.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Стига само {0}% в най-слабата си посока.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Натиснете го докрай и го пуснете.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Натиска се докрай и се връща на нула.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Стига само {0}%.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>В покой е на {0}% вместо на нула.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Допълнения</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Допълнителни функции. Всяка стои настрана, докато не я включите.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>Включени: {0} от {1}</value></data>
@@ -2425,7 +2450,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Колко трябва да се вдигне входът, за да се отпусне, или да се натисне обратно надолу, за да се натисне отново, като процент от пълния му ход. Прилага се, докато входът остава извън мъртвата зона.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Постепенно</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Обръщане при задържане</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Директно – чете дескриптора на източника. Превключване – едно натискане задържа изхода включен, а следващото го отпуска. Бързо задействане – извън мъртвата зона малко вдигане отпуска, а малко натискане натиска отново. Постепенно – променя натрупана стойност чрез бутоните Нагоре/Надолу. Обръщане при задържане – обръща изхода на реда, докато е задържан бутон модификатор. Нарастване – времева обвивка на оста (атака и отпускане), управлявана от клавишите за посока Нагоре/Надолу.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Директно – чете дескриптора на източника. Превключване – едно натискане задържа изхода включен, а следващото го отпуска. Бързо задействане – извън мъртвата зона малко вдигане отпуска, а малко натискане натиска отново. Постепенно – променя натрупана стойност чрез бутоните Нагоре/Надолу. Обръщане при задържане – обръща изхода на реда, докато е задържан бутон модификатор. Нарастване – времева обвивка на оста (атака и отпускане), управлявана от клавишите за посока Нагоре/Надолу. Турбо - Повтаря действията през интервала по-долу, докато задействащият вход е задържан. При продължително натискане - Задейства се веднъж, след като задействащият вход е бил задържан непрекъснато за времето за задържане. По-краткото натискане не прави нищо. При кратко натискане - Задейства се веднъж, когато задействащият вход бъде отпуснат преди изтичане на времето за задържане. Задържането над прага не задейства нищо, така че комбинирането му с „При продължително натискане“ на същия бутон дава различни действия при кратко и при продължително натискане. При двойно натискане - Задейства се, когато задействащият вход бъде натиснат два пъти в рамките на прозореца за натискане. Ако бъде задържан при второто натискане, остава активен до отпускане.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Бутон, който увеличава натрупаната стойност, докато е задържан</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Нагоре: бутон, който увеличава натрупаната стойност, докато е задържан.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Бутон, който намалява натрупаната стойност, докато е задържан</value></data>
@@ -2693,6 +2718,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>Нов макрос</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Макрос {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Запис на задействането</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Изпълнете ги веднъж на контролера или клавиатурата. Esc или „Спри“ прекратява записа.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Запис на действия</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Не е зададено. Щракнете „Запис“.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Бут. {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(няма)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph не можа да запише подробностите в crash.log
   <data name="GetProfiles_Community" xml:space="preserve"><value>Общност</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Импортиране на файл</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Записването добавя обикновен профил, който можете да редактирате.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Ковачницата е студена</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Конфигурации от общността</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Разглеждането на конфигурации от общността свързва PadMorph директно със Steam, само когато търсите, никога при стартиране.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Включи конфигурациите от общността</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Търсене на игри</value></data>
@@ -6529,7 +6556,7 @@ PadMorph не можа да запише подробностите в crash.log
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>При зареждане стартира тази програма: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD скри този контролер от игрите. Включете Скриване от игрите за него на страницата Устройства.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph няма такава настройка: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD пречеше на движението на мишката да стига до Windows. PadMorph задържа клавишите и бутоните на мишката, но не и движението, така че показалецът пак се движи.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD пречеше на движението на мишката да стига до Windows. За същото включете „Блокиране на движението на мишката“ за мишката на страницата с устройства.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Виртуален контролер на Xbox няма движение. Изберете тип контролер на PlayStation или Nintendo, за да изпращате движение.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows се върна към този профил от {0} с бутон. За да направите същото в PadMorph, добавете бърза комбинация за профил за този профил на страницата Профили.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

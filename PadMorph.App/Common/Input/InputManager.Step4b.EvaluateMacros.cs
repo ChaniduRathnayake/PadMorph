@@ -292,6 +292,8 @@ namespace PadMorph.Common.Input
 
             _currentMacroSlotRestricted = false; // global macros emit no keystrokes
             EvaluateGlobalMacros();
+            // Between passes: a stop never lands in the middle of a macro.
+            ApplyMacroStopRequest();
 
             // Per-frame rebuild of the ToggleKey desired set (issue #9 wave
             // 1b): the slot evaluators below add every latched key from every
@@ -584,7 +586,7 @@ namespace PadMorph.Common.Input
             for (int m = 0; m < macros.Length; m++)
             {
                 var macro = macros[m];
-                if (macro == null || !macro.IsEnabled)
+                if (macro == null || !macro.IsEnabled || MacroHalted(macro))
                 {
                     // #237: disabling a macro resets its combo park and
                     // yield latches, so a re-enable starts from the top.
@@ -1175,6 +1177,19 @@ namespace PadMorph.Common.Input
         private static readonly string[] _hookRowLayers = new string[MaxPads];
         private static readonly ulong[] _hookRowKeyBits = new ulong[4];
         private static int _hookRowMouseBits;
+        // The slots with a row that reads a muted mouse's movement now.
+        private static uint _hookRowMotionSlots;
+
+        /// <summary>Whether a slot that reads a muted mouse's movement now is
+        /// on. Asked every tick, since a controller turned off gives the
+        /// pointer back at once.</summary>
+        private static bool MouseMotionMuted()
+        {
+            for (int s = 0; _hookRowMotionSlots != 0 && s < MaxPads; s++)
+                if ((_hookRowMotionSlots & (1u << s)) != 0
+                    && SettingsManager.SlotCreated[s] && SettingsManager.SlotEnabled[s]) return true;
+            return false;
+        }
         private static bool _hookRowBitsCurrent;
 
         /// <summary>The apply's layer-gated row inputs, on the UI thread.
@@ -1219,13 +1234,15 @@ namespace PadMorph.Common.Input
             _hookRowBitsCurrent = true;
             Array.Clear(_hookRowKeyBits);
             _hookRowMouseBits = 0;
+            _hookRowMotionSlots = 0;
             for (int i = 0; i < rows.Length; i++)
             {
                 var e = rows[i];
                 if ((uint)e.Slot >= MaxPads || !RowReadsUnder(e.Set, e.Row, _hookRowLayers[e.Slot])) continue;
                 if (e.Mouse)
                 {
-                    if ((uint)e.Index < 5) _hookRowMouseBits |= 1 << e.Index;
+                    if (e.Index == PadMorph.Engine.Common.InputHookManager.MouseMotionId) _hookRowMotionSlots |= 1u << e.Slot;
+                    else if ((uint)e.Index < 5) _hookRowMouseBits |= 1 << e.Index;
                 }
                 else if ((uint)e.Index < 256)
                 {
@@ -1267,6 +1284,7 @@ namespace PadMorph.Common.Input
                 UpdateHookRowBits();
                 for (int w = 0; w < keyBits.Length; w++) keyBits[w] = _hookRowKeyBits[w];
                 mouseBits = _hookRowMouseBits;
+                if (MouseMotionMuted()) mouseBits |= 1 << PadMorph.Engine.Common.InputHookManager.MouseMotionId;
                 for (int i = 0; i < entries.Length; i++)
                 {
                     var e = entries[i];
@@ -1292,7 +1310,7 @@ namespace PadMorph.Common.Input
             for (int k = 0; k < 256; k++)
                 if ((keyBits[k >> 6] & (1UL << (k & 63))) != 0) keys.Add(k);
             var buttons = new HashSet<int>();
-            for (int b = 0; b < 5; b++)
+            for (int b = 0; b <= PadMorph.Engine.Common.InputHookManager.MouseMotionId; b++)
                 if ((mouseBits & (1 << b)) != 0) buttons.Add(b);
             PadMorph.Engine.Common.InputHookManager.SetLayerGatedSuppression(keys, buttons);
         }
@@ -5563,7 +5581,7 @@ namespace PadMorph.Common.Input
             for (int m = 0; m < macros.Length; m++)
             {
                 var macro = macros[m];
-                if (macro == null || !macro.IsEnabled)
+                if (macro == null || !macro.IsEnabled || MacroHalted(macro))
                 {
                     // #237: disabling a macro resets its combo park and
                     // yield latches, so a re-enable starts from the top.
@@ -8509,6 +8527,19 @@ namespace PadMorph.Common.Input
             {
                 PendingToggleVCsDisabled = true;
                 PadMorph.Services.UiWake.Request();
+                return;
+            }
+
+            if (mode == SwitchProfileMode.ShowMappings)
+            {
+                PendingToggleMappings = true;
+                PadMorph.Services.UiWake.Request();
+                return;
+            }
+
+            if (mode == SwitchProfileMode.StopAllMacros)
+            {
+                RequestMacroStopToggle();
                 return;
             }
 

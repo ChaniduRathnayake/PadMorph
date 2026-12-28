@@ -393,7 +393,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Kapanan shift</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Invertí</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Punta</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Friu</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Inaktivo</value></data>
   <data name="Dashboard_MotionServer" xml:space="preserve"><value>Server di movementu</value></data>
   <data name="Dashboard_DsuDescription" xml:space="preserve"><value>Server di protokòl DSU/CemuHook Motion Provider pa dato di giroskopio i akselerómetro.</value></data>
   <data name="Dashboard_EnableDsu" xml:space="preserve"><value>Aktivá Server di movementu DSU (protokòl CemuHook Motion Provider)</value></data>

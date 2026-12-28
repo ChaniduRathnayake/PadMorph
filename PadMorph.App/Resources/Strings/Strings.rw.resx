@@ -136,7 +136,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Moteri yahagaze</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Itegereje ibikoresho</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Kontorola y'ikoranabuhanga yanze gukora</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Irakora</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Birakora</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Iratangira</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Kontorola z'ikoranabuhanga zirakora</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Kontorola z'ikoranabuhanga zahagaritswe</value></data>
@@ -308,7 +308,7 @@
   <data name="Pad_Socd_FoldHint" xml:space="preserve"><value>Ikanda imikino ibona iyo buto zombi z'itsinda rimwe zikanzwe icyarimwe</value></data>
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Ikanda imikino ibona iyo imfunguzo zombi z'itsinda rimwe zikanzwe icyarimwe</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Irakora</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Birakora</value></data>
   <data name="Dashboard_GameMods" xml:space="preserve"><value>Mod z'imikino</value></data>
   <data name="Dashboard_GameModsDescription" xml:space="preserve"><value>Yemerera mod z'imikino zakorewe DSX gushyiraho adaptive trigger, lightbar, amatara y'abakinnyi n'itara rya mute bya DualSense cyangwa DualShock 4.</value></data>
   <data name="Dashboard_EnableGameMods" xml:space="preserve"><value>Emera mod z'imikino za DSX</value></data>

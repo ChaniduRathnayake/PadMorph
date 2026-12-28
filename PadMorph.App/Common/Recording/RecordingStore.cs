@@ -86,7 +86,7 @@ namespace PadMorph.Common.Recording
             {
                 using var reader = RecordingReader.OpenText(zip);
                 var first = FirstLines(reader, 1);
-                return first.Count == 1 && first[0].StartsWith(RecordingCodec.FirstLineStart, StringComparison.Ordinal);
+                return first.Count == 1 && RecordingCodec.IsFirstLine(first[0]);
             }
             catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or InvalidDataException or NotSupportedException)
             {
@@ -298,7 +298,7 @@ namespace PadMorph.Common.Recording
                     using var text = new StreamReader(stream, new UTF8Encoding(false), detectEncodingFromByteOrderMarks: true, bufferSize: 1 << 12, leaveOpen: true);
                     first = FirstLines(text, 1);
                 }
-                return first.Count == 1 && first[0].StartsWith(RecordingCodec.FirstLineStart, StringComparison.Ordinal);
+                return first.Count == 1 && RecordingCodec.IsFirstLine(first[0]);
             }
             catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or InvalidDataException or NotSupportedException)
             {

@@ -267,12 +267,12 @@
   <data name="Pad_Kind_LeftHand_Format" xml:space="preserve"><value>{0}, aka ekpe</value></data>
   <data name="Pad_Kind_RightHand_Format" xml:space="preserve"><value>{0}, aka nri</value></data>
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Na-akpụ</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Na-arụ ọrụ</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Na-arụ ọrụ: {0} n'ime {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Họrọ macro na ndepụta, ma ọ bụ pịa + n'akụkụ Macro iji mepụta otu.</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>Mpụta</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Atụgharịrị</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Oyi</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Na-ezu ike</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Nlele</value></data>
   <data name="Dashboard_GameMods" xml:space="preserve"><value>Mod egwuregwu</value></data>
   <data name="Dashboard_GameModsDescription" xml:space="preserve"><value>Na-ekwe ka mod egwuregwu e mere maka DSX setịa adaptive trigger, lightbar, ọkụ onye egwuregwu na ọkụ mute nke DualSense ma ọ bụ DualShock 4.</value></data>
@@ -3885,7 +3885,7 @@ PadMorph enweghị ike ide nkọwa ya na crash.log n'akụkụ PadMorph.exe. Iji
   <data name="GetProfiles_Community" xml:space="preserve"><value>Obodo</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Bubata faịlụ</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Ịchekwa na-agbakwunye profile nkịtị ị nwere ike idezi.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Ụlọ ọkpụ ụzụ ajụọla oyi</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Config obodo</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Ịchọgharị config obodo na-ejikọ PadMorph na Steam ozugbo, naanị mgbe ị chọrọ, ọ dịghị mgbe ọ bụ na mmalite.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Gbanye config obodo</value></data>
   <data name="Workshop_Becomes" xml:space="preserve"><value>Ghọọ</value></data>
@@ -3966,7 +3966,7 @@ PadMorph enweghị ike ide nkọwa ya na crash.log n'akụkụ PadMorph.exe. Iji
   <data name="Main_EngineStopped" xml:space="preserve"><value>Engine kwụsịrị</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Na-echere ngwaọrụ</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Njehie na virtual controller</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Na-akpụ</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Na-arụ ọrụ</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Na-akwado</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Virtual controller agbanyere</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Virtual controller agbanyụrụ</value></data>

@@ -264,6 +264,60 @@ namespace PadMorph.Common.Input
             { true, true, true, true, true, true, true, true,
               true, true, true, true, true, true, true, true };
 
+        /// <summary>The slots Ctrl+Alt+Del turned off and the user has not
+        /// turned back on, or null when there are none. UI thread.</summary>
+        internal static bool[] SlotsCutOff { get; private set; }
+
+        /// <summary>Turns off every created slot that is on and remembers it
+        /// in <see cref="SlotsCutOff"/>. False when none was on.</summary>
+        internal static bool CutOffSlots()
+        {
+            bool any = false;
+            var cut = SlotsCutOff ?? new bool[SlotEnabled.Length];
+            for (int i = 0; i < SlotEnabled.Length; i++)
+            {
+                if (!SlotCreated[i] || !SlotEnabled[i]) continue;
+                cut[i] = true;
+                SlotEnabled[i] = false;
+                any = true;
+            }
+            if (any) SlotsCutOff = cut;
+            return any;
+        }
+
+        /// <summary>The user turned a slot on or off: it is theirs again.</summary>
+        internal static void ForgetSlotCutOff(int slot)
+        {
+            var cut = SlotsCutOff;
+            if (cut == null || (uint)slot >= (uint)cut.Length) return;
+            cut[slot] = false;
+            if (Array.IndexOf(cut, true) < 0) SlotsCutOff = null;
+        }
+
+        /// <summary>A profile sets whether a slot is on. While Ctrl+Alt+Del
+        /// holds the controllers off, a profile that switches in by itself
+        /// must not start them again, so the slot stays off and what the
+        /// profile asks for is what turning them back on restores.</summary>
+        internal static void SetSlotEnabledFromProfile(int slot, bool on)
+        {
+            if (SlotsCutOff == null) { SlotEnabled[slot] = on; return; }
+            SlotEnabled[slot] = false;
+            SlotsCutOff[slot] = on;
+        }
+
+        /// <summary>The slots that are on, as a save keeps them: one
+        /// Ctrl+Alt+Del turned off is saved as on.</summary>
+        internal static bool[] SlotEnabledToSave()
+        {
+            var on = (bool[])SlotEnabled.Clone();
+            var cut = SlotsCutOff;
+            if (cut != null)
+                for (int i = 0; i < on.Length && i < cut.Length; i++) on[i] |= cut[i];
+            return on;
+        }
+
+        internal static void ResetSlotCutOffForTest() => SlotsCutOff = null;
+
         /// <summary>
         /// Per-group ordered list of pad indices in user-facing visual order.
         /// Each pad index appears in exactly one list iff <see cref="SlotCreated"/>[i]

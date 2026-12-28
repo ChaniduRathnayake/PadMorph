@@ -151,7 +151,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Engine ruk gais</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Device ke intezaar</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Virtual controller fail hoe gais</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Forge hoe rahaa</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Chalu hai</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Shuru hoe rahaa</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Virtual controller chalu</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Virtual controller band</value></data>
@@ -1293,7 +1293,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Chhode ke khatir input ke kitna upar uthe ke chahi, ya fir se dabae ke khatir kitna niche jaawe ke chahi, uske pura travel ke percent me. Ii tab lage hai jab input deadzone se aage rahe.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Incremental</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Pakde pe ulta</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct: source descriptor padho. Toggle: ek press output ke chalu rakhe hai aur agla press ise chhode hai. Rapid trigger: deadzone ke aage, thoda upar uthe se chhoote hai aur thoda dabae se fir dabe hai. Incremental: Up/Down button se accumulator ke ramp karo. Pakde pe ulta: jab modifier button pakda rahe, tab row ke output ulta karo. Ramp: Up/Down direction key se chale wala, samay pe chale wala axis envelope (attack aur release).</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct: source descriptor padho. Toggle: ek press output ke chalu rakhe hai aur agla press ise chhode hai. Rapid trigger: deadzone ke aage, thoda upar uthe se chhoote hai aur thoda dabae se fir dabe hai. Incremental: Up/Down button se accumulator ke ramp karo. Pakde pe ulta: jab modifier button pakda rahe, tab row ke output ulta karo. Ramp: Up/Down direction key se chale wala, samay pe chale wala axis envelope (attack aur release). Turbo - Jab tak trigger pakda hai, action ke niche ke interval pe dohraawe hai. Lamba dabaae pe - Trigger ke hold time tak lagaataar pakde ke baad ek dafe chale hai. Chhota tap kuch nahi kare. Chhota dabaae pe - Hold time khatam hoe se pahile trigger chhode pe ek dafe chale hai. Threshold se jyaada pakde pe kuch nahi chale, isliye ohi button pe Lamba dabaae pe ke saath jode se tap ya hold mile hai. Do dafe dabaae pe - Jab trigger press window ke andar do dafe dabaawa jaae tab chale hai. Agar duusra press pe pakda rahe, tab chhode tak chalu rahe hai.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Button jon pakde pe accumulator ke upar ramp kare hai</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Upar: button jon pakde pe accumulator ke upar ramp kare hai.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Button jon pakde pe accumulator ke niche ramp kare hai</value></data>
@@ -4263,7 +4263,7 @@ Ka tum chaahe ki PadMorph unke abhi uninstall kare? Iske liye elevation chahi au
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Jab ek jori ke dono key pakda rahe, tab game kon press dekhe hai</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Stick ke thoda sa hila ke rakhe hai, jisse game controller ke prompt dikhaate rahe</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Forge hoe rahaa</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Chalu hai</value></data>
   <data name="Pad_MotionSteering_FoldHint" xml:space="preserve"><value>Lean deadzone, controller orientation</value></data>
   <data name="Pad_MotionSteer_Subtitle" xml:space="preserve"><value>Motion Lean input ke setting: controller ke wheel jaise jhukao. Mapping me “Motion Lean” ke ek stick axis pe map karo.</value></data>
   <data name="Pad_MotionSteer_Reset_All" xml:space="preserve"><value>Motion steering reset karo</value></data>
@@ -4699,7 +4699,7 @@ Ka tum chaahe ki PadMorph unke abhi uninstall kare? Iske liye elevation chahi au
   <data name="GetProfiles_Community" xml:space="preserve"><value>Community</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>File import karo</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Save kare se ek normal profile add hoe jaata jiske tum edit kar sakta.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Forge thanda hai</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Community config</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Community config dekhe se PadMorph seedha Steam se connect hoe hai, khali jab tum search karo, startup pe kabhi nahi.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Community config chalu karo</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Game khojo</value></data>

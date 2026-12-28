@@ -26,8 +26,9 @@ namespace PadMorph.ViewModels
         internal static IReadOnlyList<string> CardSettings(string card) => card switch
         {
             "Window" => new[] { nameof(MinimizeToTray), nameof(CloseToTray), nameof(AlwaysShowTrayIcon), nameof(StartMinimized), nameof(StartAtLogin) },
+            "Updates" when !PadMorph.Services.UpdateService.UpdatesAvailable => new[] { nameof(ControllerDatabaseStatus) },
             "Updates" => new[] { nameof(CheckForUpdatesAutomatically), nameof(InstallUpdatesAutomatically), nameof(IncludePreReleaseUpdates), nameof(ControllerDatabaseStatus) },
-            "InputEngine" => new[] { nameof(AutoStartEngine), nameof(EnablePollingOnFocusLoss), nameof(PollingRateHz), nameof(HmInactivityDestroyTimeoutSeconds) },
+            "InputEngine" => new[] { nameof(AutoStartEngine), nameof(EnablePollingOnFocusLoss), nameof(PollingRateHz), nameof(HmInactivityDestroyTimeoutSeconds), nameof(StopRemappingOnCtrlAltDel) },
             "AssignmentPrompts" => new[] { nameof(AssignOfferNewDevice), nameof(AssignOfferEmptySlot), nameof(AssignOfferHome) },
             "BatteryAlerts" => new[] { nameof(BatteryNotifyEnabled), nameof(BatteryNotifyThreshold), nameof(BatteryNotifyVibrate), nameof(BatteryNotifyRepeatMinutes), nameof(BatteryNotifyFull) },
             "Hardware" => new[] { nameof(FlydigiEnhancedProtocol), nameof(GKeysEnabled), nameof(AnalogKeyboardsEnabled), nameof(BlissBoxEnabled), nameof(HandheldButtonsEnabled), nameof(KeyboardScreensEnabled), nameof(NovintFalconEnabled) },
@@ -72,6 +73,7 @@ namespace PadMorph.ViewModels
             nameof(BatteryNotifyFull) or
             nameof(EnableInputHiding) or
             nameof(KeepHidHideCloaksBetweenLaunches) or
+            nameof(StopRemappingOnCtrlAltDel) or
             nameof(SteamVrInstallDir) or
             nameof(EnableCommunityConfigLookup) or
             nameof(ShowLegacyWorkshopConfigs) or
@@ -261,6 +263,11 @@ namespace PadMorph.ViewModels
                 case nameof(KeepHidHideCloaksBetweenLaunches):
                 {
                     KeepHidHideCloaksBetweenLaunches = false;
+                    break;
+                }
+                case nameof(StopRemappingOnCtrlAltDel):
+                {
+                    StopRemappingOnCtrlAltDel = true;
                     break;
                 }
                 case nameof(SteamVrInstallDir):
@@ -614,6 +621,7 @@ namespace PadMorph.ViewModels
             nameof(ForceRawJoystickMode) or
             nameof(HidHideEnabled) or
             nameof(ConsumeInputEnabled) or
+            nameof(MuteMouseMovement) or
             nameof(IdleDisconnectMinutes) or
             nameof(MouseDpi) or
             nameof(QuickChargeEnabled) or
@@ -637,6 +645,11 @@ namespace PadMorph.ViewModels
                 case nameof(ConsumeInputEnabled):
                 {
                     ConsumeInputEnabled = false;
+                    break;
+                }
+                case nameof(MuteMouseMovement):
+                {
+                    MuteMouseMovement = false;
                     break;
                 }
                 case nameof(IdleDisconnectMinutes):
@@ -1000,6 +1013,7 @@ namespace PadMorph.ViewModels
             nameof(ParamReverseMultiplier) or
             nameof(ParamAutocenter) or
             nameof(ParamRapidTriggerDistance) or
+            nameof(ParamPressMs) or
             nameof(ParamUpInputChoice) or
             nameof(ParamDownInputChoice) or
             nameof(ParamModifierInputChoice) or
@@ -1082,6 +1096,11 @@ namespace PadMorph.ViewModels
                 case nameof(ParamAutocenter):
                 {
                     ParamAutocenter = true;
+                    break;
+                }
+                case nameof(ParamPressMs):
+                {
+                    ParamPressMs = 0;
                     break;
                 }
                 case nameof(ParamRapidTriggerDistance):

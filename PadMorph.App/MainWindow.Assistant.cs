@@ -41,6 +41,7 @@ namespace PadMorph
                 {
                     PadMorph.Search.SearchPage.Home => HomePageView,
                     PadMorph.Search.SearchPage.About => AboutPageView,
+                    PadMorph.Search.SearchPage.Tester => TesterPageView,
                     PadMorph.Search.SearchPage.Window => this,
                     _ => null,
                 },
@@ -773,6 +774,9 @@ namespace PadMorph
                     if (edit.NegativeSource != null) row.LoadNegDescriptor(edit.NegativeSource.Trim());
                     if (edit.DeadZone is int dead) row.MappingDeadZone = dead;
                 }
+                // The rows are read back at once, from the store, so the store
+                // takes them now and not at the next autosave.
+                _w._settingsService.PushUiExtraSourcesIntoSlotMappingSets();
                 _w._settingsService.MarkDirty();
             }
 
@@ -790,6 +794,7 @@ namespace PadMorph
                 // reads them, so Clear All clears what the slot holds now.
                 RowsOf(pad);
                 pad.ClearMappingRows(pad.Mappings);
+                _w._settingsService.PushUiExtraSourcesIntoSlotMappingSets();
                 _w._settingsService.MarkDirty();
             }
 

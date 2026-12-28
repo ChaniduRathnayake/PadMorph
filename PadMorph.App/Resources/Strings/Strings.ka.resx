@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>ძრავა გაჩერებულია</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>მოწყობილობების მოლოდინი</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>ვირტუალური კონტროლერი ვერ გაეშვა</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>ჭედვა</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>მუშაობს</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>ინიციალიზაცია</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>ვირტუალური კონტროლერები ჩართულია</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>ვირტუალური კონტროლერები გამორთულია</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>რომელ დაჭერას ხედავს თამაში, როცა წყვილის ორივე კლავიში დაჭერილია</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>ინარჩუნებს სტიკის მცირე გადახრას, რომ თამაშებმა კონტროლერის მინიშნებები აჩვენონ</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>ჭედვა</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>მუშაობს</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>ჩართულია {0} / {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>აირჩიეთ მაკრო სიაში ან ახლის შესაქმნელად დააჭირეთ + ღილაკს „მაკროების“ გვერდით.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>ნედლი</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Shift ფენები</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>ინვერტირებული</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>პიკი</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>ცივი</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>უმოქმედო</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>გადახედვა</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>დამატებითი</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>არასავალდებულო ფუნქციები. თითოეული ხელს არ შეგიშლით, სანამ არ ჩართავთ.</value></data>
@@ -2296,7 +2296,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>რამდენად უნდა აიწიოს შეყვანა გასაშვებად, ან დაეშვას ხელახლა დასაჭერად, მისი სრული სვლის პროცენტად. მოქმედებს, სანამ შეყვანა მკვდარ ზონას აღემატება.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>ინკრემენტული</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>ინვერტირება დაჭერილად ყოფნისას</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>პირდაპირი - წყაროს აღწერის წაკითხვა. გადართვა - ერთი დაჭერა გამოსვლას ჩართულს ტოვებს, შემდეგი დაჭერა უშვებს. სწრაფი ტრიგერი - მკვდარი ზონის გადაცდენის შემდეგ მცირე აწევა უშვებს, მცირე დაწევა ხელახლა აჭერს. ინკრემენტული - აკუმულატორის ზრდა ზევით/ქვევით ღილაკებით. ინვერტირება დაჭერილად ყოფნისას - სტრიქონის გამოსვლის შებრუნება, სანამ მოდიფიკატორი ღილაკი დაჭერილია. რამპა - დროზე დამოკიდებული ღერძის მრუდი (ზრდა და აშვება), რომელსაც ზევით/ქვევით მიმართულების კლავიშები მართავს.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>პირდაპირი - წყაროს აღწერის წაკითხვა. გადართვა - ერთი დაჭერა გამოსვლას ჩართულს ტოვებს, შემდეგი დაჭერა უშვებს. სწრაფი ტრიგერი - მკვდარი ზონის გადაცდენის შემდეგ მცირე აწევა უშვებს, მცირე დაწევა ხელახლა აჭერს. ინკრემენტული - აკუმულატორის ზრდა ზევით/ქვევით ღილაკებით. ინვერტირება დაჭერილად ყოფნისას - სტრიქონის გამოსვლის შებრუნება, სანამ მოდიფიკატორი ღილაკი დაჭერილია. რამპა - დროზე დამოკიდებული ღერძის მრუდი (ზრდა და აშვება), რომელსაც ზევით/ქვევით მიმართულების კლავიშები მართავს. ტურბო - იმეორებს მოქმედებებს ქვემოთ მითითებული ინტერვალით, სანამ გამშვები დაჭერილია. ხანგრძლივი დაჭერისას - ერთხელ ირთვება, როცა გამშვები დაჭერის დროის განმავლობაში განუწყვეტლივ იყო დაჭერილი. უფრო მოკლე შეხება არაფერს აკეთებს. მოკლე დაჭერისას - ერთხელ ირთვება, თუ გამშვები დაჭერის დროის გასვლამდე გაუშვეს. ზღვარს მიღმა დაჭერისას არაფერი ირთვება, ამიტომ მისი წყვილება იმავე ღილაკზე „ხანგრძლივი დაჭერისას“-თან გაძლევთ მოკლე და ხანგრძლივი დაჭერის გარჩევას. ორმაგი დაჭერისას - ირთვება, როცა გამშვები ორჯერ იქნება დაჭერილი დაჭერის ფანჯარაში. თუ მეორე დაჭერისას ხელს არ აუშვებთ, აშვებამდე აქტიური რჩება.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>ღილაკი, რომელიც დაჭერილად ყოფნისას აკუმულატორს ზევით ზრდის</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>ზევით: ღილაკი, რომელიც დაჭერილად ყოფნისას აკუმულატორს ზევით ზრდის.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>ღილაკი, რომელიც დაჭერილად ყოფნისას აკუმულატორს ქვევით ამცირებს</value></data>
@@ -4814,7 +4814,7 @@ PadMorph-მა დეტალები ვერ ჩაწერა crash.log-
   <data name="GetProfiles_Community" xml:space="preserve"><value>საზოგადოება</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>ფაილის იმპორტი</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>შენახვა ამატებს ჩვეულებრივ პროფილს, რომელსაც შეგიძლიათ შეცვალოთ.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>სამჭედლო ცივია</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>საზოგადოების კონფიგურაციები</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>საზოგადოების კონფიგურაციების დათვალიერება PadMorph-ს უშუალოდ Steam-თან აკავშირებს მხოლოდ ძებნისას და არასდროს გაშვებისას.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>საზოგადოების კონფიგურაციების ჩართვა</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>თამაშების ძებნა</value></data>

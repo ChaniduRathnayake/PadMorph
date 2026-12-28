@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Մեխանիզմը կանգնեցված է</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Սարքերի սպասում</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Վիրտուալ կառավարիչը ձախողվեց</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Դարբնում է</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Աշխատում է</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Նախապատրաստում</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Վիրտուալ կառավարիչները միացված են</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Վիրտուալ կառավարիչները անջատված են</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Որ սեղմումը կտեսնեն խաղերը, երբ զույգի երկու ստեղները սեղմված են</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Պահում է ձողի փոքր շեղում, որպեսզի խաղերը շարունակեն ցույց տալ կառավարիչի հուշումները</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Դարբնում է</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Աշխատում է</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Աշխատում է {0}՝ {1}-ից</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Ընտրեք մակրո ցանկից կամ սեղմեք «Մակրոներ»-ի կողքի + կոճակը՝ նորը ստեղծելու համար։</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Հում</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Փոխանջատման շերտեր</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Շրջված</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Գագաթ</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Սառը</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Անգործուն</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Նախադիտում</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Հավելումներ</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Ընտրովի գործառույթներ։ Յուրաքանչյուրը չի խանգարում, քանի դեռ չեք միացրել այն։</value></data>
@@ -2296,7 +2296,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Որքան պետք է մուտքը բարձրանա՝ բաց թողնվելու, կամ նորից իջնի՝ նորից սեղմվելու համար, իր լրիվ ընթացքի տոկոսով։ Կիրառվում է, քանի դեռ մուտքը մեռյալ գոտուց դուրս է։</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Աստիճանական</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Շրջել պահելիս</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Ուղիղ՝ կարդալ աղբյուրի նկարագրիչը։ Փոխանջատել՝ մեկ սեղմումը պահում է ելքը միացված, հաջորդ սեղմումը բաց է թողնում։ Արագ ձգան՝ մեռյալ գոտուց դուրս փոքր բարձրացումը բաց է թողնում, փոքր իջեցումը նորից սեղմում է։ Աստիճանական՝ կուտակիչի աճ Վերև/Ներքև կոճակներով։ Շրջել պահելիս՝ շրջել տողի ելքը, քանի դեռ փոփոխիչ կոճակը պահված է։ Աճ՝ ժամանակի վրա հիմնված առանցքի պատյան (թռիչք և բաց թողնում), որը կառավարվում է Վերև/Ներքև ուղղության ստեղներով։</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Ուղիղ՝ կարդալ աղբյուրի նկարագրիչը։ Փոխանջատել՝ մեկ սեղմումը պահում է ելքը միացված, հաջորդ սեղմումը բաց է թողնում։ Արագ ձգան՝ մեռյալ գոտուց դուրս փոքր բարձրացումը բաց է թողնում, փոքր իջեցումը նորից սեղմում է։ Աստիճանական՝ կուտակիչի աճ Վերև/Ներքև կոճակներով։ Շրջել պահելիս՝ շրջել տողի ելքը, քանի դեռ փոփոխիչ կոճակը պահված է։ Աճ՝ ժամանակի վրա հիմնված առանցքի պատյան (թռիչք և բաց թողնում), որը կառավարվում է Վերև/Ներքև ուղղության ստեղներով։ Տուրբո - Կրկնում է գործողությունները ստորև նշված միջակայքով, քանի դեռ գործարկիչը պահվում է։ Երկար սեղմելիս - Գործարկվում է մեկ անգամ, երբ գործարկիչը անընդմեջ պահվել է պահման ժամանակի ընթացքում։ Ավելի կարճ հպումը ոչինչ չի անում։ Կարճ սեղմելիս - Գործարկվում է մեկ անգամ, երբ գործարկիչը բաց է թողնվում պահման ժամանակը լրանալուց առաջ։ Շեմը անցնելով պահելը ոչինչ չի գործարկում, ուստի նույն կոճակի վրա «Երկար սեղմելիս»-ի հետ զուգակցելը տալիս է հպում-պահում տարբերակումը։ Կրկնակի սեղմելիս - Գործարկվում է, երբ գործարկիչը սեղմվում է երկու անգամ սեղմման պատուհանի ընթացքում։ Եթե երկրորդ սեղմման ժամանակ պահվի, մնում է ակտիվ մինչև բաց թողնելը։</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Կոճակ, որը պահելիս կուտակիչը բարձրացնում է վերև</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Վերև՝ կոճակ, որը պահելիս կուտակիչը բարձրացնում է վերև։</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Կոճակ, որը պահելիս կուտակիչը իջեցնում է ներքև</value></data>
@@ -4781,7 +4781,7 @@ PadMorph-ը չկարողացավ մանրամասները գրել PadMorph.exe-
   <data name="GetProfiles_Community" xml:space="preserve"><value>Համայնք</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Ներմուծել ֆայլ</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Պահելով ավելանում է սովորական պրոֆիլ, որը կարող եք խմբագրել։</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Դարբնոցը սառել է</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Համայնքային կոնֆիգուրացիաներ</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Համայնքային կոնֆիգուրացիաներ թերթելը PadMorph-ը ուղղակիորեն կապում է Steam-ին՝ միայն երբ որոնում եք, երբեք գործարկման ժամանակ։</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Միացնել համայնքային կոնֆիգուրացիաները</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Որոնել խաղեր</value></data>

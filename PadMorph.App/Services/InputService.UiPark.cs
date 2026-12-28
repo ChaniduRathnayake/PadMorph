@@ -241,6 +241,7 @@ namespace PadMorph.Services
             // and the device overlays read it.
             PadMorph.Engine.Data.UserDevice.OnlineNotice += _uiWakeTarget;
             HookForegroundChanges();
+            HookDesktopSwitches();
             // The engine reads every device until each reader outside it has
             // reported, so this engine hears both at its start.
             var probe = PadMorph.Common.AmbientMotionProbe.Instance;
@@ -254,6 +255,7 @@ namespace PadMorph.Services
             if (_uiWakeTarget != null) UiWake.Detach(_uiWakeTarget);
             if (_uiWakeTarget != null) PadMorph.Engine.Data.UserDevice.OnlineNotice -= _uiWakeTarget;
             UnhookForegroundChanges();
+            UnhookDesktopSwitches();
             PadMorph.Common.AmbientMotionProbe.Instance.WindowHiddenChanged -= OnWindowHiddenChanged;
             Volatile.Write(ref _uiTimerParked, false);
         }

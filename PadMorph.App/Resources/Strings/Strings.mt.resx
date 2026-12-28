@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Il-magna waqfet</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Qed jistenna l-apparati</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Il-kontrollur virtwali falla</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Qed jiffoġġja</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Qed jaħdem</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Qed jiġi inizjalizzat</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Kontrolluri virtwali attivati</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Kontrolluri virtwali diżattivati</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Liema għafsa tara l-logħba meta ż-żewġ tasti ta' par jinżammu</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Iżżomm devjazzjoni żgħira tal-istick biex il-logħob ikompli juri prompts tal-kontrollur</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Mixgħul</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Qed jaħdem</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Ħaj: {0} minn {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Agħżel makro fil-lista, jew agħfas + ħdejn Makros biex toħloq waħda.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Mhux ipproċessat</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Saffi tal-bdil</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Maqlub</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Quċċata</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Kiesaħ</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Inattiv</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Dehra minn qabel</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Extras</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Karatteristiċi fakultattivi. Kull waħda tibqa' barra mit-triq sakemm tixgħelha.</value></data>
@@ -2291,7 +2291,7 @@ Kopja tal-verżjoni ta' qabel tinsab f'dan il-folder: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Kemm irid jitla' l-input biex jinħall, jew jerġa' jinżel biex jerġa' jingħafas, bħala perċentwal tal-moviment sħiħ tiegħu. Japplika waqt li l-input jibqa' lil hinn miż-żona mejta.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Inkrementali</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Ibdel id-direzzjoni waqt iż-żamma</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Dirett - jaqra d-deskrittur tas-sors. Ibdel - għafsa waħda żżomm l-output mixgħul u l-għafsa ta' wara tħallih. Rapid trigger - lil hinn miż-żona mejta, tlugħ żgħir iħalli u imbuttatura żgħira terġa' tagħfas. Inkrementali - jgħolli akkumulatur permezz tal-buttuni Fuq/Isfel. Ibdel id-direzzjoni waqt iż-żamma - jaqleb l-output tar-ringiela waqt li buttuna modifikatur tinżamm. Rampa - kurva tal-assi bbażata fuq il-ħin (attakk u rilaxx) immexxija mit-tasti tad-direzzjoni Fuq/Isfel.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Dirett - jaqra d-deskrittur tas-sors. Ibdel - għafsa waħda żżomm l-output mixgħul u l-għafsa ta' wara tħallih. Rapid trigger - lil hinn miż-żona mejta, tlugħ żgħir iħalli u imbuttatura żgħira terġa' tagħfas. Inkrementali - jgħolli akkumulatur permezz tal-buttuni Fuq/Isfel. Ibdel id-direzzjoni waqt iż-żamma - jaqleb l-output tar-ringiela waqt li buttuna modifikatur tinżamm. Rampa - kurva tal-assi bbażata fuq il-ħin (attakk u rilaxx) immexxija mit-tasti tad-direzzjoni Fuq/Isfel. Turbo - Jirrepeti l-azzjonijiet fl-intervall ta' hawn taħt sakemm l-attivatur jinżamm. Fuq għafsa twila - Jiskatta darba wara li l-attivatur jinżamm kontinwament għall-ħin taż-żamma. Tap iqsar ma jagħmel xejn. Fuq għafsa qasira - Jiskatta darba meta l-attivatur jitħalla qabel ma jgħaddi l-ħin taż-żamma. Iż-żamma lil hinn mil-limitu ma tiskatta xejn, għalhekk jekk tgħaqqadha ma' Fuq għafsa twila fuq l-istess buttuna jkollok tap jew żamma. Fuq għafsa doppja - Jiskatta meta l-attivatur jingħafas darbtejn fi ħdan il-perjodu tal-għafsa. Jekk jinżamm fit-tieni għafsa, jibqa' attiv sakemm jitħalla.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Buttuna li tgħolli l-akkumulatur waqt li tinżamm</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Fuq: buttuna li tgħolli l-akkumulatur waqt li tinżamm.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Buttuna li tbaxxi l-akkumulatur waqt li tinżamm</value></data>
@@ -4788,7 +4788,7 @@ PadMorph ma setax jikteb id-dettalji f'crash.log ħdejn PadMorph.exe. Biex tirra
   <data name="GetProfiles_Community" xml:space="preserve"><value>Komunità</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Importa fajl</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Is-salvataġġ iżid profil ordinarju li tista' teditja.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Il-forġa hija kiesħa</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Konfigurazzjonijiet tal-komunità</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>L-ibbrawżjar tal-konfigurazzjonijiet tal-komunità jikkonnettja lil PadMorph direttament ma' Steam, biss meta tfittex, qatt mal-bidu.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Attiva l-konfigurazzjonijiet tal-komunità</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Fittex logħob</value></data>

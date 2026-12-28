@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>QuQ mevpu'</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>janmey loStaH</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>SeHjan velqa' luj</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>mItlhtaH</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>QaptaH</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>taghtaH</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>SeHjan velqa'mey chu'lu'pu'</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>SeHjan velqa'mey chu'Ha'lu'pu'</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>tu'qom wIvlu'bogh</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>PadMorph yI'ang pagh yISo'</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>SeHjan velqa'mey yIchu' pagh yIchu'Ha'</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Hoch mIw yImev pagh yItaghqa'</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>neltaHghachmey tI'ang pagh tISo'</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>mev mIwmey</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>taghqa' mIwmey</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Ctrl+Alt+Del 'uylu'DI' choHghach yImev</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Hoch mIw mevmoH Ctrl+Alt+Del 'ej SeHjan velqa'mey chu'Ha'.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>choHghach mevpu' Ctrl+Alt+Del. bItaghqa'meH SeHjan velqa'mey yIchu'qa'.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>'eQway' vIHtaHghach yIbot</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>'eQway'vam vIHtaHghach laDtaHvIS 'elmoHghach, vIHbe' ghaSwI'. Hoch 'eQway' bot, 'ach vIHtaHghach leghlaH 'op Quj.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>rarbogh Hoch jan</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (rarbe')</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>janmey tenwalDaq tu'lu'be'bogh jan</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>nelbogh cha' nItlh leQ 'uylu'taHvIS, 'uy wa' neH legh Qujmey</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>SeHjan leQ pongmey 'angtaHmeH Qujmey, naQ botlh chuq mach pol</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>mItlhtaH</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>QaptaH</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>QaptaH: {0}, Hoch {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>tetlhDaq mIw yIwIv, pagh mIw DachenmoHmeH mIwmey retlhDaq + yI'uy.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>tlhol</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>patlhmey choH</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>yoymoHlu'pu'</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>jenqu'</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>bIr</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>loStaH</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>leghmeH vol</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>SeHlaw waHmeH ghom'a'</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Hoch leQmey yI'uy, cha' naQHommey yIDIng 'ej cha' puymey yIyuv.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>bIwaHmeH SeHlaw rarwI' ghap yIrar.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>QongtaH jonta', vaj pagh laDlu'.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Hoch waHlu'pu'bogh vum.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>nItebHa' 'uy'egh {0}. chaq Doy' leQ.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>waHmeH taghDI' 'uylu'taH {0}.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>naQ gho yIDIng, ghIq yIweghHa'.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>botlh SIch 'ej Hoch HeHmey SIch.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>botlhvo' {0}% leStaH. {1}% Heghpu'bogh yoS So'.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Dopvam puj {0}% neH SIch.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>naQ yIyuv, ghIq yIweghHa'.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>naQ yuvlu' 'ej pagh cheghtaH.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>{0}% neH SIch.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>{0}% leStaH, pagh leSbe'.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>latlh Dochmey</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>'utbe'bogh Dochmey. Dachu'pa', Qapbe' Hoch Doch.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} chu'lu'pu', Hoch {1}</value></data>
@@ -2426,7 +2451,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>'uyHa'meH Dung lIDnISbogh 'elmoHghach chuq, ghap 'uyqa'meH bIng lIDnISbogh chuq, 'elmoHghach lIDlaHbogh Hoch chuq vatlhvI'. neHmaH juStaHvIS 'elmoHghach, ghen.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>vI'taHghach</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>'uylu'taHvIS yoymoH</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>pIQ - Hal DelwI' yIlaD. choHwI' - wa'logh 'uylu'DI', mejmoHghach chu'taH. veb 'uylu'DI', 'uyHa'lu'. nom chu'wI' - neHmaH juSDI', loQ Dung lIDDI' 'uyHa'lu', loQ bIng yuvlu'DI' 'uyqa'lu'. vI'taHghach - Dung/bIng leQmey lo'lu'DI', ghur ghap nup vI'wI'. 'uylu'taHvIS yoymoH - choHmoHwI' leQ 'uylu'taHvIS, wev mejmoHghach yoymoH. ghurtaHghach - Dung/bIng lurgh nItlh leQmey 'uylu'DI', poH lo'taHvIS rober ghur ghap nup (ghurmeH poH nupmeH poH je).</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>pIQ - Hal DelwI' yIlaD. choHwI' - wa'logh 'uylu'DI', mejmoHghach chu'taH. veb 'uylu'DI', 'uyHa'lu'. nom chu'wI' - neHmaH juSDI', loQ Dung lIDDI' 'uyHa'lu', loQ bIng yuvlu'DI' 'uyqa'lu'. vI'taHghach - Dung/bIng leQmey lo'lu'DI', ghur ghap nup vI'wI'. 'uylu'taHvIS yoymoH - choHmoHwI' leQ 'uylu'taHvIS, wev mejmoHghach yoymoH. ghurtaHghach - Dung/bIng lurgh nItlh leQmey 'uylu'DI', poH lo'taHvIS rober ghur ghap nup (ghurmeH poH nupmeH poH je). 'uyqa'taH - rajwI' 'uylu'taHvIS, ta'mey ta'qa'taH, bIng poH chuq lo'. 'uytaHghach nI'DI' - 'uytaHmeH poH naQ rajwI' 'uylu'taHpu'DI', wa'logh baH. rajwI' DaHotchugh neH, pagh qaS. 'uytaHghach ngajDI' - 'uytaHmeH poH Dorpa', rajwI' 'uyHa'lu'DI' wa'logh baH. veH juSlu'DI' 'uytaHvIS, pagh baH. vaj leQ rapDaq 'uytaHghach nI'DI' Danelchugh, Hot 'uytaH ghap Dalo'laH. cha'logh 'uylu'DI' - 'uymeH poH qoDDaq cha'logh rajwI' 'uylu'DI', baH. cha'DIch 'uylu'DI' 'uylu'taHchugh, 'uyHa'lu'pa' QaptaH.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>'uylu'taHvIS vI'wI' ghurmoHbogh leQ</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Dung: 'uylu'taHvIS vI'wI' ghurmoHbogh leQ.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>'uylu'taHvIS vI'wI' nupmoHbogh leQ</value></data>
@@ -2694,6 +2719,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>mIw chu'</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>mIw {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>rajwI' yIqon</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>SeHlaw 'ay' yIlo' wa'logh. qonmeH mIw mevmoH Esc yImev ghap.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Qu'mey tIqon</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>cherlu'be'. qon leQ yI'uy.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>leQ {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(pagh)</value></data>
@@ -4951,7 +4978,7 @@ PadMorph.exe retlhDaq crash.log 'a'baqa'Daq De' ghItlhlaHbe'pu' PadMorph. Dochva
   <data name="GetProfiles_Community" xml:space="preserve"><value>yuvwan</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>'a'baqa' yIqem</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>DapolDI', tu'qom motlh DaDI'laHbogh chellu'.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>bIr laSvargh</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>yuvwan nabmey</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>yuvwan nabmey DaleghDI', Steam rar PadMorph. bInejDI' neH rar, PadMorph taghDI' not rar.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>yuvwan nabmey tIchu'</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Qujmey yInej</value></data>
@@ -6602,7 +6629,7 @@ DaH tIjomHa' PadMorph 'e' DaneH'a'? chaw' tIn poQ, 'ej loQ mImlaH.</value></data
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>lI'lu'DI', nIqHomvam tagh: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>QujmeyvaD SeHjanvam So' reWASD. janmey tenwalDaq Qujmeyvo' yISo' 'oHvaD yIchu'.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>DuHvam ghajbe' PadMorph: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>Windows paw 'eQway' vIHtaHghach 'e' bot reWASD. nItlh leQmey 'eQway' leQmey je bot PadMorph, 'ach vIHtaHghach botbe', vaj vIHtaH ghaSwI'.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>Windows paw 'eQway' vIHtaHghach 'e' bot reWASD. rap Data'meH, 'eQway'vaD “'eQway' vIHtaHghach yIbot” yIchu'.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>vIHtaHghach ghajbe' Xbox SeHjan velqa'. vIHtaHghach DangeHmeH, PlayStation Nintendo joq SeHjan Segh yIwIv.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>leQDaq {0}vo' tu'qomvamDaq chegh DS4Windows. PadMorph nIqHomDaq Dochvetlh Data'meH, tu'qommey tenwalDaq tu'qomvamvaD tu'qom qIgh yIchel.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

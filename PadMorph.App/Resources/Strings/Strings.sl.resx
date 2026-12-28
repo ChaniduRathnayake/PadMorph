@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Mehanizem je ustavljen</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Čakanje na naprave</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Napaka navideznega krmilnika</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Kovanje</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Deluje</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Inicializacija</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Navidezni krmilniki so omogočeni</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Navidezni krmilniki so onemogočeni</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Določen profil</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Pokaži ali skrij PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Vklopi ali izklopi navidezne krmilnike</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Ustavi ali nadaljuj vse makre</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Pokaži ali skrij preslikave</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Makri so ustavljeni</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Makri se nadaljujejo</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Ustavi preslikavo ob Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del ustavi vse makre in izklopi navidezne krmilnike.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del je ustavil preslikavo. Za nadaljevanje znova vklopite navidezne krmilnike.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Blokiraj gibanje miške</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Kazalec miruje, dokler preslikava bere gibanje te miške. Blokirane so vse miške, nekatere igre pa gibanje še vedno vidijo.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Katera koli povezana naprava</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (ni povezana)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Naprava, ki je ni na strani Naprave</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Kateri pritisk vidijo igre, ko sta držani obe tipki para</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Drži majhen odklon palice, da igre ves čas kažejo prikaz krmilnika</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Kovanje</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Deluje</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>V živo: {0} od {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Izberite makro na seznamu ali pa pritisnite + ob naslovu Makri, da ustvarite novega.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Surovo</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Plasti preklopa</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Obrnjeno</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Vrh</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Hladno</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>V mirovanju</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Predogled</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Preizkus krmilnika</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Pritisnite vsak gumb, zavrtite obe palici v polnem krogu in potegnite oba sprožilca.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Priključite krmilnik ali tipkovnico za preizkus.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Pogon je izklopljen, zato se nič ne bere.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Vse preizkušeno deluje.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} se je znova pritisnil sam. Gumb je morda obrabljen.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} je pritisnjen od začetka preizkusa.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Zavrtite jo v polnem krogu in spustite.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Dobro se vrača v sredino in povsod doseže rob.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>V mirovanju je {0} % od sredine. Mrtvo območje {1} % to skrije.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>V najšibkejši smeri doseže le {0} %.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Potegnite ga do konca in spustite.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Gre do konca in se vrne na nič.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Doseže le {0} %.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>V mirovanju je pri {0} % namesto pri nič.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Dodatki</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Izbirne funkcije. Vsaka ostane ob strani, dokler je ne vklopite.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} od {1} vklopljeno</value></data>
@@ -2425,7 +2450,7 @@ Kopija prejšnje različice je v tej mapi: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Za koliko se mora vnos dvigniti, da se sprosti, oziroma znova potisniti navzdol, da se znova pritisne, v odstotkih celotnega hoda. Velja, dokler je vnos zunaj mrtvega območja.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Postopno</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Obrni ob držanju</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Neposredno – bere deskriptor vira. Preklop – en pritisk vklopi izhod, naslednji ga sprosti. Rapid Trigger – zunaj mrtvega območja majhen dvig sprosti, majhen pritisk pa znova pritisne. Postopno – akumulator spreminja z gumboma gor/dol. Obrni ob držanju – obrne izhod vrstice, dokler je pridržan gumb modifikatorja. Rampa – časovna ovojnica osi (napad in sprostitev), ki jo upravljata smerni tipki gor/dol.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Neposredno – bere deskriptor vira. Preklop – en pritisk vklopi izhod, naslednji ga sprosti. Rapid Trigger – zunaj mrtvega območja majhen dvig sprosti, majhen pritisk pa znova pritisne. Postopno – akumulator spreminja z gumboma gor/dol. Obrni ob držanju – obrne izhod vrstice, dokler je pridržan gumb modifikatorja. Rampa – časovna ovojnica osi (napad in sprostitev), ki jo upravljata smerni tipki gor/dol. Turbo - Dejanja ponavlja v spodnjem intervalu, dokler je sprožilec pridržan. Ob dolgem pritisku - Sproži se enkrat, ko je sprožilec neprekinjeno pridržan za čas držanja. Krajši pritisk ne naredi ničesar. Ob kratkem pritisku - Sproži se enkrat, ko je sprožilec spuščen, preden poteče čas držanja. Držanje čez prag ne sproži ničesar, zato kombinacija z možnostjo „Ob dolgem pritisku“ na istem gumbu loči kratek pritisk od držanja. Ob dvojnem pritisku - Sproži se, ko je sprožilec dvakrat pritisnjen v oknu pritiska. Če ga ob drugem pritisku držite, ostane dejaven do spusta.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Gumb, ki med držanjem povečuje akumulator</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Gor: gumb, ki med držanjem povečuje akumulator.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Gumb, ki med držanjem zmanjšuje akumulator</value></data>
@@ -2693,6 +2718,8 @@ Kopija prejšnje različice je v tej mapi: {1}</value></data>
   <data name="Macro_NewMacro" xml:space="preserve"><value>Nov makro</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Makro {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Posnemi sprožilec</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Izvedite jih enkrat na krmilniku ali tipkovnici. Esc ali Ustavi konča snemanje.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Posnemi dejanja</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Ni nastavljeno. Kliknite „Posnemi“.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Gumb {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(brez)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph ni mogel zapisati podrobnosti v crash.log ob PadMorph.exe. Če želite 
   <data name="GetProfiles_Community" xml:space="preserve"><value>Skupnost</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Uvozi datoteko</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Shranjevanje doda navaden profil, ki ga lahko urejate.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Kovačnica je hladna</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Konfiguracije skupnosti</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Brskanje po konfiguracijah skupnosti PadMorph neposredno poveže s storitvijo Steam, le ko iščete, nikoli ob zagonu.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Omogoči konfiguracije skupnosti</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Iskanje iger</value></data>
@@ -6529,7 +6556,7 @@ Ali želite, da jih PadMorph zdaj odstrani? To zahteva skrbniške pravice in lah
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Ob nalaganju zažene ta program: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD je ta krmilnik skril pred igrami. Na strani Naprave zanj vklopite Skrij pred igrami.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph nima take nastavitve: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD je preprečil, da bi gibanje miške doseglo Windows. PadMorph zadrži tipke in gumbe miške, ne pa gibanja, zato se kazalec še vedno premika.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD je preprečil, da bi gibanje miške doseglo Windows. Za enak učinek na strani naprav za miško vklopite »Blokiraj gibanje miške«.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Virtualni krmilnik Xbox nima gibanja. Za pošiljanje gibanja izberite vrsto krmilnika PlayStation ali Nintendo.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows se je s profila {0} na gumb vrnil na ta profil. Če želite isto narediti v PadMorph-u, dodajte Bližnjico za profil za ta profil na strani Profili.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

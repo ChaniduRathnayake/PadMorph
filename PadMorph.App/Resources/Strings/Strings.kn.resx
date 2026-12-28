@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>ಎಂಜಿನ್ ನಿಂತಿದೆ</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>ಸಾಧನಗಳಿಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>ವರ್ಚುವಲ್ ಕಂಟ್ರೋಲರ್ ವಿಫಲವಾಗಿದೆ</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>ರೂಪಿಸುತ್ತಿದೆ</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>ಚಾಲನೆಯಲ್ಲಿದೆ</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>ಪ್ರಾರಂಭಿಸಲಾಗುತ್ತಿದೆ</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>ವರ್ಚುವಲ್ ಕಂಟ್ರೋಲರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>ವರ್ಚುವಲ್ ಕಂಟ್ರೋಲರ್‌ಗಳನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ</value></data>
@@ -424,12 +424,12 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>ಜೋಡಿಯ ಎರಡೂ ಕೀಗಳನ್ನು ಹಿಡಿದಾಗ ಆಟಕ್ಕೆ ಯಾವ ಒತ್ತುವಿಕೆ ಕಾಣುತ್ತದೆ</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>ಸಣ್ಣ ಸ್ಟಿಕ್ ವಿಚಲನೆಯನ್ನು ಹಿಡಿದಿಟ್ಟು ಆಟಗಳು ಕಂಟ್ರೋಲರ್ ಸೂಚನೆಗಳನ್ನು ತೋರಿಸುವಂತೆ ಮಾಡುತ್ತದೆ</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>ರೂಪಿಸುತ್ತಿದೆ</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>ಚಾಲನೆಯಲ್ಲಿದೆ</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>ಲೈವ್: {1} ರಲ್ಲಿ {0}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>ಪಟ್ಟಿಯಲ್ಲಿ ಮ್ಯಾಕ್ರೋ ಆಯ್ಕೆಮಾಡಿ, ಅಥವಾ ಹೊಸದನ್ನು ರಚಿಸಲು "ಮ್ಯಾಕ್ರೋಗಳು" ಪಕ್ಕದ + ಒತ್ತಿ.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>ಕಚ್ಚಾ</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>ಔಟ್‌ಪುಟ್</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>ತಣ್ಣಗಿದೆ</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>ನಿಷ್ಕ್ರಿಯ</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>ಪೂರ್ವವೀಕ್ಷಣೆ</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>ಹೆಚ್ಚುವರಿ</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>ಐಚ್ಛಿಕ ವೈಶಿಷ್ಟ್ಯಗಳು. ನೀವು ಆನ್ ಮಾಡುವವರೆಗೆ ಪ್ರತಿಯೊಂದೂ ಅಡ್ಡಿಯಾಗುವುದಿಲ್ಲ.</value></data>
@@ -2289,7 +2289,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>ಬಿಡುಗಡೆಗೆ ಇನ್‌ಪುಟ್ ಎಷ್ಟು ಮೇಲೇರಬೇಕು, ಅಥವಾ ಮತ್ತೆ ಒತ್ತಲು ಎಷ್ಟು ಕೆಳಗೆ ತಳ್ಳಬೇಕು, ಅದರ ಪೂರ್ಣ ಚಲನೆಯ ಶೇಕಡಾವಾರು ರೂಪದಲ್ಲಿ. ಇನ್‌ಪುಟ್ ಡೆಡ್ ಜೋನ್ ಮೀರಿ ಇರುವಾಗ ಇದು ಅನ್ವಯಿಸುತ್ತದೆ.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>ಹೆಚ್ಚಳ</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>ಒತ್ತಿ ಹಿಡಿದಾಗ ವಿಲೋಮಗೊಳಿಸು</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>ನೇರ - ಮೂಲ ವಿವರಣೆಯನ್ನು ಓದುತ್ತದೆ. ಟಾಗಲ್ - ಒಂದು ಒತ್ತುವಿಕೆ ಔಟ್‌ಪುಟ್ ಅನ್ನು ಆನ್ ಇರಿಸುತ್ತದೆ ಮತ್ತು ಮುಂದಿನ ಒತ್ತುವಿಕೆ ಬಿಡುಗಡೆ ಮಾಡುತ್ತದೆ. ರ್ಯಾಪಿಡ್ ಟ್ರಿಗರ್ - ಡೆಡ್ ಜೋನ್ ಮೀರಿದ ನಂತರ, ಸಣ್ಣ ಏರಿಕೆ ಬಿಡುಗಡೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ಸಣ್ಣ ತಳ್ಳುವಿಕೆ ಮತ್ತೆ ಒತ್ತುತ್ತದೆ. ಹೆಚ್ಚಳ - ಮೇಲೆ/ಕೆಳಗೆ ಬಟನ್‌ಗಳ ಮೂಲಕ ಸಂಚಯಕವನ್ನು ಏರಿಸುತ್ತದೆ. ಒತ್ತಿ ಹಿಡಿದಾಗ ವಿಲೋಮಗೊಳಿಸು - ಮಾರ್ಪಾಡು ಬಟನ್ ಒತ್ತಿ ಹಿಡಿದಿರುವಾಗ ಸಾಲಿನ ಔಟ್‌ಪುಟ್ ಅನ್ನು ತಿರುಗಿಸುತ್ತದೆ. ರ್ಯಾಂಪ್ - ಮೇಲೆ/ಕೆಳಗೆ ದಿಕ್ಕಿನ ಕೀಗಳಿಂದ ನಡೆಸಲ್ಪಡುವ ಸಮಯಾಧಾರಿತ ಅಕ್ಷ ಹೊದಿಕೆ (ಆರಂಭ ಮತ್ತು ಬಿಡುಗಡೆ).</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>ನೇರ - ಮೂಲ ವಿವರಣೆಯನ್ನು ಓದುತ್ತದೆ. ಟಾಗಲ್ - ಒಂದು ಒತ್ತುವಿಕೆ ಔಟ್‌ಪುಟ್ ಅನ್ನು ಆನ್ ಇರಿಸುತ್ತದೆ ಮತ್ತು ಮುಂದಿನ ಒತ್ತುವಿಕೆ ಬಿಡುಗಡೆ ಮಾಡುತ್ತದೆ. ರ್ಯಾಪಿಡ್ ಟ್ರಿಗರ್ - ಡೆಡ್ ಜೋನ್ ಮೀರಿದ ನಂತರ, ಸಣ್ಣ ಏರಿಕೆ ಬಿಡುಗಡೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ಸಣ್ಣ ತಳ್ಳುವಿಕೆ ಮತ್ತೆ ಒತ್ತುತ್ತದೆ. ಹೆಚ್ಚಳ - ಮೇಲೆ/ಕೆಳಗೆ ಬಟನ್‌ಗಳ ಮೂಲಕ ಸಂಚಯಕವನ್ನು ಏರಿಸುತ್ತದೆ. ಒತ್ತಿ ಹಿಡಿದಾಗ ವಿಲೋಮಗೊಳಿಸು - ಮಾರ್ಪಾಡು ಬಟನ್ ಒತ್ತಿ ಹಿಡಿದಿರುವಾಗ ಸಾಲಿನ ಔಟ್‌ಪುಟ್ ಅನ್ನು ತಿರುಗಿಸುತ್ತದೆ. ರ್ಯಾಂಪ್ - ಮೇಲೆ/ಕೆಳಗೆ ದಿಕ್ಕಿನ ಕೀಗಳಿಂದ ನಡೆಸಲ್ಪಡುವ ಸಮಯಾಧಾರಿತ ಅಕ್ಷ ಹೊದಿಕೆ (ಆರಂಭ ಮತ್ತು ಬಿಡುಗಡೆ). ಟರ್ಬೊ - ಟ್ರಿಗರ್ ಅನ್ನು ಹಿಡಿದಿರುವವರೆಗೆ ಕ್ರಿಯೆಗಳನ್ನು ಕೆಳಗಿನ ಅಂತರದಲ್ಲಿ ಪುನರಾವರ್ತಿಸುತ್ತದೆ. ದೀರ್ಘ ಒತ್ತುವಿಕೆಯಲ್ಲಿ - ಟ್ರಿಗರ್ ಅನ್ನು ಹಿಡಿದಿಡುವ ಸಮಯದವರೆಗೆ ನಿರಂತರವಾಗಿ ಹಿಡಿದ ನಂತರ ಒಮ್ಮೆ ನಡೆಯುತ್ತದೆ. ಅದಕ್ಕಿಂತ ಚಿಕ್ಕ ಟ್ಯಾಪ್ ಏನನ್ನೂ ಮಾಡುವುದಿಲ್ಲ. ಸಣ್ಣ ಒತ್ತುವಿಕೆಯಲ್ಲಿ - ಹಿಡಿದಿಡುವ ಸಮಯ ಕಳೆಯುವ ಮೊದಲು ಟ್ರಿಗರ್ ಬಿಟ್ಟಾಗ ಒಮ್ಮೆ ನಡೆಯುತ್ತದೆ. ಮಿತಿಯನ್ನು ಮೀರಿ ಹಿಡಿದರೆ ಏನೂ ನಡೆಯುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಅದೇ ಬಟನ್‌ನಲ್ಲಿ ದೀರ್ಘ ಒತ್ತುವಿಕೆಯಲ್ಲಿ ಜೊತೆ ಜೋಡಿಸಿದರೆ ಟ್ಯಾಪ್-ವರ್ಸಸ್-ಹೋಲ್ಡ್ ಸಿಗುತ್ತದೆ. ಡಬಲ್ ಒತ್ತುವಿಕೆಯಲ್ಲಿ - ಒತ್ತುವಿಕೆ ಅವಧಿಯೊಳಗೆ ಟ್ರಿಗರ್ ಅನ್ನು ಎರಡು ಬಾರಿ ಒತ್ತಿದಾಗ ನಡೆಯುತ್ತದೆ. ಎರಡನೇ ಒತ್ತುವಿಕೆಯಲ್ಲಿ ಹಿಡಿದಿದ್ದರೆ, ಬಿಡುವವರೆಗೆ ಸಕ್ರಿಯವಾಗಿರುತ್ತದೆ.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>ಒತ್ತಿ ಹಿಡಿದಿರುವಾಗ ಸಂಚಯಕವನ್ನು ಮೇಲ್ಮುಖವಾಗಿ ಏರಿಸುವ ಬಟನ್</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>ಮೇಲೆ: ಒತ್ತಿ ಹಿಡಿದಿರುವಾಗ ಸಂಚಯಕವನ್ನು ಮೇಲ್ಮುಖವಾಗಿ ಏರಿಸುವ ಬಟನ್.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>ಒತ್ತಿ ಹಿಡಿದಿರುವಾಗ ಸಂಚಯಕವನ್ನು ಕೆಳಮುಖವಾಗಿ ಇಳಿಸುವ ಬಟನ್</value></data>
@@ -4808,7 +4808,7 @@ PadMorph ವಿವರಗಳನ್ನು PadMorph.exe ಬಳಿಯ crash.log ಗ�
   <data name="GetProfiles_Community" xml:space="preserve"><value>ಸಮುದಾಯ</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>ಫೈಲ್ ಆಮದು ಮಾಡಿ</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>ಉಳಿಸಿದರೆ ನೀವು ಸಂಪಾದಿಸಬಹುದಾದ ಸಾಮಾನ್ಯ ಪ್ರೊಫೈಲ್ ಸೇರುತ್ತದೆ.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>ಕುಲುಮೆ ತಣ್ಣಗಿದೆ</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>ಸಮುದಾಯ ಕಾನ್ಫಿಗ್‌ಗಳು</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>ಸಮುದಾಯ ಕಾನ್ಫಿಗ್‌ಗಳನ್ನು ಬ್ರೌಸ್ ಮಾಡುವುದು PadMorph ಅನ್ನು ನೇರವಾಗಿ Steam ಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ, ನೀವು ಹುಡುಕಿದಾಗ ಮಾತ್ರ, ಪ್ರಾರಂಭದಲ್ಲಿ ಎಂದಿಗೂ ಅಲ್ಲ.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>ಸಮುದಾಯ ಕಾನ್ಫಿಗ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>ಆಟಗಳನ್ನು ಹುಡುಕಿ</value></data>

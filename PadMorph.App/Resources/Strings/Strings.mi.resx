@@ -4133,7 +4133,7 @@ Kāore i taea e PadMorph te tuhi i ngā taipitopito ki crash.log i te taha o Pad
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Ngā paparanga</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Kōaro</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Tihi</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Mātao</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Kore mahi</value></data>
   <data name="Devices_Caps_OneAxis" xml:space="preserve"><value>1 tuaka</value></data>
   <data name="Devices_Caps_Axes_Format" xml:space="preserve"><value>{0} tuaka</value></data>
   <data name="Devices_Caps_OneButton" xml:space="preserve"><value>1 pātene</value></data>

@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Injini imesimamishwa</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Inasubiri vifaa</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Kidhibiti pepe kimeshindwa</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Inaunda</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Inaendesha</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Inaanzisha</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Vidhibiti pepe vimewashwa</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Vidhibiti pepe vimezimwa</value></data>
@@ -424,12 +424,12 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Bonyezo lipi mchezo unaliona vitufe vyote viwili vya jozi vikishikiliwa</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Hushikilia mkengeuko mdogo wa kijiti ili michezo iendelee kuonyesha vielekezo vya kidhibiti</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Inaunda</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Inaendesha</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Hai: {0} kati ya {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Chagua makro kwenye orodha, au bonyeza + kando ya Makro ili kuunda mpya.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Ghafi</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>Pato</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Baridi</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Haifanyi kazi</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Hakikisho</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Vipengele vya ziada</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Vipengele vya hiari. Kila kimoja hakikusumbui hadi utakapokiwasha.</value></data>
@@ -2290,7 +2290,7 @@ Nakala ya toleo la awali iko kwenye folda hii: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Ingizo linapaswa kupanda umbali gani ili kuachilia, au kusukumwa chini tena ili kubonyeza tena, kama asilimia ya safari yake kamili. Hutumika wakati ingizo linabaki nje ya deadzone.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Ongezeko</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Geuza Wakati wa Kushikilia</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Moja kwa Moja - husoma maelezo ya chanzo. Badilisha - bonyezo moja hushikilia utoaji ukiwa umewashwa na bonyezo linalofuata huuachilia. Rapid Trigger - nje ya deadzone, kupanda kidogo huachilia na kusukuma kidogo hubonyeza tena. Ongezeko - hupandisha kikusanyaji kupitia vitufe vya Juu/Chini. Geuza Wakati wa Kushikilia - hugeuza utoaji wa safu wakati kitufe cha kirekebishaji kimeshikiliwa. Kupanda - bahasha ya mhimili inayotegemea muda (kupanda na kuachilia) inayoendeshwa na vitufe vya mwelekeo vya Juu/Chini.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Moja kwa Moja - husoma maelezo ya chanzo. Badilisha - bonyezo moja hushikilia utoaji ukiwa umewashwa na bonyezo linalofuata huuachilia. Rapid Trigger - nje ya deadzone, kupanda kidogo huachilia na kusukuma kidogo hubonyeza tena. Ongezeko - hupandisha kikusanyaji kupitia vitufe vya Juu/Chini. Geuza Wakati wa Kushikilia - hugeuza utoaji wa safu wakati kitufe cha kirekebishaji kimeshikiliwa. Kupanda - bahasha ya mhimili inayotegemea muda (kupanda na kuachilia) inayoendeshwa na vitufe vya mwelekeo vya Juu/Chini. Turbo - Hurudia vitendo kwa muda ulio hapa chini kwa muda wote kichochezi kinashikiliwa. Kwa Mbonyezo wa Muda Mrefu - Hutekelezwa mara moja kichochezi kikiwa kimeshikiliwa bila kukatika kwa muda wa kushikilia. Mguso mfupi zaidi haufanyi chochote. Kwa Mbonyezo Mfupi - Hutekelezwa mara moja kichochezi kikiachiliwa kabla ya muda wa kushikilia kupita. Kushikilia zaidi ya kizingiti hakutekelezi chochote, kwa hivyo kukioanisha na Kwa Mbonyezo wa Muda Mrefu kwenye kitufe kile kile kunatoa gusa-dhidi-ya-shikilia. Kwa Mbonyezo Maradufu - Hutekelezwa kichochezi kikibonyezwa mara mbili ndani ya dirisha la mbonyezo. Ikishikiliwa kwenye mbonyezo wa pili, hubaki hai hadi kuachilia.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Kitufe kinachopandisha kikusanyaji juu kikishikiliwa</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Juu: kitufe kinachopandisha kikusanyaji juu kikishikiliwa.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Kitufe kinachoshusha kikusanyaji chini kikishikiliwa</value></data>
@@ -4812,7 +4812,7 @@ PadMorph haikuweza kuandika maelezo kwenye crash.log kando ya PadMorph.exe. Ili 
   <data name="GetProfiles_Community" xml:space="preserve"><value>Jumuiya</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Ingiza Faili</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Kuhifadhi huongeza wasifu wa kawaida unaoweza kuuhariri.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Forge Imepoa</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Usanidi wa Jumuiya</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Kuvinjari usanidi wa jumuiya huunganisha PadMorph moja kwa moja kwenye Steam, tu unapotafuta, kamwe wakati wa kuanza.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Washa Usanidi wa Jumuiya</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Tafuta Michezo</value></data>

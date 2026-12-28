@@ -1354,6 +1354,7 @@ namespace PadMorph.Services
                             Sensitivity = mapping.Sensitivity > 0 ? mapping.Sensitivity : 1.0,
                             ParamRapidTriggerDistance = mapping.PrimaryKindSource?.ParamRapidTriggerDistance
                                 ?? MappingSource.DefaultRapidTriggerDistance,
+                            ParamPressMs = mapping.PrimaryKindSource?.StoredPressMs ?? 0,
                         };
                         // The source line's shaping dials and gates (the row's
                         // own, edited under the first source), and what a
@@ -2659,6 +2660,7 @@ namespace PadMorph.Services
                 PadMorph.Common.Themes.ThemeManager.Apply(appSettings.ThemeIndex, appSettings.ThemeId);
             vm.EnableInputHiding = appSettings.EnableInputHiding;
             vm.KeepHidHideCloaksBetweenLaunches = appSettings.KeepHidHideCloaksBetweenLaunches;
+            vm.StopRemappingOnCtrlAltDel = appSettings.StopRemappingOnCtrlAltDel;
             vm.FlydigiEnhancedProtocol = appSettings.FlydigiEnhancedProtocol;
             vm.GKeysEnabled = appSettings.GKeysEnabled;
             vm.AnalogKeyboardsEnabled = appSettings.AnalogKeyboardsEnabled;
@@ -2999,8 +3001,8 @@ namespace PadMorph.Services
             // Restore main window position/size (profile-independent).
             vm.MainWindowLeft = appSettings.MainWindowLeft;
             vm.MainWindowTop = appSettings.MainWindowTop;
-            vm.MainWindowWidth = appSettings.MainWindowWidth > 0 ? appSettings.MainWindowWidth : 1100;
-            vm.MainWindowHeight = appSettings.MainWindowHeight > 0 ? appSettings.MainWindowHeight : 720;
+            vm.MainWindowWidth = appSettings.MainWindowWidth > 0 ? appSettings.MainWindowWidth : 1240;
+            vm.MainWindowHeight = appSettings.MainWindowHeight > 0 ? appSettings.MainWindowHeight : 780;
             vm.MainWindowState = appSettings.MainWindowState;
             vm.MainWindowFullScreen = appSettings.MainWindowFullScreen;
         }
@@ -4945,7 +4947,7 @@ namespace PadMorph.Services
                 .Select(s => InputService.CloneMappingSetDeep(SettingsManager.SlotMappingSets[s]))
                 .ToArray();
             profile.SlotCreated = (bool[])SettingsManager.SlotCreated.Clone();
-            profile.SlotEnabled = (bool[])SettingsManager.SlotEnabled.Clone();
+            profile.SlotEnabled = SettingsManager.SlotEnabledToSave();
             profile.SlotControllerTypes = Enumerable.Range(0, _mainVm.Pads.Count)
                 .Select(i => (int)_mainVm.Pads[i].OutputType).ToArray();
             profile.SlotProfileIds = Enumerable.Range(0, _mainVm.Pads.Count)
@@ -5551,7 +5553,7 @@ namespace PadMorph.Services
                     ? (bool[])SettingsManager.SlotCreated.Clone()
                     : defaultSnap.SlotCreated,
                 SlotEnabled = isDefault
-                    ? (bool[])SettingsManager.SlotEnabled.Clone()
+                    ? SettingsManager.SlotEnabledToSave()
                     : defaultSnap.SlotEnabled,
                 EnableDsuMotionServer = _mainVm.Dashboard.EnableDsuMotionServer,
                 DsuMotionServerPort = _mainVm.Dashboard.DsuMotionServerPort,
@@ -5634,6 +5636,7 @@ namespace PadMorph.Services
                 CrosshairsLastOn = _mainVm.Dashboard.CrosshairsLastOn,
                 EnableInputHiding = vm.EnableInputHiding,
                 KeepHidHideCloaksBetweenLaunches = vm.KeepHidHideCloaksBetweenLaunches,
+                StopRemappingOnCtrlAltDel = vm.StopRemappingOnCtrlAltDel,
                 FlydigiEnhancedProtocol = vm.FlydigiEnhancedProtocol,
                 GKeysEnabled = vm.GKeysEnabled,
                 AnalogKeyboardsEnabled = vm.AnalogKeyboardsEnabled,
@@ -7164,10 +7167,11 @@ namespace PadMorph.Services
                     _autoSaveTimer.Stop();
                     if (IsDirty)
                     {
-                        // Tier 2: the full persist. It says so on the
-                        // message line unless all it writes is which cards
-                        // are open.
-                        _announceSave = !_onlyViewStateIsDirty;
+                        // Tier 2: the full persist, and a quiet one. A message
+                        // after every change covered the page's own controls
+                        // and said nothing the user has to act on. A save the
+                        // user asks for, and one that fails, still says so.
+                        _announceSave = false;
                         try { Save(); }
                         finally { _announceSave = true; }
                         AutoSaved?.Invoke(this, EventArgs.Empty);
@@ -8564,10 +8568,10 @@ namespace PadMorph.Services
         public double MainWindowTop { get; set; } = -1;
 
         [XmlElement]
-        public double MainWindowWidth { get; set; } = 1100;
+        public double MainWindowWidth { get; set; } = 1240;
 
         [XmlElement]
-        public double MainWindowHeight { get; set; } = 720;
+        public double MainWindowHeight { get; set; } = 780;
 
         [XmlElement]
         public int MainWindowState { get; set; } // 0=Normal, 2=Maximized
@@ -8653,6 +8657,11 @@ namespace PadMorph.Services
         /// </summary>
         [XmlElement]
         public bool KeepHidHideCloaksBetweenLaunches { get; set; } = false;
+
+        /// <summary>Whether Ctrl+Alt+Del ends every macro and turns the
+        /// virtual controllers off. Absent in older files = on.</summary>
+        [XmlElement]
+        public bool StopRemappingOnCtrlAltDel { get; set; } = true;
 
         /// <summary>SDL's Flydigi HIDAPI driver (#395). On by default. Off
         /// leaves Flydigi pads on their XInput view so Flydigi Space Station
@@ -10006,5 +10015,7 @@ namespace PadMorph.Services
         Previous,
         ToggleWindow,
         ToggleVCsDisabled,
+        StopAllMacros,
+        ShowMappings,
     }
 }

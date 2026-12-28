@@ -182,7 +182,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>エンジン停止中</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>デバイス待機中</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>仮想コントローラーの作成に失敗しました</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>アクティブ</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>実行中</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>初期化中</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>仮想コントローラーを有効化</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>仮想コントローラーを無効化</value></data>
@@ -306,6 +306,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>特定のプロファイル</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>PadMorph の表示と非表示</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>仮想コントローラーのオンとオフ</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>すべてのマクロを停止または再開</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>マッピングの表示と非表示</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>マクロを停止しました</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>マクロを再開しました</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Ctrl+Alt+Delでリマップを停止</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Delですべてのマクロを停止し、仮想コントローラーをオフにします。</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Delでリマップを停止しました。再開するには仮想コントローラーをオンに戻してください。</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>マウスの動きをブロック</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>マッピングがこのマウスの動きを読み取る間、ポインターを止めます。すべてのマウスが対象で、一部のゲームには動きが届きます。</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>接続中の任意のデバイス</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (未接続)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>デバイスページにないデバイス</value></data>
@@ -1320,7 +1329,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>入力が解除されるまでに戻る量、または再び押されるまでに押し込む量を、全ストロークに対する割合で指定します。入力がデッドゾーンを越えている間に有効です。</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>インクリメンタル</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>ホールド反転</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>ダイレクト - ソースのデスクリプターをそのまま読み取る。トグル - 1 回押すと出力を保持し、もう一度押すと解除する。ラピッドトリガー - デッドゾーンを越えた後は、少し戻すと解除し、少し押し込むと再び押す。インクリメンタル - 上/下ボタンでアキュムレーターを増減する。ホールド反転 - モディファイアーボタンを押している間、行の出力を反転する。ランプ - 上/下方向キーで駆動する時間ベースの軸エンベロープ（アタックとリリース）。</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>ダイレクト - ソースのデスクリプターをそのまま読み取る。トグル - 1 回押すと出力を保持し、もう一度押すと解除する。ラピッドトリガー - デッドゾーンを越えた後は、少し戻すと解除し、少し押し込むと再び押す。インクリメンタル - 上/下ボタンでアキュムレーターを増減する。ホールド反転 - モディファイアーボタンを押している間、行の出力を反転する。ランプ - 上/下方向キーで駆動する時間ベースの軸エンベロープ（アタックとリリース）。 Turbo - トリガーを押している間、下の間隔でアクションを繰り返します。 長押し時 - トリガーを保持時間のあいだ押し続けると 1 回だけ発動します。それより短いタップでは何も起こりません。 短押し時 - 保持時間が経過する前にトリガーを離すと一度発動します。しきい値を超えて押し続けると何も発動しないため、同じボタンの「長押し時」と組み合わせるとタップと長押しを使い分けられます。 ダブルプレス時 - 連続プレス時間内に2回押すと発動します。2回目を押し続けると、離すまで有効のままです。</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>押している間、アキュムレーターを上方向に増加させるボタン</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>上: 押している間、アキュムレーターを上方向に増加させるボタン。</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>押している間、アキュムレーターを下方向に減少させるボタン</value></data>
@@ -1588,6 +1597,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>新規マクロ</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>マクロ {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>トリガーを記録</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>コントローラーかキーボードで一度操作してください。Esc か停止で記録を終了します。</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>アクションを記録</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>未設定。記録をクリック。</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>ボタン {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(なし)</value></data>
@@ -4056,7 +4067,7 @@ PadMorph は詳細を PadMorph.exe と同じ場所の crash.log に書き込め�
   <data name="About_JoyconSinger" xml:space="preserve"><value>joycon-singer</value></data>
   <data name="About_JoyconSingerDesc" xml:space="preserve"><value>Joy-Con HD 振動のワイヤーフォーマットのドキュメント。Sergey004 製。プロトコルの事実確認のためにのみ参照。</value></data>
   <data name="Dashboard_Slot" xml:space="preserve"><value>スロット</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>停止中</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>待機中</value></data>
   <data name="Devices_EmptyHint" xml:space="preserve"><value>デバイスを選択すると、設定を確認して入力をテストできます。</value></data>
   <data name="Ds3Pair_NoRadio" xml:space="preserve"><value>利用できる Bluetooth アダプターがありません。Bluetooth をオンにしてやり直してください。ペアリングはワイヤレス接続にのみ必要です。ケーブル接続なら不要です。</value></data>
   <data name="Ds3Pair_Failed" xml:space="preserve"><value>ペアリングは完了しませんでした。失敗した手順は上に表示されています。</value></data>
@@ -4069,7 +4080,7 @@ PadMorph は詳細を PadMorph.exe と同じ場所の crash.log に書き込め�
   <data name="Ds3Pair_PackageRefused" xml:space="preserve"><value>この PC では Windows が PadMorph の USB ドライバーを拒否し、Windows 標準の WinUSB ドライバーもコントローラーを使用できませんでした。</value></data>
   <data name="Ds3Pair_Success" xml:space="preserve"><value>準備完了です。ケーブルを抜き、PS ボタンを押してください。デバイス一覧に表示されます。</value></data>
   <data name="Ds3Pair_Working" xml:space="preserve"><value>コントローラーを設定中です。USB 接続のままにしてください。</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>鍛造中</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>実行中</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>稼働中: {0} / {1}</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>出力</value></data>
   <data name="Pad_Chip_Curve" xml:space="preserve"><value>カーブ</value></data>
@@ -4119,6 +4130,22 @@ PadMorph は詳細を PadMorph.exe と同じ場所の crash.log に書き込め�
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>キーペアが同時に押されたときにゲームに見せる入力</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>スティックをわずかに倒した状態を保持し、ゲームにコントローラー表示を続けさせる</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>プレビュー</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>コントローラーテスト</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>すべてのボタンを押し、両方のスティックを一周させ、両方のトリガーを引いてください。</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>テストするコントローラーまたはキーボードを接続してください。</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>エンジンが停止しているため、何も読み取られません。</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>テストしたものはすべて正常です。</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} がひとりでに再び押されました。ボタンが摩耗している可能性があります。</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} はテスト開始時から押されたままです。</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>一周させてから離してください。</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>中央に正しく戻り、全方向で端まで届きます。</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>中央から {0}% ずれて止まります。{1}% のデッドゾーンで隠せます。</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>最も弱い方向では {0}% までしか届きません。</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>いっぱいまで引いてから離してください。</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>いっぱいまで引けて、ゼロに戻ります。</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>{0}% までしか届きません。</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>ゼロではなく {0}% で止まります。</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>追加機能</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>オプション機能です。オンにするまで邪魔になりません。</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{1} 件中 {0} 件がオン</value></data>
@@ -4741,7 +4768,7 @@ PadMorph は詳細を PadMorph.exe と同じ場所の crash.log に書き込め�
   <data name="GetProfiles_Community" xml:space="preserve"><value>コミュニティ</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>ファイルをインポート</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>保存すると、編集できる通常のプロファイルが追加されます。</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>炉は冷えています</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>コミュニティコンフィグ</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>コミュニティコンフィグの閲覧時のみ PadMorph は Steam に直接接続します。検索したときだけで、起動時には接続しません。</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>コミュニティコンフィグを有効にする</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>ゲームを検索</value></data>
@@ -6484,7 +6511,7 @@ PadMorph は詳細を PadMorph.exe と同じ場所の crash.log に書き込め�
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>読み込み時に、次のプログラムを起動します: {0}。</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASDはこのコントローラーをゲームから隠していました。デバイスページで、このコントローラーのゲームから隠すをオンにしてください。</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorphにそのような設定はありません: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASDはマウスの動きがWindowsに届かないようにしていました。PadMorphはキーとマウスボタンは届かないようにしますが、動きは対象外のため、ポインターは引き続き動きます。</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASDはマウスの動きがWindowsに届かないようにしていました。同じようにするには、デバイスページでマウスの「マウスの動きをブロック」をオンにしてください。</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Xbox の仮想コントローラーにはモーションがありません。モーションを送るには、PlayStation または Nintendo のコントローラータイプを選んでください。</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windowsは、ボタンの操作で{0}からこのプロファイルに戻っていました。PadMorphで同じことをするには、プロファイルページでこのプロファイル用のプロファイルショートカットを追加してください。</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

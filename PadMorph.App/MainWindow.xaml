@@ -12,7 +12,7 @@
         ExtendsContentIntoTitleBar="True"
         WindowBackdropType="Mica"
         Title="{Binding Title}"
-        Height="720" Width="1100"
+        Height="780" Width="1240"
         MinHeight="600" MinWidth="900"
         Stylus.IsPressAndHoldEnabled="False"
         Stylus.IsTapFeedbackEnabled="False"
@@ -450,6 +450,7 @@
                     <views:HomePage x:Name="HomePageView" AutomationProperties.AutomationId="DashboardPageView" Visibility="Visible"/>
                     <views:PadPage x:Name="PadPageView" Visibility="Collapsed"/>
                     <views:DevicesPage x:Name="DevicesPageView" Visibility="Collapsed"/>
+                    <views:TesterPage x:Name="TesterPageView" Visibility="Collapsed"/>
                     <views:ExtrasPage x:Name="ExtrasPageView" Visibility="Collapsed"/>
                     <views:SettingsPage x:Name="SettingsPageView" Visibility="Collapsed"/>
                     <views:ProfilesPage x:Name="ProfilesPageView" Visibility="Collapsed"/>

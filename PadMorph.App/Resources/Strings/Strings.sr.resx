@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Механизам је заустављен</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Чекање уређаја</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Грешка виртуелног контролера</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Ковање</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Ради</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Иницијализација</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Виртуелни контролери су омогућени</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Виртуелни контролери су онемогућени</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Одређени профил</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Прикажи или сакриј PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Укључи или искључи виртуелне контролере</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Заустави или настави све макрое</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Прикажи или сакриј мапирања</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Макрои су заустављени</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Макрои су настављени</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Заустави мапирање на Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del зауставља све макрое и искључује виртуелне контролере.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del је зауставио мапирање. Поново укључите виртуелне контролере да бисте наставили.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Блокирај кретање миша</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Држи показивач у месту док мапирање чита кретање овог миша. Блокира све мишеве, а неке игре и даље виде кретање.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Било који повезани уређај</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (није повезан)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Уређај којег нема на страници Уређаји</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Који притисак игра виде када су оба тастера пара притиснута</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Држи мали отклон палице да игре и даље приказују ознаке контролера</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Ковање</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Ради</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Активно: {0} од {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Изаберите макро са листе или притисните + поред „Макрои“ да бисте направили нови.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Сирово</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Слојеви померања</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Обрнуто</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Врх</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Хладно</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>У мировању</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Преглед</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Тест контролера</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Притисните свако дугме, окрените обе палице у пуном кругу и повуците оба окидача.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Повежите контролер или тастатуру за тестирање.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Мотор је искључен, па се ништа не чита.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Све што је тестирано ради.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} се само поново притиснуло. Дугме је можда похабано.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} је притиснуто од почетка теста.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Окрените је у пуном кругу и пустите.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Добро се центрира и свуда стиже до ивице.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>У мировању је {0}% од центра. Мртва зона од {1}% то сакрива.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>У најслабијем смеру достиже само {0}%.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Повуците га до краја и пустите.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Иде до краја и враћа се на нулу.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Достиже само {0}%.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>У мировању је на {0}% уместо на нули.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Додаци</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Изборне функције. Свака остаје по страни док је не укључите.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} од {1} укључено</value></data>
@@ -2425,7 +2450,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Колико улаз мора да се подигне да би се отпустио, или да се поново спусти да би се поново притиснуо, као проценат пуног хода. Примењује се док улаз остаје изван мртве зоне.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Инкрементално</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Обрни при држању</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Директно - чита дескриптор извора. Прекидач - један притисак држи излаз укључен, а следећи га отпушта. Rapid Trigger - изван мртве зоне мало подизање отпушта, а мало спуштање поново притиска. Инкрементално - повећава или смањује акумулатор помоћу дугмади Горе/Доле. Обрни при држању - обрће излаз реда док се држи дугме модификатор. Рампа - временска обвојница осе (напад и отпуштање) коју покрећу тастери за смер Горе/Доле.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Директно - чита дескриптор извора. Прекидач - један притисак држи излаз укључен, а следећи га отпушта. Rapid Trigger - изван мртве зоне мало подизање отпушта, а мало спуштање поново притиска. Инкрементално - повећава или смањује акумулатор помоћу дугмади Горе/Доле. Обрни при држању - обрће излаз реда док се држи дугме модификатор. Рампа - временска обвојница осе (напад и отпуштање) коју покрећу тастери за смер Горе/Доле. Турбо - Понавља радње у интервалу испод све док се покретач држи. При дугом притиску - Покреће се једном након што се покретач непрекидно држи током времена држања. Краћи притисак не ради ништа. При кратком притиску - Покреће се једном када се покретач отпусти пре истека времена држања. Држање дуже од прага не покреће ништа, па упаривање са „При дугом притиску“ на истом дугмету даје разлику између кратког притиска и држања. При двоструком притиску - Покреће се када се покретач притисне двапут унутар прозора притиска. Ако се при другом притиску држи, остаје активан до отпуштања.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Дугме које повећава акумулатор док се држи</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Горе: дугме које повећава акумулатор док се држи.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Дугме које смањује акумулатор док се држи</value></data>
@@ -2693,6 +2718,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>Нови макро</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Макро {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Сними покретач</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Изведите их једном на контролеру или тастатури. Esc или Заустави завршава снимање.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Сними радње</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Није подешено. Кликните на „Сними“.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Дугме {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(ништа)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph није могао да упише детаље у crash.log поре�
   <data name="GetProfiles_Community" xml:space="preserve"><value>Заједница</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Увези датотеку</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Чување додаје обичан профил који можете уређивати.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Ковачница је хладна</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Конфигурације заједнице</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Прегледање конфигурација заједнице повезује PadMorph директно са сервисом Steam, само када претражујете, никада при покретању.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Омогући конфигурације заједнице</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Претражи игре</value></data>
@@ -6529,7 +6556,7 @@ PadMorph није могао да упише детаље у crash.log поре�
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Приликом учитавања покреће овај програм: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD је сакрио овај контролер од игара. Укључите Сакриј од игара за њега на страници Уређаји.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph нема такво подешавање: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD је спречавао да кретање миша стигне до система Windows. PadMorph блокира тастере и дугмад миша, али не и кретање, па се показивач и даље креће.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD је спречавао да кретање миша стигне до система Windows. За исто то укључите „Блокирај кретање миша“ за миша на страници уређаја.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Виртуелни Xbox контролер нема покрет. Изаберите тип контролера PlayStation или Nintendo да бисте слали покрет.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows се на дугме вратио на овај профил са профила {0}. Да бисте то постигли у програму PadMorph, додајте пречицу за профил за овај профил на страници Профили.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

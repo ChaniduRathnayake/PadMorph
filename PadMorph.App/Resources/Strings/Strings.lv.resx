@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Dzinējs apturēts</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Gaida ierīces</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Virtuālā kontrollera kļūme</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Kalšana</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Darbojas</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Inicializēšana</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Virtuālie kontrolleri iespējoti</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Virtuālie kontrolleri atspējoti</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Konkrēts profils</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Rādīt vai paslēpt PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Ieslēgt vai izslēgt virtuālos kontrollerus</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Apturēt vai atsākt visus makrosus</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Rādīt vai paslēpt piesaistes</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Makrosi apturēti</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Makrosi atsākti</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Apturēt pārkartēšanu ar Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del aptur visus makrosus un izslēdz virtuālos kontrollerus.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del apturēja pārkartēšanu. Lai turpinātu, atkal ieslēdziet virtuālos kontrollerus.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Bloķēt peles kustību</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Kursors stāv uz vietas, kamēr piesaiste lasa šīs peles kustību. Tiek bloķētas visas peles, un dažas spēles kustību tomēr redz.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Jebkura pievienota ierīce</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (nav pievienota)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Ierīce, kuras nav lapā Ierīces</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Kuru nospiešanu spēles redz, kad abi pāra taustiņi ir turēti</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Uztur nelielu sviras novirzi, lai spēles turpina rādīt kontrollera norādes</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Kalšana</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Darbojas</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Darbojas: {0} no {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Atlasiet makrosu sarakstā vai nospiediet + blakus virsrakstam „Makrosi”, lai to izveidotu.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Neapstrādāts</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Pārslēgšanas slāņi</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Invertēts</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Maksimums</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Auksts</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Dīkstāvē</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Priekšskatījums</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Kontroliera pārbaude</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Nospiediet katru pogu, pagrieziet abas sviras pilnā aplī un pavelciet abus trigerus.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Pievienojiet kontrolieri vai tastatūru, lai to pārbaudītu.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Dzinējs ir izslēgts, tāpēc nekas netiek nolasīts.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Viss pārbaudītais darbojas.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} pati nospiedās vēlreiz. Poga var būt nodilusi.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} ir nospiesta kopš pārbaudes sākuma.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Pagrieziet to pilnā aplī un atlaidiet.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Labi centrējas un visur sasniedz malu.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>Miera stāvoklī ir {0}% no centra. {1}% nejūtīgā zona to paslēpj.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Vājākajā virzienā sasniedz tikai {0}%.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Pavelciet to līdz galam un atlaidiet.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Pavelkas līdz galam un atgriežas nullē.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Sasniedz tikai {0}%.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>Miera stāvoklī ir {0}%, nevis nulle.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Papildiespējas</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Papildu iespējas. Katra netraucē, kamēr to neieslēdzat.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} no {1} ieslēgtas</value></data>
@@ -2425,7 +2450,7 @@ Iepriekšējās versijas kopija atrodas šajā mapē: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Cik tālu ievadei jāpaceļas, lai notiktu atlaišana, vai atkal jānospiežas, lai notiktu nospiešana, procentos no pilnā gājiena. Darbojas, kamēr ievade ir ārpus nejutības zonas.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Inkrementāls</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Invertēt turot</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Tieši: nolasa avota deskriptoru. Pārslēgšana: viena nospiešana notur izvadi ieslēgtu, un nākamā to atlaiž. Rapid Trigger: ārpus nejutības zonas neliels pacēlums atlaiž un neliels spiediens nospiež no jauna. Inkrementāls: maina akumulatora vērtību ar pogām „Augšup”/„Lejup”. Invertēt turot: apgriež rindas izvadi, kamēr tiek turēta modifikatora poga. Plūdena pāreja: uz laiku balstīta ass aploksne (ataka un atlaišana), ko vada virziena taustiņi „Augšup”/„Lejup”.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Tieši: nolasa avota deskriptoru. Pārslēgšana: viena nospiešana notur izvadi ieslēgtu, un nākamā to atlaiž. Rapid Trigger: ārpus nejutības zonas neliels pacēlums atlaiž un neliels spiediens nospiež no jauna. Inkrementāls: maina akumulatora vērtību ar pogām „Augšup”/„Lejup”. Invertēt turot: apgriež rindas izvadi, kamēr tiek turēta modifikatora poga. Plūdena pāreja: uz laiku balstīta ass aploksne (ataka un atlaišana), ko vada virziena taustiņi „Augšup”/„Lejup”. Turbo - Atkārto darbības ar tālāk norādīto intervālu tik ilgi, kamēr tiek turēts trigeris. Ilgi nospiežot - Izpildās vienreiz pēc tam, kad trigeris nepārtraukti turēts visu turēšanas laiku. Īsāks pieskāriens neko nedara. Īsi nospiežot - Izpildās vienreiz, kad trigeris tiek atlaists pirms turēšanas laika beigām. Turēšana ilgāk par slieksni neko neizpilda, tāpēc, apvienojot to ar „Ilgi nospiežot” uz tās pašas pogas, iegūst īsas un ilgas nospiešanas atšķiršanu. Divreiz nospiežot - Izpildās, kad trigeris nospiests divreiz nospiešanas loga laikā. Ja otrajā nospiešanā tas tiek turēts, darbība paliek aktīva līdz atlaišanai.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Poga, kas, kamēr tiek turēta, pakāpeniski palielina akumulatora vērtību</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Augšup: poga, kas, kamēr tiek turēta, pakāpeniski palielina akumulatora vērtību.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Poga, kas, kamēr tiek turēta, pakāpeniski samazina akumulatora vērtību</value></data>
@@ -2693,6 +2718,8 @@ Iepriekšējās versijas kopija atrodas šajā mapē: {1}</value></data>
   <data name="Macro_NewMacro" xml:space="preserve"><value>Jauns makross</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Makross {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Ierakstīt trigeri</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Izpildiet tās vienreiz ar kontrolieri vai tastatūru. Esc vai Apturēt beidz ierakstu.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Ierakstīt darbības</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Nav iestatīts. Noklikšķiniet uz „Ierakstīt”.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Poga {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(nav)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph nevarēja ierakstīt detalizēto informāciju failā crash.log blakus P
   <data name="GetProfiles_Community" xml:space="preserve"><value>Kopiena</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Importēt failu</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Saglabājot tiek pievienots parasts profils, ko varat rediģēt.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Kalve ir auksta</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Kopienas konfigurācijas</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Kopienas konfigurāciju pārlūkošana savieno PadMorph tieši ar Steam tikai tad, kad meklējat, nekad startēšanas laikā.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Iespējot kopienas konfigurācijas</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Meklēt spēles</value></data>
@@ -6529,7 +6556,7 @@ Vai vēlaties, lai PadMorph tos tagad atinstalē? Tam nepieciešamas paaugstinā
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Ielādējot tas pats palaiž šo programmu: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD paslēpa šo kontrolieri no spēlēm. Ieslēdziet tam Paslēpt no spēlēm lapā Ierīces.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph nepazīst šādu iestatījumu: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD neļāva peles kustībai nonākt līdz Windows. PadMorph aptur taustiņus un peles pogas, bet ne kustību, tāpēc kursors joprojām kustas.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD neļāva peles kustībai nonākt līdz Windows. Lai darītu to pašu, ierīču lapā ieslēdziet pelei “Bloķēt peles kustību”.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Xbox virtuālajam kontrolierim nav kustības. Lai sūtītu kustību, izvēlieties PlayStation vai Nintendo kontroliera tipu.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows ar pogu atgriezās šajā profilā no profila {0}. Lai to izdarītu programmā PadMorph, lapā Profili pievienojiet šim profilam profila īsinājumu.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>ເອັນຈິນຢຸດແລ້ວ</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>ກຳລັງລໍຖ້າອຸປະກອນ</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>ຕົວຄວບຄຸມສະເໝືອນລົ້ມເຫຼວ</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>ກຳລັງຫຼອມ</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>ກຳລັງເຮັດວຽກ</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>ກຳລັງເລີ່ມຕົ້ນ</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>ເປີດໃຊ້ຕົວຄວບຄຸມສະເໝືອນແລ້ວ</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>ປິດໃຊ້ຕົວຄວບຄຸມສະເໝືອນແລ້ວ</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>ການກົດທີ່ເກມເຫັນເມື່ອປຸ່ມແປ້ນພິມທັງສອງຂອງຄູ່ຖືກກົດຄ້າງ</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>ຄ້າງການເບນສະຕິກເລັກນ້ອຍໄວ້ ເພື່ອໃຫ້ເກມສະແດງສັນຍາລັກປຸ່ມຂອງຕົວຄວບຄຸມຕໍ່ໄປ</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>ກຳລັງຫຼອມ</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>ກຳລັງເຮັດວຽກ</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>ເຮັດວຽກ: {0} ຈາກ {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>ເລືອກມາໂຄຣໃນລາຍການ, ຫຼື ກົດ + ຂ້າງ “ມາໂຄຣ” ເພື່ອສ້າງໃໝ່.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>ດິບ</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>ຊັ້ນ Shift</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>ປີ້ນ</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>ຈຸດສູງສຸດ</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>ເຢັນ</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>ວ່າງ</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>ສະແດງຕົວຢ່າງ</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>ສ່ວນເສີມ</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>ຄຸນສົມບັດເສີມ. ແຕ່ລະອັນຈະບໍ່ລົບກວນທ່ານຈົນກວ່າທ່ານຈະເປີດມັນ.</value></data>
@@ -2291,7 +2291,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>ອິນພຸດຕ້ອງຍົກຂຶ້ນໄກເທົ່າໃດຈຶ່ງຈະປ່ອຍ ຫຼື ກົດລົງຄືນເທົ່າໃດຈຶ່ງຈະກົດອີກ, ເປັນເປີເຊັນຂອງໄລຍະທັງໝົດ. ໃຊ້ໄດ້ຂະນະທີ່ອິນພຸດຍັງຢູ່ເກີນເດດໂຊນ.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>ເພີ່ມເທື່ອລະຂັ້ນ</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>ປີ້ນກັບເມື່ອກົດຄ້າງ</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>ໂດຍກົງ - ອ່ານຕົວອະທິບາຍແຫຼ່ງ. ສະຫຼັບ - ກົດເທື່ອໜຶ່ງເພື່ອຄ້າງເອົາພຸດໄວ້ ແລະ ກົດເທື່ອຕໍ່ໄປເພື່ອປ່ອຍ. ແຣັບປິດທຣິກເກີ - ເມື່ອເກີນເດດໂຊນ, ການຍົກຂຶ້ນເລັກນ້ອຍຈະປ່ອຍ ແລະ ການກົດລົງເລັກນ້ອຍຈະກົດອີກ. ເພີ່ມເທື່ອລະຂັ້ນ - ປັບຕົວສະສົມດ້ວຍປຸ່ມຂຶ້ນ/ລົງ. ປີ້ນກັບເມື່ອກົດຄ້າງ - ປີ້ນເອົາພຸດຂອງແຖວຂະນະກົດປຸ່ມຕົວປັບແຕ່ງຄ້າງໄວ້. ໄລ່ລະດັບ - ຮູບແບບແກນຕາມເວລາ (ໄລຍະຂຶ້ນ ແລະ ໄລຍະປ່ອຍ) ທີ່ຄວບຄຸມດ້ວຍປຸ່ມຂຶ້ນ/ລົງ.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>ໂດຍກົງ - ອ່ານຕົວອະທິບາຍແຫຼ່ງ. ສະຫຼັບ - ກົດເທື່ອໜຶ່ງເພື່ອຄ້າງເອົາພຸດໄວ້ ແລະ ກົດເທື່ອຕໍ່ໄປເພື່ອປ່ອຍ. ແຣັບປິດທຣິກເກີ - ເມື່ອເກີນເດດໂຊນ, ການຍົກຂຶ້ນເລັກນ້ອຍຈະປ່ອຍ ແລະ ການກົດລົງເລັກນ້ອຍຈະກົດອີກ. ເພີ່ມເທື່ອລະຂັ້ນ - ປັບຕົວສະສົມດ້ວຍປຸ່ມຂຶ້ນ/ລົງ. ປີ້ນກັບເມື່ອກົດຄ້າງ - ປີ້ນເອົາພຸດຂອງແຖວຂະນະກົດປຸ່ມຕົວປັບແຕ່ງຄ້າງໄວ້. ໄລ່ລະດັບ - ຮູບແບບແກນຕາມເວລາ (ໄລຍະຂຶ້ນ ແລະ ໄລຍະປ່ອຍ) ທີ່ຄວບຄຸມດ້ວຍປຸ່ມຂຶ້ນ/ລົງ. ເທີໂບ - ເຮັດການກະທຳຊ້ຳຕາມຊ່ວງເວລາຂ້າງລຸ່ມ ຕາບໃດທີ່ຕົວກະຕຸ້ນຍັງຖືກກົດຄ້າງ. ເມື່ອກົດຄ້າງດົນ - ທຳງານໜຶ່ງເທື່ອຫຼັງຈາກກົດຕົວກະຕຸ້ນຄ້າງໄວ້ຕໍ່ເນື່ອງຄົບເວລາກົດຄ້າງ. ການແຕະທີ່ສັ້ນກວ່າຈະບໍ່ເຮັດຫຍັງ. ເມື່ອກົດສັ້ນ - ທຳງານໜຶ່ງເທື່ອເມື່ອປ່ອຍຕົວກະຕຸ້ນກ່ອນເວລາກົດຄ້າງຈະຄົບ. ການກົດຄ້າງເກີນຄ່າເກນຈະບໍ່ທຳງານຫຍັງ, ສະນັ້ນການໃຊ້ຄູ່ກັບ ເມື່ອກົດຄ້າງດົນ ໃນປຸ່ມດຽວກັນຈະແຍກການແຕະອອກຈາກການກົດຄ້າງ. ເມື່ອກົດສອງເທື່ອ - ທຳງານເມື່ອກົດຕົວກະຕຸ້ນສອງເທື່ອພາຍໃນຊ່ວງເວລາກົດ. ຖ້າກົດຄ້າງໃນການກົດເທື່ອທີສອງ, ມັນຈະເຮັດວຽກຢູ່ຈົນກວ່າຈະປ່ອຍ.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>ປຸ່ມທີ່ເພີ່ມຕົວສະສົມຂຶ້ນຂະນະກົດຄ້າງ</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>ຂຶ້ນ: ປຸ່ມທີ່ເພີ່ມຕົວສະສົມຂຶ້ນຂະນະກົດຄ້າງ.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>ປຸ່ມທີ່ຫຼຸດຕົວສະສົມລົງຂະນະກົດຄ້າງ</value></data>
@@ -4801,7 +4801,7 @@ PadMorph ບໍ່ສາມາດຂຽນລາຍລະອຽດໄວ້ໃ�
   <data name="GetProfiles_Community" xml:space="preserve"><value>ຊຸມຊົນ</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>ນຳເຂົ້າໄຟລ໌</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>ການບັນທຶກຈະເພີ່ມໂປຣໄຟລ໌ທຳມະດາທີ່ທ່ານແກ້ໄຂໄດ້.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>ເຕົາຫຼອມຍັງເຢັນ</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>ຄອນຟິກຈາກຊຸມຊົນ</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>ການທ່ອງເບິ່ງຄອນຟິກຈາກຊຸມຊົນຈະເຊື່ອມຕໍ່ PadMorph ກັບ Steam ໂດຍກົງ ສະເພາະເມື່ອທ່ານຄົ້ນຫາ, ບໍ່ເຄີຍເຊື່ອມຕໍ່ຕອນເລີ່ມໂປຣແກຣມ.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>ເປີດໃຊ້ຄອນຟິກຈາກຊຸມຊົນ</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>ຄົ້ນຫາເກມ</value></data>

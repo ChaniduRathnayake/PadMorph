@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Қозғалтқыш тоқтатылды</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Құрылғылар күтілуде</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Виртуалды контроллер қатесі</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Соғуда</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Жұмыс істеп тұр</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Дайындалуда</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Виртуалды контроллерлер қосулы</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Виртуалды контроллерлер өшірулі</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Жұптың екі пернесі де басылып тұрғанда ойын қай басуды көреді</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Стикті сәл ауытқытып ұстайды, сондықтан ойындар контроллер нұсқауларын көрсете береді</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Соғуда</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Жұмыс істеп тұр</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Жұмыста: {0} / {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Тізімнен макросты таңдаңыз немесе жаңасын жасау үшін «Макростар» жанындағы + түймесін басыңыз.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Шикі</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Ауысу қабаттары</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Төңкерілген</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Шың</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Суық</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Әрекетсіз</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Алдын ала қарау</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Қосымша мүмкіндіктер</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Міндетті емес мүмкіндіктер. Әрқайсысы сіз қосқанша кедергі келтірмейді.</value></data>
@@ -2296,7 +2296,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Кіріс босатылу үшін қаншалықты көтерілуі немесе қайта басылу үшін қаншалықты төмен басылуы керек екені, толық жүрісінің пайызымен. Кіріс өлі аймақтан тыс тұрғанда қолданылады.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Біртіндеп арттыру</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Ұстағанда төңкеру</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Тікелей: көз дескрипторын оқиды. Ауыстырғыш: бір басу шығысты қосулы ұстайды, келесі басу оны босатады. Rapid Trigger: өлі аймақтан тыс кішкене көтерілу босатады, кішкене басу қайта басады. Біртіндеп арттыру: Жоғары/Төмен түймелері арқылы жинақтағышты біртіндеп өзгертеді. Ұстағанда төңкеру: модификатор түймесі ұсталып тұрғанда жолдың шығысын төңкереді. Біркелкі өсу: Жоғары/Төмен бағыт пернелері басқаратын, уақытқа негізделген ось қисығы (өсу және жіберу).</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Тікелей: көз дескрипторын оқиды. Ауыстырғыш: бір басу шығысты қосулы ұстайды, келесі басу оны босатады. Rapid Trigger: өлі аймақтан тыс кішкене көтерілу босатады, кішкене басу қайта басады. Біртіндеп арттыру: Жоғары/Төмен түймелері арқылы жинақтағышты біртіндеп өзгертеді. Ұстағанда төңкеру: модификатор түймесі ұсталып тұрғанда жолдың шығысын төңкереді. Біркелкі өсу: Жоғары/Төмен бағыт пернелері басқаратын, уақытқа негізделген ось қисығы (өсу және жіберу). Турбо - Іске қосқыш ұсталып тұрғанша әрекеттерді төмендегі аралықпен қайталайды. Ұзақ басқанда - Іске қосқыш ұстау уақыты бойы үздіксіз ұсталғаннан кейін бір рет іске қосылады. Қысқарақ түрту ештеңе істемейді. Қысқа басқанда - Іске қосқыш ұстау уақыты өткенше жіберілгенде бір рет іске қосылады. Шектен ұзақ ұстау ештеңе іске қоспайды, сондықтан оны сол түймедегі «Ұзақ басқанда» режимімен бірге пайдалану түрту мен ұстауды ажыратады. Қос басқанда - Іске қосқыш басу терезесі ішінде екі рет басылғанда іске қосылады. Екінші басуда ұсталса, жібергенше белсенді қалады.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Ұсталып тұрғанда жинақтағышты жоғары қарай өзгертетін түйме</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Жоғары: ұсталып тұрғанда жинақтағышты жоғары қарай өзгертетін түйме.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Ұсталып тұрғанда жинақтағышты төмен қарай өзгертетін түйме</value></data>
@@ -4817,7 +4817,7 @@ PadMorph мәліметтерді PadMorph.exe жанындағы crash.log фа
   <data name="GetProfiles_Community" xml:space="preserve"><value>Қауымдастық</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Файлды импорттау</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Сақтау өңдеуге болатын қарапайым профиль қосады.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Ұста ошағы суық</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Қауымдастық конфигурациялары</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Қауымдастық конфигурацияларын шолу PadMorph бағдарламасын Steam жүйесіне тікелей қосады, тек іздегенде ғана, іске қосылғанда ешқашан.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Қауымдастық конфигурацияларын қосу</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Ойындарды іздеу</value></data>

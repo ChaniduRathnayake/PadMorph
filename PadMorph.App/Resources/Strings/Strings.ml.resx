@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>എഞ്ചിൻ നിർത്തി</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>ഉപകരണങ്ങൾക്കായി കാത്തിരിക്കുന്നു</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>വെർച്വൽ കൺട്രോളർ പരാജയപ്പെട്ടു</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>ഫോർജ് ചെയ്യുന്നു</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>പ്രവർത്തിക്കുന്നു</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>ആരംഭിക്കുന്നു</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>വെർച്വൽ കൺട്രോളറുകൾ പ്രവർത്തനക്ഷമം</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>വെർച്വൽ കൺട്രോളറുകൾ പ്രവർത്തനരഹിതം</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>ഒരു ജോടിയിലെ രണ്ട് കീകളും അമർത്തിയാൽ ഗെയിം ഏത് അമർത്തൽ കാണുമെന്ന്</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>ഗെയിമുകൾ കൺട്രോളർ നിർദ്ദേശങ്ങൾ കാണിക്കാൻ ചെറിയ സ്റ്റിക്ക് വ്യതിയാനം പിടിച്ചുനിർത്തുന്നു</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>ഫോർജ് ചെയ്യുന്നു</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>പ്രവർത്തിക്കുന്നു</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>ലൈവ്: {1} ൽ {0}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>പട്ടികയിൽ ഒരു മാക്രോ തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ പുതിയത് സൃഷ്ടിക്കാൻ മാക്രോകൾ എന്നതിന് അരികിലുള്ള + അമർത്തുക.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>റോ</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>ഷിഫ്റ്റ് ലെയറുകൾ</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>വിപരീതം</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>പീക്ക്</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>തണുത്തത്</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>നിഷ്ക്രിയം</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>പ്രിവ്യൂ</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>എക്സ്ട്രാസ്</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>ഓപ്ഷണൽ ഫീച്ചറുകൾ. നിങ്ങൾ ഓണാക്കുന്നതുവരെ ഓരോന്നും മാറി നിൽക്കും.</value></data>
@@ -2294,7 +2294,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>വിടാൻ ഇൻപുട്ട് എത്ര ഉയരണം, അല്ലെങ്കിൽ വീണ്ടും അമർത്താൻ എത്ര താഴ്ത്തണം എന്നത്, അതിന്റെ പൂർണ്ണ സഞ്ചാരത്തിന്റെ ശതമാനമായി. ഇൻപുട്ട് ഡെഡ് സോൺ കടന്നിരിക്കുന്നിടത്തോളം ഇത് ബാധകമാണ്.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>ഇൻക്രിമെന്റൽ</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>അമർത്തുമ്പോൾ വിപരീതമാക്കുക</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>നേരിട്ട് - ഉറവിട ഡിസ്ക്രിപ്റ്റർ വായിക്കുന്നു. ടോഗിൾ - ഒരു അമർത്തൽ ഔട്ട്പുട്ട് ഓണാക്കി നിർത്തുന്നു, അടുത്ത അമർത്തൽ വിടുന്നു. റാപ്പിഡ് ട്രിഗർ - ഡെഡ് സോൺ കടന്നാൽ, ചെറിയ ഉയർച്ച വിടുകയും ചെറിയ താഴ്ത്തൽ വീണ്ടും അമർത്തുകയും ചെയ്യുന്നു. ഇൻക്രിമെന്റൽ - മുകളിലേക്ക്/താഴേക്ക് ബട്ടണുകൾ വഴി ഒരു അക്യുമുലേറ്റർ ക്രമേണ ഉയർത്തുന്നു. അമർത്തുമ്പോൾ വിപരീതമാക്കുക - ഒരു മോഡിഫയർ ബട്ടൺ അമർത്തിപ്പിടിക്കുമ്പോൾ വരിയുടെ ഔട്ട്പുട്ട് മറിക്കുന്നു. റാമ്പ് - മുകളിലേക്ക്/താഴേക്ക് ദിശാ കീകൾ നയിക്കുന്ന, സമയാധിഷ്ഠിത ആക്സിസ് എൻവലപ്പ് (അറ്റാക്കും റിലീസും).</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>നേരിട്ട് - ഉറവിട ഡിസ്ക്രിപ്റ്റർ വായിക്കുന്നു. ടോഗിൾ - ഒരു അമർത്തൽ ഔട്ട്പുട്ട് ഓണാക്കി നിർത്തുന്നു, അടുത്ത അമർത്തൽ വിടുന്നു. റാപ്പിഡ് ട്രിഗർ - ഡെഡ് സോൺ കടന്നാൽ, ചെറിയ ഉയർച്ച വിടുകയും ചെറിയ താഴ്ത്തൽ വീണ്ടും അമർത്തുകയും ചെയ്യുന്നു. ഇൻക്രിമെന്റൽ - മുകളിലേക്ക്/താഴേക്ക് ബട്ടണുകൾ വഴി ഒരു അക്യുമുലേറ്റർ ക്രമേണ ഉയർത്തുന്നു. അമർത്തുമ്പോൾ വിപരീതമാക്കുക - ഒരു മോഡിഫയർ ബട്ടൺ അമർത്തിപ്പിടിക്കുമ്പോൾ വരിയുടെ ഔട്ട്പുട്ട് മറിക്കുന്നു. റാമ്പ് - മുകളിലേക്ക്/താഴേക്ക് ദിശാ കീകൾ നയിക്കുന്ന, സമയാധിഷ്ഠിത ആക്സിസ് എൻവലപ്പ് (അറ്റാക്കും റിലീസും). ടർബോ - ട്രിഗർ പിടിച്ചിരിക്കുന്നിടത്തോളം താഴെയുള്ള ഇടവേളയിൽ പ്രവർത്തനങ്ങൾ ആവർത്തിക്കുന്നു. ദീർഘമായി അമർത്തുമ്പോൾ - ഹോൾഡ് സമയം മുഴുവൻ ട്രിഗർ തുടർച്ചയായി പിടിച്ചതിനു ശേഷം ഒരു തവണ പ്രവർത്തിക്കുന്നു. ചെറിയ ടാപ്പ് ഒന്നും ചെയ്യില്ല. ഹ്രസ്വമായി അമർത്തുമ്പോൾ - ഹോൾഡ് സമയം കഴിയുംമുമ്പ് ട്രിഗർ വിടുമ്പോൾ ഒരു തവണ പ്രവർത്തിക്കുന്നു. പരിധി കടന്ന് പിടിച്ചാൽ ഒന്നും പ്രവർത്തിക്കില്ല, അതിനാൽ അതേ ബട്ടണിൽ ദീർഘമായി അമർത്തുമ്പോൾ എന്നതുമായി ചേർത്താൽ ടാപ്പ്-വേഴ്സസ്-ഹോൾഡ് ലഭിക്കും. ഇരട്ട അമർത്തുമ്പോൾ - പ്രസ് വിൻഡോയ്ക്കുള്ളിൽ ട്രിഗർ രണ്ടുതവണ അമർത്തുമ്പോൾ പ്രവർത്തിക്കുന്നു. രണ്ടാമത്തെ അമർത്തലിൽ പിടിച്ചാൽ വിടുന്നതുവരെ സജീവമായി തുടരും.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>അമർത്തിപ്പിടിക്കുമ്പോൾ അക്യുമുലേറ്ററിനെ മുകളിലേക്ക് ഉയർത്തുന്ന ബട്ടൺ</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>മുകളിലേക്ക്: അമർത്തിപ്പിടിക്കുമ്പോൾ അക്യുമുലേറ്ററിനെ മുകളിലേക്ക് ഉയർത്തുന്ന ബട്ടൺ.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>അമർത്തിപ്പിടിക്കുമ്പോൾ അക്യുമുലേറ്ററിനെ താഴേക്ക് ഇറക്കുന്ന ബട്ടൺ</value></data>
@@ -4807,7 +4807,7 @@ PadMorph-ന് വിശദാംശങ്ങൾ PadMorph.exe-ന് അടു�
   <data name="GetProfiles_Community" xml:space="preserve"><value>കമ്മ്യൂണിറ്റി</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>ഒരു ഫയൽ ഇമ്പോർട്ട് ചെയ്യുക</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>സേവ് ചെയ്യുന്നത് നിങ്ങൾക്ക് എഡിറ്റ് ചെയ്യാവുന്ന ഒരു സാധാരണ പ്രൊഫൈൽ ചേർക്കുന്നു.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>ഫോർജ് തണുത്തിരിക്കുന്നു</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>കമ്മ്യൂണിറ്റി കോൺഫിഗുകൾ</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>കമ്മ്യൂണിറ്റി കോൺഫിഗുകൾ ബ്രൗസ് ചെയ്യുന്നത് നിങ്ങൾ തിരയുമ്പോൾ മാത്രം PadMorph-നെ Steam-മായി നേരിട്ട് ബന്ധിപ്പിക്കുന്നു, ആരംഭിക്കുമ്പോൾ ഒരിക്കലും ഇല്ല.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>കമ്മ്യൂണിറ്റി കോൺഫിഗുകൾ പ്രവർത്തനക്ഷമമാക്കുക</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>ഗെയിമുകൾ തിരയുക</value></data>

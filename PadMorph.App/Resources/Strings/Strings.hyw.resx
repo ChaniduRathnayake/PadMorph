@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Շարժիչը կեցած է</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Սարքերու սպասում</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Վիրթուալ կառավարիչը ձախողեցաւ</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Կը դարբնէ</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Կ՚աշխատի</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Կը սկզբնաւորուի</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Վիրթուալ կառավարիչները միացուած են</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Վիրթուալ կառավարիչները անջատուած են</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Որ սեղմումը կը տեսնեն խաղերը, երբ զոյգի երկու ստեղներն ալ սեղմուած են</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Լծակի փոքր շեղում մը կը պահէ, որպէսզի խաղերը շարունակեն կառավարիչի ցուցումներ ցոյց տալ</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Կը դարբնէ</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Կ՚աշխատի</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Գործօն: {0} / {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Ընտրեցէք մաքրօ մը ցանկէն, կամ սեղմեցէք «Մաքրօներ» վերնագրին քովի + նշանը՝ նորը ստեղծելու համար։</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Հում</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Լրացուցիչ շերտեր</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Շրջուած</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Գագաթ</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Պաղ</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Անգործ</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Նախադիտում</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Լրացուցիչներ</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Ընտրովի գործառոյթներ։ Իւրաքանչիւրը չի խանգարեր, մինչեւ որ զայն միացնէք։</value></data>
@@ -2292,7 +2292,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Որքան պէտք է մուտքը բարձրանայ՝ ազատելու համար, կամ նորէն վար սեղմուի՝ կրկին սեղմելու համար, իր ամբողջ ընթացքի տոկոսով։ Կը գործէ այնքան ատեն, որ մուտքը մեռեալ գօտիէն անդին կը մնայ։</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Աստիճանական</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Շրջել սեղմած պահելով</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Ուղղակի - կը կարդայ աղբիւրի նկարագրիչը։ Փոխարկում - մէկ սեղմումը ելքը միացած կը պահէ, իսկ յաջորդ սեղմումը զայն կ'ազատէ։ Արագ ձգան - մեռեալ գօտիէն անդին փոքր բարձրացումը կ'ազատէ, իսկ փոքր սեղմումը կրկին կը սեղմէ։ Աստիճանական - կուտակիչ մը կը փոխէ Վեր/Վար կոճակներով։ Շրջել սեղմած պահելով - կը շրջէ տողին ելքը, մինչ փոփոխիչ կոճակ մը սեղմուած է։ Սահուն անցում - ժամանակի վրայ հիմնուած առանցքի պատեան (աճ եւ ազատում), որ կը կառավարուի Վեր/Վար ուղղութեան ստեղներով։</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Ուղղակի - կը կարդայ աղբիւրի նկարագրիչը։ Փոխարկում - մէկ սեղմումը ելքը միացած կը պահէ, իսկ յաջորդ սեղմումը զայն կ'ազատէ։ Արագ ձգան - մեռեալ գօտիէն անդին փոքր բարձրացումը կ'ազատէ, իսկ փոքր սեղմումը կրկին կը սեղմէ։ Աստիճանական - կուտակիչ մը կը փոխէ Վեր/Վար կոճակներով։ Շրջել սեղմած պահելով - կը շրջէ տողին ելքը, մինչ փոփոխիչ կոճակ մը սեղմուած է։ Սահուն անցում - ժամանակի վրայ հիմնուած առանցքի պատեան (աճ եւ ազատում), որ կը կառավարուի Վեր/Վար ուղղութեան ստեղներով։ Թուրպօ - Կը կրկնէ գործողութիւնները ստորեւ նշուած ընդմիջումով, որքան ատեն որ գործարկիչը պահուած է։ Երկար սեղմելով - Մէկ անգամ կը գործարկուի, երբ գործարկիչը անընդհատ պահուած է պահելու ժամանակին չափ։ Աւելի կարճ հպումը ոչինչ չ'ըներ։ Կարճ սեղմելով - Մէկ անգամ կը գործարկուի, երբ գործարկիչը կ'ազատուի պահելու ժամանակին լրանալէն առաջ։ Սեմէն անդին պահելը ոչինչ չի գործարկեր, ուստի նոյն կոճակին վրայ «Երկար սեղմելով»-ի հետ զուգակցելով կը ստանաք կարճ հպումի եւ պահումի տարբերակում։ Կրկնակի սեղմելով - Կը գործարկուի, երբ գործարկիչը երկու անգամ կը սեղմուի սեղմումի պատուհանին մէջ։ Եթէ երկրորդ սեղմումին պահուի, գործօն կը մնայ մինչեւ ազատում։</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Կոճակ, որ սեղմած պահած ատեն կուտակիչը վեր կը բարձրացնէ</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Վեր՝ կոճակ, որ սեղմած պահած ատեն կուտակիչը վեր կը բարձրացնէ։</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Կոճակ, որ սեղմած պահած ատեն կուտակիչը վար կ'իջեցնէ</value></data>
@@ -4789,7 +4789,7 @@ PadMorph-ը չկրցաւ մանրամասնութիւնները գրել crash.l
   <data name="GetProfiles_Community" xml:space="preserve"><value>Համայնք</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Ներմուծել ֆայլ</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Պահելը կ՚աւելցնէ սովորական փրոֆիլ մը, որ կրնաք խմբագրել։</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Դարբնոցը սառած է</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Համայնքի կազմաձեւեր</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Համայնքի կազմաձեւերը թերթատելը PadMorph-ը ուղղակիօրէն կը կապէ Steam-ին, միայն երբ կը փնտռէք, երբեք՝ մեկնարկին։</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Միացնել համայնքի կազմաձեւերը</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Փնտռել խաղեր</value></data>

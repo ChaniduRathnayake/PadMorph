@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Motori u ndal</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Në pritje të pajisjeve</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Kontrolluesi virtual dështoi</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Po farkëton</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Në punë</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Po inicializohet</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Kontrolluesit virtualë janë aktivizuar</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Kontrolluesit virtualë janë çaktivizuar</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Cilën shtypje e sheh loja kur mbahen të dy tastet e një çifti</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Mban një devijim të vogël të levës që lojërat të shfaqin treguesit e kontrolluesit</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Po farkëton</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Në punë</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Aktivë: {0} nga {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Zgjidh një makro në listë ose shtyp + pranë titullit Makrot për të krijuar një.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>E papërpunuar</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Shtresat e ndërrimit</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>E anasjellë</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Maja</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>I ftohtë</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Joaktiv</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Pamje paraprake</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Shtesa</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Veçori opsionale. Secila rri mënjanë derisa ta aktivizosh.</value></data>
@@ -2296,7 +2296,7 @@ Një kopje e versionit të mëparshëm ndodhet në këtë dosje: {1}</value></da
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Sa duhet të ngrihet hyrja për t'u lëshuar, ose të shtyhet prapë poshtë për t'u shtypur përsëri, si përqindje e rrugës së saj të plotë. Vlen për sa kohë hyrja qëndron përtej zonës së vdekur.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Shtesë</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Përmbys gjatë mbajtjes</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direkt - lexon përshkruesin e burimit. Ndërro - një shtypje e mban daljen të ndezur dhe shtypja tjetër e lëshon. Rapid trigger - përtej zonës së vdekur, një ngritje e vogël lëshon dhe një shtyrje e vogël shtyp përsëri. Shtesë - rrit një akumulator me butonat Lart/Poshtë. Përmbys gjatë mbajtjes - kthen daljen e rreshtit për sa kohë mbahet një buton modifikues. Rampë - një mbështjellës i boshtit sipas kohës (ngjitje dhe lëshim) i drejtuar nga tastet e drejtimit Lart/Poshtë.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direkt - lexon përshkruesin e burimit. Ndërro - një shtypje e mban daljen të ndezur dhe shtypja tjetër e lëshon. Rapid trigger - përtej zonës së vdekur, një ngritje e vogël lëshon dhe një shtyrje e vogël shtyp përsëri. Shtesë - rrit një akumulator me butonat Lart/Poshtë. Përmbys gjatë mbajtjes - kthen daljen e rreshtit për sa kohë mbahet një buton modifikues. Rampë - një mbështjellës i boshtit sipas kohës (ngjitje dhe lëshim) i drejtuar nga tastet e drejtimit Lart/Poshtë. Turbo - I përsërit veprimet në intervalin më poshtë sa kohë mbahet shtypur aktivizuesi. Në shtypje të gjatë - Aktivizohet një herë pasi aktivizuesi është mbajtur vazhdimisht për kohën e mbajtjes. Një prekje më e shkurtër nuk bën asgjë. Në shtypje të shkurtër - Aktivizohet një herë kur aktivizuesi lëshohet para se të kalojë koha e mbajtjes. Mbajtja përtej pragut nuk aktivizon asgjë. Në shtypje të dyfishtë - Aktivizohet kur aktivizuesi shtypet dy herë brenda dritares së shtypjes.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Butoni që e rrit akumulatorin lart për sa kohë mbahet</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Lart: butoni që e rrit akumulatorin lart për sa kohë mbahet.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Butoni që e ul akumulatorin poshtë për sa kohë mbahet</value></data>
@@ -4777,7 +4777,7 @@ PadMorph nuk mundi t'i shkruante detajet në crash.log pranë PadMorph.exe. Për
   <data name="GetProfiles_Community" xml:space="preserve"><value>Komuniteti</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Importo një skedar</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Ruajtja shton një profil të zakonshëm që mund ta ndryshosh.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Farkëtimorja është e ftohtë</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Konfigurimet e komunitetit</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Shfletimi i konfigurimeve të komunitetit e lidh PadMorph drejtpërdrejt me Steam, vetëm kur kërkon, kurrë gjatë nisjes.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Aktivizo konfigurimet e komunitetit</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Kërko lojëra</value></data>

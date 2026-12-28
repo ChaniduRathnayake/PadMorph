@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Motoren er stoppet</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Venter på enheter</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Den virtuelle kontrolleren feilet</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Smir</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Kjører</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Initialiserer</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Virtuelle kontrollere aktivert</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Virtuelle kontrollere deaktivert</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Bestemt profil</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Vis eller skjul PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Slå virtuelle kontrollere på eller av</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Stopp eller fortsett alle makroer</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Vis eller skjul tilordninger</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Makroer stoppet</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Makroer fortsetter</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Stopp omtilordning med Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del stopper alle makroer og slår av de virtuelle kontrollerne.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del stoppet omtilordningen. Slå på de virtuelle kontrollerne igjen for å fortsette.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Blokker musebevegelse</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Holder pekeren i ro mens en tilordning leser bevegelsen til denne musen. Alle mus blokkeres, og noen spill ser fortsatt bevegelsen.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Hvilken som helst tilkoblet enhet</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (ikke tilkoblet)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>En enhet som ikke står på siden Enheter</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Hvilket trykk spillet ser når begge tastene i et par holdes inne</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Holder et lite stikkeutslag slik at spill fortsetter å vise kontrollerikoner</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Smir</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Kjører</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Aktive: {0} av {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Velg en makro i listen, eller trykk på + ved siden av Makroer for å opprette en.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Rå</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Skiftlag</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Invertert</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Topp</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Kald</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Inaktiv</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Forhåndsvisning</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Kontrollertest</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Trykk på alle knappene, drei begge stikkene en hel runde og trekk inn begge avtrekkerne.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Koble til en kontroller eller et tastatur for å teste.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Motoren er av, så ingenting leses.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Alt som er testet, virker.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} trykket seg selv igjen. Knappen kan være slitt.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} har vært nede siden testen begynte.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Drei den en hel runde og slipp.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Sentrerer godt og når kanten hele veien rundt.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>Hviler {0} % fra midten. En dødsone på {1} % skjuler det.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Når bare {0} % i sin svakeste retning.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Trekk den helt inn og slipp.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Går helt inn og tilbake til null.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Når bare {0} %.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>Hviler på {0} % i stedet for null.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Ekstra</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Valgfrie funksjoner. Hver av dem holder seg unna til du slår den på.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} av {1} på</value></data>
@@ -2425,7 +2450,7 @@ En kopi av den forrige versjonen ligger i denne mappen: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Hvor langt kilden må stige for å slippe, eller presses ned igjen for å trykke på nytt, i prosent av full vandring. Gjelder mens kilden er forbi dødsonen.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Trinnvis</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Inverter når holdt</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direkte - les kildebeskrivelsen. Veksle - ett trykk holder utgangen på, og neste trykk slipper den. Rapid Trigger - forbi dødsonen slipper en liten stigning, og et lite trykk trykker igjen. Trinnvis - øk eller senk en akkumulator med Opp/Ned-knapper. Inverter når holdt - snu utgangen for raden mens en modifikatorknapp holdes inne. Rampe - en tidsbasert akseomhylling (anslag og slipp) styrt av Opp/Ned-retningstaster.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direkte - les kildebeskrivelsen. Veksle - ett trykk holder utgangen på, og neste trykk slipper den. Rapid Trigger - forbi dødsonen slipper en liten stigning, og et lite trykk trykker igjen. Trinnvis - øk eller senk en akkumulator med Opp/Ned-knapper. Inverter når holdt - snu utgangen for raden mens en modifikatorknapp holdes inne. Rampe - en tidsbasert akseomhylling (anslag og slipp) styrt av Opp/Ned-retningstaster. Turbo - Gjentar handlingene med intervallet nedenfor så lenge utløseren holdes inne. Ved langt trykk - Utløses én gang etter at utløseren er holdt inne sammenhengende i holdetiden. Et kortere trykk gjør ingenting. Ved kort trykk - Utløses én gang når utløseren slippes før holdetiden er ute. Holdes den forbi terskelen, utløses ingenting, så sammen med Ved langt trykk på samme knapp får du kort trykk mot hold. Ved dobbelttrykk - Utløses når utløseren trykkes to ganger innenfor trykkvinduet. Holdes den inne på det andre trykket, forblir den aktiv til den slippes.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Knapp som øker akkumulatoren gradvis mens den holdes inne</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Opp: knapp som øker akkumulatoren gradvis mens den holdes inne.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Knapp som senker akkumulatoren gradvis mens den holdes inne</value></data>
@@ -2693,6 +2718,8 @@ En kopi av den forrige versjonen ligger i denne mappen: {1}</value></data>
   <data name="Macro_NewMacro" xml:space="preserve"><value>Ny makro</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Makro {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Ta opp utløser</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Utfør dem én gang på kontrolleren eller tastaturet. Esc eller Stopp avslutter opptaket.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Ta opp handlinger</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Ikke angitt. Klikk Ta opp.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Knapp {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(ingen)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph kunne ikke skrive detaljene til crash.log ved siden av PadMorph.exe. Fo
   <data name="GetProfiles_Community" xml:space="preserve"><value>Fellesskap</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Importer en fil</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Når du lagrer, legges det til en vanlig profil du kan redigere.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Smia er kald</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Fellesskapskonfigurasjoner</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Når du blar gjennom fellesskapskonfigurasjoner, kobler PadMorph direkte til Steam, bare når du søker, aldri ved oppstart.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Aktiver fellesskapskonfigurasjoner</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Søk etter spill</value></data>
@@ -6529,7 +6556,7 @@ Vil du at PadMorph skal avinstallere dem nå? Dette krever administratorrettighe
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Den starter dette programmet når den lastes: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD skjulte denne kontrolleren for spill. Slå på Skjul for spill for den på Enheter-siden.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph har ingen slik innstilling: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD hindret musebevegelse i å nå Windows. PadMorph blokkerer taster og museknapper, men ikke bevegelse, så pekeren beveger seg fortsatt.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD hindret musebevegelse i å nå Windows. Slå på «Blokker musebevegelse» for musen på enhetssiden for å gjøre det samme.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>En virtuell Xbox-kontroller har ingen bevegelse. Velg en PlayStation- eller Nintendo-kontrollertype for å sende bevegelse.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows byttet tilbake til denne profilen fra {0} med en knapp. For å gjøre det i PadMorph, legg til en profilsnarvei for denne profilen på Profiler-siden.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

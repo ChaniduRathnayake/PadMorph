@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>بزوێنەر وەستاوە</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>چاوەڕوانی ئامێرەکان</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>کۆنترۆڵەری مەجازی شکستی هێنا</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>لە کاردایە</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>کاردەکات</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>ئامادەکردن</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>کۆنترۆڵەرە مەجازییەکان چالاکن</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>کۆنترۆڵەرە مەجازییەکان ناچالاکن</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>یارییەکان کام داگرتن دەبینن کاتێک هەردوو کلیلی جووتێک ڕاگیراون</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>لادانێکی بچووکی ستیک ڕادەگرێت تا یارییەکان بەردەوام نیشانەکانی کۆنترۆڵەر پیشان بدەن</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>لە کاردایە</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>کاردەکات</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>چالاک: {0} لە {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>ماکرۆیەک لە لیستەکەدا هەڵبژێرە، یان دوگمەی + لە تەنیشت «ماکرۆکان» دابگرە بۆ دروستکردنی یەکێکی نوێ.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>خاو</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>چینەکانی شیفت</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>پێچەوانە</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>لووتکە</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>سارد</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>بێکار</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>پێشبینین</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>زیادەکان</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>تایبەتمەندیی ئارەزوومەندانە. هەر یەکێکیان تا هەڵی نەکەیت کاری پێت نییە.</value></data>
@@ -2291,7 +2291,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>داهاتەکە چەند دەبێت بەرز بێتەوە تا بەر بدرێت، یان چەند دەبێت دابگیرێتەوە تا دیسان داگیرێت، وەک ڕێژەی سەدی لە تەواوی ڕێڕەوەکەی. تا داهاتەکە لە دوای ناوچەی مردوو بمێنێت کار دەکات.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>پلە بە پلە</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>پێچەوانەکردنەوە لە کاتی ڕاگرتن</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>ڕاستەوخۆ - وەسفکەری سەرچاوەکە دەخوێنێتەوە. گۆڕین - داگرتنێک دەرهاتەکە چالاک ڕادەگرێت و داگرتنی دواتر بەری دەدات. تریگەری خێرا - لە دوای ناوچەی مردوو، بەرزبوونەوەیەکی کەم بەر دەدات و پاڵنانێکی کەم دیسان دادەگرێت. پلە بە پلە - کۆکەرەوەیەک بە دوگمەکانی سەرەوە/خوارەوە زیاد و کەم دەکات. پێچەوانەکردنەوە لە کاتی ڕاگرتن - دەرهاتەی ڕیزەکە پێچەوانە دەکاتەوە لە کاتێکدا دوگمەیەکی گۆڕەر ڕاگیراوە. هەڵکشان - چەماوەیەکی کاتی بۆ تەوەر (هێرش و بەردان) کە کلیلەکانی ئاراستەی سەرەوە/خوارەوە بەڕێوەی دەبەن.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>ڕاستەوخۆ - وەسفکەری سەرچاوەکە دەخوێنێتەوە. گۆڕین - داگرتنێک دەرهاتەکە چالاک ڕادەگرێت و داگرتنی دواتر بەری دەدات. تریگەری خێرا - لە دوای ناوچەی مردوو، بەرزبوونەوەیەکی کەم بەر دەدات و پاڵنانێکی کەم دیسان دادەگرێت. پلە بە پلە - کۆکەرەوەیەک بە دوگمەکانی سەرەوە/خوارەوە زیاد و کەم دەکات. پێچەوانەکردنەوە لە کاتی ڕاگرتن - دەرهاتەی ڕیزەکە پێچەوانە دەکاتەوە لە کاتێکدا دوگمەیەکی گۆڕەر ڕاگیراوە. هەڵکشان - چەماوەیەکی کاتی بۆ تەوەر (هێرش و بەردان) کە کلیلەکانی ئاراستەی سەرەوە/خوارەوە بەڕێوەی دەبەن. تووربۆ - کردارەکان بە ماوەی خوارەوە دووبارە دەکاتەوە تا ئەو کاتەی تریگەرەکە ڕاگیراوە. لە کاتی داگرتنی درێژدا - یەک جار جێبەجێ دەبێت دوای ئەوەی تریگەرەکە بە بەردەوامی بۆ ماوەی ڕاگرتن ڕاگیرا. لێدانێکی کورتتر هیچ ناکات. لە کاتی داگرتنی کورتدا - یەک جار جێبەجێ دەبێت کاتێک تریگەرەکە پێش تەواوبوونی ماوەی ڕاگرتن بەردەدرێت. ڕاگرتن لە سنوور بەولاوە هیچ جێبەجێ ناکات، بۆیە بەکارهێنانی لەگەڵ «لە کاتی داگرتنی درێژدا» لەسەر هەمان دوگمە لێدان و ڕاگرتن لە یەک جیا دەکاتەوە. لە کاتی دوو جار داگرتندا - جێبەجێ دەبێت کاتێک تریگەرەکە دوو جار لە ناو پەنجەرەی داگرتندا دادەگیرێت. ئەگەر لە داگرتنی دووەمدا ڕاگیرا، تا بەردان چالاک دەمێنێتەوە.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>ئەو دوگمەیەی لە کاتی ڕاگرتندا کۆکەرەوەکە بەرەو سەرەوە دەبات</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>سەرەوە: ئەو دوگمەیەی لە کاتی ڕاگرتندا کۆکەرەوەکە بەرەو سەرەوە دەبات.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>ئەو دوگمەیەی لە کاتی ڕاگرتندا کۆکەرەوەکە بەرەو خوارەوە دەبات</value></data>
@@ -4802,7 +4802,7 @@ PadMorph نەیتوانی وردەکارییەکان لە crash.log لە تەن�
   <data name="GetProfiles_Community" xml:space="preserve"><value>کۆمەڵگە</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>هاوردەکردنی فایل</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>پاشەکەوتکردن پرۆفایلێکی ئاسایی زیاد دەکات کە دەتوانیت دەستکاری بکەیت.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>کوورەکە ساردە</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>کۆنفیگەکانی کۆمەڵگە</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>گەڕان لە کۆنفیگەکانی کۆمەڵگە PadMorph ڕاستەوخۆ بە Steam دەبەستێتەوە، تەنها کاتێک دەگەڕێیت، هەرگیز لە کاتی دەستپێکردندا.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>چالاککردنی کۆنفیگەکانی کۆمەڵگە</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>گەڕان لە یارییەکان</value></data>

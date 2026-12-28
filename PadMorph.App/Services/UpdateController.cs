@@ -343,6 +343,7 @@ namespace PadMorph.Services
 
         public async Task CheckAsync(bool userInitiated)
         {
+            if (!UpdateService.UpdatesAvailable) return;
             // Every automatic check asks the switch, whichever path started it.
             if (!userInitiated && (_disposed || !Settings.CheckForUpdatesAutomatically)) return;
             var op = Begin();
@@ -565,6 +566,7 @@ namespace PadMorph.Services
 
         public async Task InstallAsync()
         {
+            if (!UpdateService.UpdatesAvailable) return;
             var offer = _offer;
             if (offer == null) return;
             var op = Begin();

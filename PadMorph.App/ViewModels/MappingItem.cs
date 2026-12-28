@@ -510,7 +510,10 @@ namespace PadMorph.ViewModels
                 p.ParamUpDeviceGuid = null;
                 p.ParamDownDeviceGuid = null;
                 p.ParamModifierDeviceGuid = null;
-                p.Kind = src?.Kind is "Toggle" or "RapidTrigger" ? src.Kind : "Direct";
+                p.Kind = src?.Kind is "Toggle" or "RapidTrigger"
+                    || PadMorph.Engine.Common.Mapping.SourceEvaluator.IsPressModeKind(src?.Kind) ? src.Kind : "Direct";
+                // After the kind, whose change puts the time at its default.
+                p.ParamPressMs = src?.ParamPressMs ?? 0;
                 // The holder names no controller either. The one a key
                 // source loaded before had left here was saved as the
                 // primary's own once its kind read keys again, and a source
@@ -1910,6 +1913,7 @@ namespace PadMorph.ViewModels
                     p.ParamDownDeviceGuid = null;
                     p.ParamModifierDeviceGuid = null;
                     p.ParamRapidTriggerDistance = Engine.Data.MappingSource.DefaultRapidTriggerDistance;
+                    p.ParamPressMs = 0;
                     p.Kind = "Direct";
                     // And the controller its keys had put it on
                     // (LoadPrimaryKind does the same for a load).
@@ -2229,6 +2233,10 @@ namespace PadMorph.ViewModels
             // by Equals, and an item equal only to itself made the box write null and drop the pick.
             public override bool Equals(object obj) => obj is CombineModeOption o && string.Equals(o.Value, Value, System.StringComparison.Ordinal);
             public override int GetHashCode() => Value?.GetHashCode(System.StringComparison.Ordinal) ?? 0;
+
+            /// <summary>What a screen reader and an assistant read of a box's
+            /// choice that a template draws.</summary>
+            public override string ToString() => Name ?? string.Empty;
         }
 
         /// <summary>The current combine mode's layman label ("Strongest" /

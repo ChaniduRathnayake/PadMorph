@@ -118,7 +118,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Injini yayima</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Ikudikira zipangizo</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Kontrola ya pakompyuta yalephera</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Ikusula</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Ikugwira ntchito</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Ikukonzekera</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Makontrola a pakompyuta ayatsidwa</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Makontrola a pakompyuta azimitsidwa</value></data>
@@ -250,12 +250,12 @@
   <data name="Pad_Kind_LeftHand_Format" xml:space="preserve"><value>{0}, dzanja lamanzere</value></data>
   <data name="Pad_Kind_RightHand_Format" xml:space="preserve"><value>{0}, dzanja lamanja</value></data>
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Ikusula</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Ikugwira ntchito</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Zikugwira ntchito: {0} mwa {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Sankhani macro pamndandanda, kapena dinani + pafupi ndi Ma macro kuti mupange imodzi.</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>Zotulutsa</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Yotembenuzidwa</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Yozizira</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Ikupuma</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Chiwonetsero</value></data>
   <data name="GameMods_SendingPastControllers_Format" xml:space="preserve"><value>Ikumvetsera pa :{0}. {1} ikutumiza ku nambala {2} ya kontrola, koma palibe kontrola ya pakompyuta yokhala ndi DualSense kapena DualShock 4 yomwe ili ndi nambala imeneyo.</value></data>
   <data name="GameMods_PortInUse_Format" xml:space="preserve"><value>Poti {0} ikugwiritsidwa ntchito ndi pulogalamu ina, monga DSX. Itsekeni kapena sankhani poti ina.</value></data>

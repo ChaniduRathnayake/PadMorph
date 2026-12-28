@@ -170,7 +170,7 @@ namespace PadMorph.Common.Recording
                 while ((line = reader.ReadLine()) != null)
                 {
                     if (++at > mostLines) throw new InvalidDataException("too-many-lines");
-                    if (at == 1 && !line.StartsWith(RecordingCodec.FirstLineStart, StringComparison.Ordinal))
+                    if (at == 1 && !RecordingCodec.IsFirstLine(line))
                         throw new InvalidDataException("not-a-recording");
                     var (place, part) = Classify(line, ref section, ref events);
                     if (!events && line.StartsWith(RecordingCodec.StatusPrefix, StringComparison.Ordinal))

@@ -346,6 +346,7 @@ namespace PadMorph
             HomePageView.DataContext = _viewModel.Dashboard;
             // The Extras page shows the same view model's extras (#574).
             ExtrasPageView.DataContext = _viewModel.Dashboard;
+            TesterPageView.DataContext = new TesterViewModel(() => _viewModel.IsEngineRunning);
             DevicesPageView.DataContext = _viewModel.Devices;
             SettingsPageView.DataContext = _viewModel.Settings;
             ProfilesPageView.DataContext = _viewModel.Settings;
@@ -450,6 +451,7 @@ namespace PadMorph
             // rule and the setter are in ToggleAllControllersEnabled, beside
             // the command that turns them all one way (MainWindow.Automation.cs).
             _inputService.ToggleVCsDisabled = () => Dispatcher.Invoke(ToggleAllControllersEnabled);
+            _inputService.CutOffRemapping = () => Dispatcher.Invoke(CutOffAllControllers);
 
             // Wire driver uninstall guards. Both read the PERSISTED slot
             // topology (SlotCreated plus the per-type order lists), the same
@@ -628,6 +630,7 @@ namespace PadMorph
                      or nameof(SettingsViewModel.BatteryNotifyRepeatMinutes)
                      or nameof(SettingsViewModel.BatteryNotifyFull)
                      or nameof(SettingsViewModel.KeepHidHideCloaksBetweenLaunches)
+                     or nameof(SettingsViewModel.StopRemappingOnCtrlAltDel)
                      or nameof(SettingsViewModel.FlydigiEnhancedProtocol)
                      or nameof(SettingsViewModel.GKeysEnabled)
                      or nameof(SettingsViewModel.AnalogKeyboardsEnabled)
@@ -1414,6 +1417,7 @@ namespace PadMorph
             foreach (var pad in _viewModel.Pads)
             {
                 var capturedPad = pad;
+                WireMappingUndo(pad);
 
                 // Wire existing mappings.
                 foreach (var mapping in pad.Mappings)
@@ -2499,6 +2503,8 @@ namespace PadMorph
             // The engine commands of Automation start and stop the engine
             // through the same two methods (MainWindow.Automation.cs).
             HomePageView.EngineToggleRequested += (s, e) => ToggleEngine();
+            TesterPageView.EngineStartRequested += (s, e) => { if (!_viewModel.IsEngineRunning) ToggleEngine(); };
+            TesterPageView.RumbleRequested += (s, device) => _inputService.IdentifyDevice(device);
 
             // A Home card's type chip opens the type bar under its card
             // (discussion #543), and the bar runs ChangeSlotType.
@@ -2584,6 +2590,12 @@ namespace PadMorph
             }
             if (mw.MainWindowWidth > 0) Width = mw.MainWindowWidth;
             if (mw.MainWindowHeight > 0) Height = mw.MainWindowHeight;
+            // Never placed by the user: the first size gives way to a small screen.
+            if (mw.MainWindowLeft == -1 && mw.MainWindowTop == -1)
+            {
+                Width = Math.Max(MinWidth, Math.Min(Width, SystemParameters.WorkArea.Width - 32));
+                Height = Math.Max(MinHeight, Math.Min(Height, SystemParameters.WorkArea.Height - 32));
+            }
             if (!mw.MainWindowFullScreen && mw.MainWindowState == 2)
                 WindowState = WindowState.Maximized;
 
@@ -3788,7 +3800,7 @@ namespace PadMorph
 
 
         /// <summary>Static nav items whose Content must be refreshed on culture change.</summary>
-        private NavigationViewItem _navHome, _navProfiles, _navDevices, _navExtras;
+        private NavigationViewItem _navHome, _navProfiles, _navDevices, _navTester, _navExtras;
 
         /// <summary>The word Controllers over the sidebar's slot entries
         /// (#574). A text, not an entry: it takes no click and no selection,
@@ -3796,7 +3808,7 @@ namespace PadMorph
         private System.Windows.Controls.TextBlock _navControllersLabel;
 
         /// <summary>Index in NavView.MenuItems where the first controller entry goes (after Home, Devices, Profiles, Extras and the Controllers label).</summary>
-        private const int ControllerInsertIndex = 5;
+        private const int ControllerInsertIndex = 6;
 
         /// <summary>Re-entrancy guard for <see cref="RebuildControllerSection"/>.</summary>
         private bool _rebuildingControllerSection;
@@ -3855,6 +3867,17 @@ namespace PadMorph
             };
             SetNavAutomationId(_navDevices, "Devices");
             NavView.MenuItems.Add(_navDevices);
+
+            // The Controller Tester, under Devices: what is plugged in, then
+            // whether it works.
+            _navTester = new NavigationViewItem
+            {
+                Content = Strings.Instance.Tester_Title,
+                Tag = "Tester",
+                Icon = NavIcon("NavTesterGeometry")
+            };
+            SetNavAutomationId(_navTester, "Tester");
+            NavView.MenuItems.Add(_navTester);
 
             // Profiles.
             _navProfiles = new NavigationViewItem
@@ -3941,6 +3964,7 @@ namespace PadMorph
             if (_navHome != null) _navHome.Content = Strings.Instance.Home_Title;
             if (_navProfiles != null) _navProfiles.Content = Strings.Instance.Profiles_Title;
             if (_navDevices != null) _navDevices.Content = Strings.Instance.Devices_Title;
+            if (_navTester != null) _navTester.Content = Strings.Instance.Tester_Title;
             if (_navExtras != null) _navExtras.Content = Strings.Instance.Extras_Title;
             if (_navControllersLabel != null) _navControllersLabel.Text = Strings.Instance.Home_Controllers;
 
@@ -6317,7 +6341,7 @@ namespace PadMorph
         /// its views, and loading them again is slow.</summary>
         private void SetPagesTabStop(bool on)
         {
-            foreach (var page in new FrameworkElement[] { HomePageView, PadPageView, DevicesPageView, ExtrasPageView,
+            foreach (var page in new FrameworkElement[] { HomePageView, PadPageView, DevicesPageView, TesterPageView, ExtrasPageView,
                          SettingsPageView, ProfilesPageView, AboutPageView })
             {
                 if (on) page.ClearValue(System.Windows.Input.KeyboardNavigation.TabNavigationProperty);
@@ -6961,6 +6985,7 @@ namespace PadMorph
             // A page of solid cards shows the header strip (#591).
             ThemeBackdropView.IsWhole = tag == "Home";
             DevicesPageView.Visibility = tag == "Devices" ? Visibility.Visible : Visibility.Collapsed;
+            TesterPageView.Visibility = tag == "Tester" ? Visibility.Visible : Visibility.Collapsed;
             // Coming to Extras from another page lands on the catalog, as a
             // category in Windows Settings opens on its list. Only then: the
             // sidebar raises this for the selected page on any click in it
@@ -7302,6 +7327,14 @@ namespace PadMorph
                     : new Views.ProfileFileResult(string.Format(Strings.Instance.Status_WorkshopImported_Format,
                         dlg.ImportedProfileName, result.Report.CleanCount, result.Report.PartialCount, result.Report.SkippedCount), null);
             }
+
+            // A profile from somebody else can run programs. Asked before the
+            // import, which copies its sound packages beside the exe.
+            var programs = Services.Automation.AssistantScan.Programs(PadMorph.Common.ProfileTransfer.Peek(filePath));
+            if (programs.Count > 0
+                && !Views.ConfirmDialog.Show(owner ?? this, Strings.Instance.Import_DialogTitle,
+                    Strings.Instance.Automation_Ask_RunsProgram, Strings.Instance.Import_Confirm, string.Join("\n", programs)))
+                return new Views.ProfileFileResult(null, null);
 
             var profile = PadMorph.Common.ProfileTransfer.Import(filePath, out var packages);
             if (profile == null)
@@ -7744,6 +7777,7 @@ namespace PadMorph
                     or nameof(MappingItem.ParamMousePositionAnchor)
                     or nameof(MappingItem.ParamAxisRelative))
                 {
+                    capturedPad.MappingEditCallback?.Invoke();
                     _settingsService.MarkDirty();
 
                     // Dirty-gate trap (#155): MarkDirty only schedules a
@@ -7887,6 +7921,7 @@ namespace PadMorph
                         or nameof(MappingSourceItem.ParamAutocenter)
                         or nameof(MappingSourceItem.ParamReverseMultiplier)
                         or nameof(MappingSourceItem.ParamRapidTriggerDistance)
+                        or nameof(MappingSourceItem.ParamPressMs)
                         or nameof(MappingSourceItem.InvertOutput)
                         or nameof(MappingSourceItem.ParamAccel)
                         or nameof(MappingSourceItem.ParamCurveExponent)
@@ -7907,7 +7942,10 @@ namespace PadMorph
                         or nameof(MappingSourceItem.ParamMouseBackToCenter)
                         or nameof(MappingSourceItem.ParamMousePositionAnchor)
                         or nameof(MappingSourceItem.ParamAxisRelative))
+                    {
+                        capturedPad.MappingEditCallback?.Invoke();
                         _settingsService.MarkDirty();
+                    }
                 };
             }
             foreach (var msi in mapping.ExtraSources) WireExtraSource(msi);
@@ -7922,6 +7960,7 @@ namespace PadMorph
                 // Adding or removing a source binds the row too.
                 if (!InputService.SuppressMappingEditPush && !InputService.VmMappingsStale)
                     DeviceService.KeepAuthoredRow(capturedPad.PadIndex, capturedPad.ActiveLayerMask, mapping.TargetSettingName, mapping.NegSettingName);
+                capturedPad.MappingEditCallback?.Invoke();
                 _settingsService.MarkDirty();
             };
             // Clear on a row that held nothing changes no property above, and
@@ -7967,6 +8006,12 @@ namespace PadMorph
                     else
                         _inputService.StopMacroTriggerRecording();
                 }
+            };
+
+            macro.RecordStepsRequested += (s, e) =>
+            {
+                if (macro.IsRecordingSteps) _inputService.StopMacroStepRecording();
+                else _inputService.StartMacroStepRecording(macro, padIndex);
             };
 
             // Wire per-variable RecordRequested for the custom-expression

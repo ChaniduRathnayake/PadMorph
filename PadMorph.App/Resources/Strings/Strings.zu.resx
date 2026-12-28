@@ -165,7 +165,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Injini imisiwe</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Kulindwe amadivayisi</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Isilawuli esibonakalayo sehlulekile</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Iyasebenza</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Kuyasebenza</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Kuqaliswa</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Izilawuli ezibonakalayo zinikwe amandla</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Izilawuli ezibonakalayo zikhutshaziwe</value></data>
@@ -382,7 +382,7 @@
   <data name="Pad_Socd_FoldHint" xml:space="preserve"><value>Ukucindezela imidlalo ekubonayo lapho zombili izinkinobho zombhangqwana zibanjiwe</value></data>
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Ukucindezela imidlalo ekubonayo lapho bobabili okhiye bombhangqwana bebanjiwe</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Iyasebenza</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Kuyasebenza</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Buka kuqala</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Okwengeziwe</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Izici ongazikhetha. Ngasinye asiphazamisi uze usivule.</value></data>
@@ -1711,7 +1711,7 @@ Ikhophi yenguqulo yangaphambilini ikule folda: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Ukuthi okufakwayo kufanele kukhuphuke kangakanani ukuze kudedele, noma kucindezelwe phansi futhi ukuze kucindezele, njengephesenti lokuhamba kwakho okugcwele. Kusebenza ngesikhathi okufakwayo kusadlule indawo efile.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Okwenyukayo</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Phendula lapho kubanjwe</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Ngqo: funda i-descriptor yomthombo. Shintsha: ukucindezela okukodwa kubamba okukhiphayo kuvuliwe futhi ukucindezela okulandelayo kuyakudedela. I-rapid trigger: ngemva kwendawo efile, ukukhuphuka okuncane kuyadedela futhi ukucindezela okuncane kucindezela futhi. Okwenyukayo: khuphula i-accumulator ngezinkinobho ezithi Phezulu/Phansi. Phendula lapho kubanjwe: phendula okukhiphayo komugqa ngesikhathi inkinobho yesiguquli ibanjiwe. I-ramp: imvilophu ye-eksisi esekelwe esikhathini (ukukhuphuka nokudedela) eqhutshwa okhiye bezikhombisi-ndlela abathi Phezulu/Phansi.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Ngqo: funda i-descriptor yomthombo. Shintsha: ukucindezela okukodwa kubamba okukhiphayo kuvuliwe futhi ukucindezela okulandelayo kuyakudedela. I-rapid trigger: ngemva kwendawo efile, ukukhuphuka okuncane kuyadedela futhi ukucindezela okuncane kucindezela futhi. Okwenyukayo: khuphula i-accumulator ngezinkinobho ezithi Phezulu/Phansi. Phendula lapho kubanjwe: phendula okukhiphayo komugqa ngesikhathi inkinobho yesiguquli ibanjiwe. I-ramp: imvilophu ye-eksisi esekelwe esikhathini (ukukhuphuka nokudedela) eqhutshwa okhiye bezikhombisi-ndlela abathi Phezulu/Phansi. I-turbo - Iphinda izenzo ngesikhawu esingezansi isikhathi sonke ithrigha ibanjwe. Ekucindezeleni isikhathi eside - Iqala kanye ngemva kokuba ithrigha ibanjwe ngokuqhubekayo isikhathi sokubamba. Ukuthepha okufushane akwenzi lutho. On Short Press - the output comes on briefly when the input is let go before the hold time. Ekucindezeleni kabili - Iqala lapho ithrigha icindezelwa kabili ngaphakathi kwewindi lokucindezela. Uma ibanjwe ekucindezeleni kwesibili, ihlala isebenza kuze kudedelwe.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Inkinobho ekhuphula i-accumulator ngesikhathi ibanjiwe</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Phezulu: inkinobho ekhuphula i-accumulator ngesikhathi ibanjiwe.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Inkinobho eyehlisa i-accumulator ngesikhathi ibanjiwe</value></data>
@@ -5361,7 +5361,7 @@ Ungathanda ukuthi i-PadMorph ibasuse manje? Lokhu kudinga amalungelo omphathi fu
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Izingqimba ze-Shift</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Kuphendulwe</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Isiqongo</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Kubandile</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Ilindile</value></data>
   <data name="Devices_FlydigiScreen" xml:space="preserve"><value>Isikrini sesilawuli…</value></data>
   <data name="Devices_FlydigiScreenTooltip" xml:space="preserve"><value>Ithumela isithombe esikrinini sesilawuli: isithombe noma i-GIF oyikhethayo, noma isithombe, igama noma inombolo yephrofayela esebenzayo. Isilawuli siyakugcina kuze kufike okulandelayo.</value></data>
   <data name="Devices_PakBackup" xml:space="preserve"><value>Londoloza ikhophi ye-Controller Pak…</value></data>

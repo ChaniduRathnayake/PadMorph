@@ -152,7 +152,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Nag-untat ang engine</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Ginahulat ang mga device</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Wala nag-obra ang virtual controller</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Ginapanday</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Nagadalagan</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Ginahanda</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Naka-on ang mga virtual controller</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Naka-off ang mga virtual controller</value></data>
@@ -4530,7 +4530,7 @@ Gusto mo bala nga i-uninstall sang PadMorph ini subong? Kinahanglan sini ang per
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Ano nga pindot ang makita sang mga game kon ginauyatan ang duha ka key sang isa ka pares</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Ginatipigan ang diutay nga paghulag sang stick agud padayon nga ipakita sang mga game ang mga prompt sang controller</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Ginapanday</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Nagadalagan</value></data>
   <data name="Pad_LockFeedback_FoldHint" xml:space="preserve"><value>Senyas kon ang pagmaneho umabot sa full lock</value></data>
   <data name="Pad_Steering_Lock_PulseMs" xml:space="preserve"><value>Kalawig sang pulse</value></data>
   <data name="Pad_AudioRumble_FoldHint" xml:space="preserve"><value>Rumble halin sa bass sang audio sang sistema</value></data>
@@ -4747,7 +4747,7 @@ Gusto mo bala nga i-uninstall sang PadMorph ini subong? Kinahanglan sini ang per
   <data name="GetProfiles_Community" xml:space="preserve"><value>Komunidad</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Mag-import sang File</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Ang pagtipig nagadugang sang ordinaryo nga profile nga mahimo mo i-edit.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Matugnaw ang Forge</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Mga config sang komunidad</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Ang paglantaw sang mga config sang komunidad nagakonekta sang PadMorph direkta sa Steam, kon magpangita ka lang, indi gid sa pag-start.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>I-enable ang mga config sang komunidad</value></data>
   <data name="Workshop_Becomes" xml:space="preserve"><value>Mangin</value></data>
@@ -5248,7 +5248,7 @@ Gusto mo bala nga i-uninstall sang PadMorph ini subong? Kinahanglan sini ang per
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Mga shift layer</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Baliskad</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Peak</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Mabugnaw</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Nagapahuway</value></data>
   <data name="Pad_Audio_Crossfeed_Bs2bDefault" xml:space="preserve"><value>Default sang bs2b</value></data>
   <data name="Pad_Audio_CrossfeedCut" xml:space="preserve"><value>Cutoff</value></data>
   <data name="Pad_Audio_CrossfeedCut_Tooltip" xml:space="preserve"><value>Crossover frequency. Sa idalom sini nagasagol ang mga channel pakadto sa mono, sa ibabaw sini nagapabilin sila nga bulag, gani ang mas manubo nga cutoff nagacrossfeed sing mas diutay.</value></data>

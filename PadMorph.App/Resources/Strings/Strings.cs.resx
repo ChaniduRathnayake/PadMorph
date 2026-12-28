@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Jádro zastaveno</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Čeká se na zařízení</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Virtuální ovladač selhal</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Kuje se</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Spuštěno</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Inicializace</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Virtuální ovladače povoleny</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Virtuální ovladače zakázány</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Konkrétní profil</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Zobrazit nebo skrýt PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Zapnout nebo vypnout virtuální ovladače</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Zastavit nebo obnovit všechna makra</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Zobrazit nebo skrýt mapování</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Makra zastavena</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Makra obnovena</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Zastavit přemapování při Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del zastaví všechna makra a vypne virtuální ovladače.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del zastavil přemapování. Pokračujte opětovným zapnutím virtuálních ovladačů.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Blokovat pohyb myši</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Ukazatel stojí, dokud mapování čte pohyb této myši. Blokují se všechny myši a některé hry pohyb přesto uvidí.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Libovolné připojené zařízení</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (nepřipojeno)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Zařízení, které není na stránce Zařízení</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Který stisk hra uvidí, když jsou drženy obě klávesy páru</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Drží malou výchylku páčky, aby hry dál zobrazovaly nápovědu ovladače</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Kuje se</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Spuštěno</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Živě: {0} z {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Vyberte makro v seznamu, nebo ho vytvořte stisknutím + vedle nadpisu Makra.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Vstup</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Vrstvy posunu</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Invertováno</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Vrchol</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Studený</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>V nečinnosti</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Náhled</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Test ovladače</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Stiskněte každé tlačítko, otočte oběma páčkami v plném kruhu a stiskněte oba triggery.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Připojte ovladač nebo klávesnici k otestování.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Engine je vypnutý, takže se nic nečte.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Vše otestované funguje.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} se samo znovu stisklo. Tlačítko může být opotřebené.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} je stisknuté od začátku testu.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Otočte ji v plném kruhu a pusťte.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Dobře se vrací na střed a všude dosáhne na okraj.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>V klidu je {0} % od středu. Mrtvá zóna {1} % to skryje.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>V nejslabším směru dosáhne jen {0} %.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Stiskněte ho až na doraz a pusťte.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Jde stisknout na doraz a vrací se na nulu.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Dosáhne jen {0} %.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>V klidu je na {0} % místo na nule.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Doplňky</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Volitelné funkce. Každá vám nebude překážet, dokud ji nezapnete.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} z {1} zapnuto</value></data>
@@ -2425,7 +2450,7 @@ Kopie předchozí verze je v této složce: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>O kolik se vstup musí zvednout, aby se uvolnil, nebo znovu stlačit, aby se stiskl, v procentech plného zdvihu. Platí, dokud vstup zůstává za mrtvou zónou.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Přírůstkové</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Invertovat při podržení</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Přímé – čte deskriptor zdroje. Přepínač – jeden stisk výstup zapne a drží, další stisk ho uvolní. Rapid Trigger – za mrtvou zónou malé zvednutí uvolní a malé stlačení znovu stiskne. Přírůstkové – akumulovaná hodnota se zvyšuje a snižuje tlačítky Nahoru/Dolů. Invertovat při podržení – při držení modifikačního tlačítka obrátí výstup řádku. Rampa – časová obálka osy (náběh a uvolnění) řízená směrovými klávesami Nahoru/Dolů.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Přímé – čte deskriptor zdroje. Přepínač – jeden stisk výstup zapne a drží, další stisk ho uvolní. Rapid Trigger – za mrtvou zónou malé zvednutí uvolní a malé stlačení znovu stiskne. Přírůstkové – akumulovaná hodnota se zvyšuje a snižuje tlačítky Nahoru/Dolů. Invertovat při podržení – při držení modifikačního tlačítka obrátí výstup řádku. Rampa – časová obálka osy (náběh a uvolnění) řízená směrovými klávesami Nahoru/Dolů. Turbo - Opakuje akce v intervalu uvedeném níže, dokud je spouštěč držený. Při dlouhém stisku - Spustí se jednou poté, co byl spouštěč nepřetržitě držen po dobu podržení. Kratší stisk nedělá nic. Při krátkém stisku - Spustí se jednou, když je spouštěč uvolněn před uplynutím doby podržení. Držení za práh nespustí nic, takže ve dvojici s volbou Při dlouhém stisku na stejném tlačítku rozlišíte krátký stisk a podržení. Při dvojitém stisku - Spustí se, když je spouštěč stisknut dvakrát v časovém okně stisku. Je-li při druhém stisku držen, zůstane aktivní do uvolnění.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Tlačítko, které při držení zvyšuje akumulovanou hodnotu</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Nahoru: tlačítko, které při držení zvyšuje akumulovanou hodnotu.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Tlačítko, které při držení snižuje akumulovanou hodnotu</value></data>
@@ -2693,6 +2718,8 @@ Kopie předchozí verze je v této složce: {1}</value></data>
   <data name="Macro_NewMacro" xml:space="preserve"><value>Nové makro</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Makro {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Zaznamenat spouštěč</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Proveďte je jednou na ovladači nebo klávesnici. Záznam ukončí Esc nebo Zastavit.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Zaznamenat akce</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Nenastaveno. Klikněte na Zaznamenat.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Tl. {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(žádné)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph nemohl zapsat podrobnosti do souboru crash.log vedle souboru PadMorph.e
   <data name="GetProfiles_Community" xml:space="preserve"><value>Komunita</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Importovat soubor</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Uložením se přidá běžný profil, který můžete upravit.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Výheň je studená</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Komunitní konfigurace</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Při procházení komunitních konfigurací se PadMorph připojuje přímo ke Steamu, a to jen když hledáte, nikdy při spuštění.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Povolit komunitní konfigurace</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Hledat hry</value></data>
@@ -6529,7 +6556,7 @@ Má je PadMorph teď odinstalovat? Vyžaduje to zvýšená oprávnění a může
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Při načtení spustí tento program: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD skryl tento ovladač před hrami. Zapněte pro něj na stránce Zařízení volbu Skrýt před hrami.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>Program PadMorph takové nastavení nemá: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD bránil pohybu myši v dosažení Windows. PadMorph blokuje klávesy a tlačítka myši, ale ne pohyb, takže se ukazatel stále hýbe.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD bránil pohybu myši v dosažení Windows. Pro totéž zapněte u myši na stránce zařízení „Blokovat pohyb myši“.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Virtuální ovladač Xbox nemá žádný pohyb. Chcete-li pohyb odesílat, vyberte typ ovladače PlayStation nebo Nintendo.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows se z profilu {0} vrátil k tomuto profilu tlačítkem. Chcete-li totéž v PadMorph, přidejte pro tento profil Zkratku profilu na stránce Profily.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

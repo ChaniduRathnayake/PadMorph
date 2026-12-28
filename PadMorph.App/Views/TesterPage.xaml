@@ -1,0 +1,218 @@
+<UserControl common:Reach.Class="Free" x:Class="PadMorph.Views.TesterPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:controls="clr-namespace:PadMorph.Controls"
+             xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+             xmlns:strings="clr-namespace:PadMorph.Resources.Strings"
+             xmlns:common="clr-namespace:PadMorph.Common">
+
+    <UserControl.Resources>
+        <!-- A button under test: grey until it was pressed and let go, blue
+             once it works, bright while it is down and amber when something
+             is wrong with it. The mark before the name says the same without
+             the color. -->
+        <Style x:Key="TestCell" TargetType="Border">
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Background" Value="{DynamicResource SteelFieldBrush}"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource SteelLineBrush}"/>
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding Works}" Value="True">
+                    <Setter Property="Background" Value="{DynamicResource ColdTintBrush}"/>
+                    <Setter Property="BorderBrush" Value="{DynamicResource ColdBrush}"/>
+                </DataTrigger>
+                <DataTrigger Binding="{Binding IsFaulty}" Value="True">
+                    <Setter Property="Background" Value="{DynamicResource WaitTintBrush}"/>
+                    <Setter Property="BorderBrush" Value="{DynamicResource WaitBrush}"/>
+                </DataTrigger>
+                <DataTrigger Binding="{Binding IsDown}" Value="True">
+                    <Setter Property="Background" Value="{DynamicResource EmberTintBrush}"/>
+                    <Setter Property="BorderBrush" Value="{DynamicResource EmberBrush}"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="TestCellText" TargetType="TextBlock">
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="{DynamicResource TextFillColorSecondaryBrush}"/>
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding Works}" Value="True">
+                    <Setter Property="Foreground" Value="{DynamicResource TextFillColorPrimaryBrush}"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+        <!-- What a stick or trigger was found to do. -->
+        <Style x:Key="TestLine" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="Foreground" Value="{DynamicResource TextFillColorSecondaryBrush}"/>
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding IsGood}" Value="True">
+                    <Setter Property="Foreground" Value="{DynamicResource ColdBrush}"/>
+                </DataTrigger>
+                <DataTrigger Binding="{Binding NeedsCheck}" Value="True">
+                    <Setter Property="Foreground" Value="{DynamicResource WaitBrush}"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+        <DataTemplate x:Key="StickTemplate">
+            <StackPanel Width="230" Margin="0,0,24,8">
+                <TextBlock Text="{Binding Title}" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,8"
+                           Foreground="{DynamicResource TextFillColorPrimaryBrush}"/>
+                <controls:NamedPicture HorizontalAlignment="Left" AutomationProperties.Name="{Binding Title, TargetNullValue=''}"
+                                       AutomationProperties.HelpText="{Binding Line}">
+                    <controls:StickPictureView Width="150" Height="150" Picture="{Binding Picture}"
+                                               Ground="{DynamicResource SteelGroundBrush}" Line="{DynamicResource SteelPillLineBrush}"
+                                               Area="{DynamicResource ColdTintBrush}" Dot="{DynamicResource ColdBrush}"/>
+                </controls:NamedPicture>
+                <TextBlock Style="{StaticResource TestLine}" Text="{Binding Line}" Margin="0,8,0,0" MinHeight="36"/>
+            </StackPanel>
+        </DataTemplate>
+        <DataTemplate x:Key="TriggerTemplate">
+            <StackPanel Width="230" Margin="0,0,24,8">
+                <Grid>
+                    <TextBlock Text="{Binding Title}" FontSize="14" FontWeight="SemiBold" Foreground="{DynamicResource TextFillColorPrimaryBrush}"/>
+                    <TextBlock Text="{Binding Value, StringFormat={}{0:P0}}" HorizontalAlignment="Right" FontSize="12" VerticalAlignment="Center"
+                               Typography.NumeralAlignment="Tabular" Foreground="{DynamicResource TextFillColorSecondaryBrush}"/>
+                </Grid>
+                <ProgressBar Style="{StaticResource ActivityBar}" Foreground="{DynamicResource ColdBrush}" Margin="0,8,0,0"
+                             Maximum="1" Value="{Binding Value, Mode=OneWay}" AutomationProperties.Name="{Binding Title, TargetNullValue=''}"/>
+                <TextBlock Style="{StaticResource TestLine}" Text="{Binding Line}" Margin="0,8,0,0" MinHeight="36"/>
+            </StackPanel>
+        </DataTemplate>
+    </UserControl.Resources>
+
+    <ScrollViewer AutomationProperties.Name="{Binding Tester_Title, Source={x:Static strings:Strings.Instance}}">
+        <StackPanel Margin="36,26,36,36" MaxWidth="1040" HorizontalAlignment="Left">
+            <TextBlock AutomationProperties.HeadingLevel="Level1"
+                       FontFamily="{DynamicResource DisplayFontFamily}" FontSize="28" FontWeight="SemiBold"
+                       LineHeight="40.6" LineStackingStrategy="BlockLineHeight"
+                       Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+                       common:BidiText.Text="{Binding Tester_Title, Source={x:Static strings:Strings.Instance}}"/>
+            <TextBlock FontSize="14" TextWrapping="Wrap" Margin="0,4,0,0" Foreground="{DynamicResource TextFillColorSecondaryBrush}"
+                       Text="{Binding Tester_Line, Source={x:Static strings:Strings.Instance}}"/>
+
+            <!-- Which device, and the two things to do with it. -->
+            <Border Style="{StaticResource CardBorder}" Margin="0,20,0,16" Padding="20,16">
+                <StackPanel>
+                    <TextBlock x:Name="NoDeviceLine" FontSize="14" TextWrapping="Wrap" Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+                               Text="{Binding Tester_NoDevice, Source={x:Static strings:Strings.Instance}}"
+                               Visibility="{Binding NoDevice, Converter={StaticResource BoolToVisibilityConverter}}"/>
+                    <controls:FlexLinePanel Gap="10" LineGap="10" Visibility="{Binding HasDevice, Converter={StaticResource BoolToVisibilityConverter}}">
+                        <ComboBox x:Name="DeviceBox" MinWidth="280" ItemsSource="{Binding Devices}" SelectedItem="{Binding Selected}" DisplayMemberPath="Name"
+                                  AutomationProperties.AutomationId="Tester_Device"
+                                  AutomationProperties.Name="{Binding Devices_Title, Source={x:Static strings:Strings.Instance}}"/>
+                        <ui:Button MinHeight="36" Padding="14,0" Click="StartOver_Click" AutomationProperties.AutomationId="Tester_StartOver"
+                                   Content="{Binding Handheld_StartOver, Source={x:Static strings:Strings.Instance}}"/>
+                        <ui:Button MinHeight="36" Padding="14,0" Click="Rumble_Click" AutomationProperties.AutomationId="Tester_Rumble"
+                                   Content="{Binding Pad_TestRumble, Source={x:Static strings:Strings.Instance}}"
+                                   ToolTip="{Binding Devices_IdentifyTooltip, Source={x:Static strings:Strings.Instance}}"
+                                   Visibility="{Binding HasRumble, Converter={StaticResource BoolToVisibilityConverter}}"/>
+                    </controls:FlexLinePanel>
+                    <controls:FlexLinePanel Gap="10" LineGap="10" Margin="0,12,0,0" Visibility="{Binding EngineOff, Converter={StaticResource BoolToVisibilityConverter}}">
+                        <TextBlock FontSize="13" VerticalAlignment="Center" TextWrapping="Wrap" Foreground="{DynamicResource WaitBrush}"
+                                   Text="{Binding Tester_EngineOff, Source={x:Static strings:Strings.Instance}}"/>
+                        <ui:Button MinHeight="32" Padding="14,0" Click="Start_Click" AutomationProperties.AutomationId="Tester_Start"
+                                   Content="{Binding Common_Start, Source={x:Static strings:Strings.Instance}}"/>
+                    </controls:FlexLinePanel>
+                    <TextBlock Margin="0,12,0,0" FontSize="14" FontWeight="SemiBold" TextWrapping="Wrap" Foreground="{DynamicResource ColdBrush}"
+                               common:LiveText.Polite="True" AutomationProperties.AutomationId="Tester_AllGood"
+                               Text="{Binding Tester_AllGood, Source={x:Static strings:Strings.Instance}}"
+                               Visibility="{Binding AllGood, Converter={StaticResource BoolToVisibilityConverter}}"/>
+                </StackPanel>
+            </Border>
+
+            <!-- The buttons, beside the controller's own picture. -->
+            <Border Style="{StaticResource CardBorder}" Padding="20,14,20,16" Visibility="{Binding HasDevice, Converter={StaticResource BoolToVisibilityConverter}}">
+                <StackPanel>
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Style="{StaticResource CardTitle}" AutomationProperties.HeadingLevel="Level2"
+                                   Text="{Binding Devices_Buttons, Source={x:Static strings:Strings.Instance}}"/>
+                        <TextBlock Grid.Column="1" FontSize="13" VerticalAlignment="Center" Typography.NumeralAlignment="Tabular"
+                                   Foreground="{DynamicResource TextFillColorSecondaryBrush}" Text="{Binding Progress}"
+                                   AutomationProperties.AutomationId="Tester_Progress"/>
+                    </Grid>
+                    <controls:FlexLinePanel Gap="20" LineGap="16" Visibility="{Binding IsButtons, Converter={StaticResource BoolToVisibilityConverter}}">
+                        <Grid Width="300" Height="200" VerticalAlignment="Top" FlowDirection="LeftToRight"
+                              Visibility="{Binding HasPicture, Converter={StaticResource BoolToVisibilityConverter}}">
+                            <controls:LiveArtStage Art="{Binding Art}" Pose="{Binding Pose}" Picture="{Binding Picture}"/>
+                        </Grid>
+                        <ItemsControl ItemsSource="{Binding Buttons}" Focusable="False" VerticalAlignment="Top"
+                                      controls:FlexLinePanel.Basis="300" controls:FlexLinePanel.Grow="1">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemContainerStyle>
+                                <Style TargetType="ContentPresenter">
+                                    <Setter Property="AutomationProperties.Name" Value="{Binding Label, TargetNullValue=''}"/>
+                                </Style>
+                            </ItemsControl.ItemContainerStyle>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Style="{StaticResource TestCell}" Padding="10,6" Margin="0,0,8,8" MinWidth="52">
+                                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                            <TextBlock Text="&#x2713;" FontSize="12" Margin="0,0,6,0" VerticalAlignment="Center" Foreground="{DynamicResource ColdBrush}"
+                                                       Visibility="{Binding Works, Converter={StaticResource BoolToVisibilityConverter}}"/>
+                                            <TextBlock Text="{Binding Label}" FontSize="13" Style="{StaticResource TestCellText}"/>
+                                        </StackPanel>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </controls:FlexLinePanel>
+                    <Viewbox Stretch="Uniform" HorizontalAlignment="Left" MaxWidth="960" Visibility="{Binding IsKeyboard, Converter={StaticResource BoolToVisibilityConverter}}">
+                        <ItemsControl ItemsSource="{Binding Buttons}" Focusable="False">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <Canvas FlowDirection="LeftToRight" Width="556" Height="136"/>
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemContainerStyle>
+                                <Style TargetType="ContentPresenter">
+                                    <Setter Property="Canvas.Left" Value="{Binding X}"/>
+                                    <Setter Property="Canvas.Top" Value="{Binding Y}"/>
+                                    <Setter Property="AutomationProperties.Name" Value="{Binding Label, TargetNullValue=''}"/>
+                                </Style>
+                            </ItemsControl.ItemContainerStyle>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Width="{Binding KeyWidth}" Height="{Binding KeyHeight}" CornerRadius="3" Style="{StaticResource TestCell}">
+                                        <TextBlock Text="{Binding Label}" FontSize="8" HorizontalAlignment="Center" Style="{StaticResource TestCellText}"/>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </Viewbox>
+                    <TextBlock Margin="0,8,0,0" FontSize="13" TextWrapping="Wrap" Foreground="{DynamicResource WaitBrush}" common:LiveText.Polite="True"
+                               Text="{Binding Problems}" AutomationProperties.AutomationId="Tester_Problems"
+                               Visibility="{Binding HasProblems, Converter={StaticResource BoolToVisibilityConverter}}"/>
+                </StackPanel>
+            </Border>
+
+            <!-- The sticks and the triggers. -->
+            <Border Style="{StaticResource CardBorder}" Padding="20,14,12,12" Visibility="{Binding IsGamepad, Converter={StaticResource BoolToVisibilityConverter}}">
+                <StackPanel>
+                    <TextBlock Style="{StaticResource CardTitle}" AutomationProperties.HeadingLevel="Level2" Margin="0,0,0,12"
+                               Text="{Binding Pad_Sticks, Source={x:Static strings:Strings.Instance}}"/>
+                    <WrapPanel>
+                        <ContentControl Focusable="False" Content="{Binding LeftStick}" ContentTemplate="{StaticResource StickTemplate}"/>
+                        <ContentControl Focusable="False" Content="{Binding RightStick}" ContentTemplate="{StaticResource StickTemplate}"/>
+                    </WrapPanel>
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource CardBorder}" Padding="20,14,12,12" Visibility="{Binding IsGamepad, Converter={StaticResource BoolToVisibilityConverter}}">
+                <StackPanel>
+                    <TextBlock Style="{StaticResource CardTitle}" AutomationProperties.HeadingLevel="Level2" Margin="0,0,0,12"
+                               Text="{Binding Pad_Triggers, Source={x:Static strings:Strings.Instance}}"/>
+                    <WrapPanel>
+                        <ContentControl Focusable="False" Content="{Binding LeftTrigger}" ContentTemplate="{StaticResource TriggerTemplate}"/>
+                        <ContentControl Focusable="False" Content="{Binding RightTrigger}" ContentTemplate="{StaticResource TriggerTemplate}"/>
+                    </WrapPanel>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

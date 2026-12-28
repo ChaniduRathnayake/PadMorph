@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>ሞተሩ ቆሟል</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>መሣሪያዎችን በመጠባበቅ ላይ</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>ምናባዊ መቆጣጠሪያው አልተሳካም</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>በመቀጥቀጥ ላይ</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>እየሄደ ነው</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>በማስጀመር ላይ</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>ምናባዊ መቆጣጠሪያዎች ነቅተዋል</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>ምናባዊ መቆጣጠሪያዎች ተሰናክለዋል</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>የአንድ ጥንድ ሁለቱም ቁልፎች ሲያዙ ጨዋታዎች የትኛውን መጫን እንደሚያዩ</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>ጨዋታዎች የመቆጣጠሪያ ጥቆማዎችን ማሳየታቸውን እንዲቀጥሉ ትንሽ የስቲክ ማፈንገጥ ይይዛል</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>በመቀጥቀጥ ላይ</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>እየሄደ ነው</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>ቀጥታ: {0} ከ{1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>ከዝርዝሩ ውስጥ ማክሮ ይምረጡ፣ ወይም አዲስ ለመፍጠር ከ«ማክሮዎች» አጠገብ ያለውን + ይጫኑ።</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>ጥሬ</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>የሺፍት ንብርብሮች</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>የተገለበጠ</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>ጫፍ</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>ቀዝቃዛ</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>ሥራ ፈት</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>ቅድመ እይታ</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>ተጨማሪዎች</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>አማራጭ ባህሪያት። እያንዳንዱ እስኪያበሩት ድረስ ጣልቃ አይገባም።</value></data>
@@ -2292,7 +2292,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>ግብዓቱ ለመልቀቅ ምን ያህል ከፍ ማለት፣ ወይም እንደገና ለመጫን ምን ያህል ወደ ታች መገፋት እንዳለበት፣ ከሙሉ ጉዞው በመቶኛ። ግብዓቱ ከሞተ ቀጠናው ባሻገር እስካለ ድረስ ይሠራል።</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>ደረጃ በደረጃ</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>ሲያዝ ገልብጥ</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>ቀጥታ - የምንጩን ገላጭ ያነባል። ቀያይር - አንድ መጫን ውጤቱን ያበራል፣ ቀጣዩ መጫን ይለቀዋል። ራፒድ ትሪገር - ከሞተ ቀጠናው ባሻገር ትንሽ ከፍ ማለት ይለቃል፣ ትንሽ መግፋት እንደገና ይጫናል። ደረጃ በደረጃ - በላይ/ታች አዝራሮች አከማቹን ያሳድጋል። ሲያዝ ገልብጥ - ማሻሻያ አዝራር ሲያዝ የረድፉን ውጤት ይገለብጣል። ማሳደጊያ - በላይ/ታች የአቅጣጫ ቁልፎች የሚነዳ በጊዜ ላይ የተመሠረተ የዘንግ ኤንቨሎፕ (መነሳት እና መልቀቅ)።</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>ቀጥታ - የምንጩን ገላጭ ያነባል። ቀያይር - አንድ መጫን ውጤቱን ያበራል፣ ቀጣዩ መጫን ይለቀዋል። ራፒድ ትሪገር - ከሞተ ቀጠናው ባሻገር ትንሽ ከፍ ማለት ይለቃል፣ ትንሽ መግፋት እንደገና ይጫናል። ደረጃ በደረጃ - በላይ/ታች አዝራሮች አከማቹን ያሳድጋል። ሲያዝ ገልብጥ - ማሻሻያ አዝራር ሲያዝ የረድፉን ውጤት ይገለብጣል። ማሳደጊያ - በላይ/ታች የአቅጣጫ ቁልፎች የሚነዳ በጊዜ ላይ የተመሠረተ የዘንግ ኤንቨሎፕ (መነሳት እና መልቀቅ)። ቱርቦ - ማስጀመሪያው ተጭኖ እስከተያዘ ድረስ ተግባራቱን ከታች ባለው የጊዜ ልዩነት ይደግማል። በረጅም መጫን - ማስጀመሪያው ለመያዣ ጊዜው ያለማቋረጥ ከተያዘ በኋላ አንድ ጊዜ ይፈጸማል። አጭር መታ ማድረግ ምንም አያደርግም። በአጭር መጫን - የመያዣ ጊዜው ከማለፉ በፊት ማስጀመሪያው ሲለቀቅ አንድ ጊዜ ይፈጸማል። ከገደቡ በላይ መያዝ ምንም አይፈጽምም፣ ስለዚህ በተመሳሳዩ አዝራር ላይ ከ«በረጅም መጫን» ጋር አብሮ መጠቀም መታ ማድረግንና መያዝን ይለያል። በድርብ መጫን - ማስጀመሪያው በመጫኛ መስኮቱ ውስጥ ሁለት ጊዜ ሲጫን ይፈጸማል። በሁለተኛው መጫን ላይ ከተያዘ እስኪለቀቅ ድረስ ንቁ ሆኖ ይቆያል።</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>ሲያዝ አከማቹን ወደ ላይ የሚያሳድግ አዝራር</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>ላይ፦ ሲያዝ አከማቹን ወደ ላይ የሚያሳድግ አዝራር።</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>ሲያዝ አከማቹን ወደ ታች የሚቀንስ አዝራር</value></data>
@@ -4793,7 +4793,7 @@ PadMorph ዝርዝሮቹን ከPadMorph.exe አጠገብ ወዳለው crash.log 
   <data name="GetProfiles_Community" xml:space="preserve"><value>ማኅበረሰብ</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>ፋይል አስመጣ</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>ማስቀመጥ ሊያርትዑት የሚችሉት መደበኛ መገለጫ ያክላል።</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>ምድጃው ቀዝቃዛ ነው</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>የማኅበረሰብ ውቅሮች</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>የማኅበረሰብ ውቅሮችን ማሰስ PadMorphን በቀጥታ ከSteam ጋር ያገናኛል፣ ሲፈልጉ ብቻ፣ ፕሮግራሙ ሲጀመር በፍጹም አይደለም።</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>የማኅበረሰብ ውቅሮችን አንቃ</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>ጨዋታዎችን ፈልግ</value></data>

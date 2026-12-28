@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>ស្រទាប់ប្ដូរ</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>បញ្ច្រាស</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>ចំណុចកំពូល</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>ត្រជាក់</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>ទំនេរ</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>មើលជាមុន</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>មុខងារបន្ថែម</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>មុខងារជម្រើស។ មុខងារនីមួយៗមិនរំខានអ្នកទេ រហូតដល់អ្នកបើកវា។</value></data>
@@ -2296,7 +2296,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>ចម្ងាយដែលការបញ្ចូលត្រូវឡើងដើម្បីលែង ឬរុញចុះវិញដើម្បីចុចម្ដងទៀត ជាភាគរយនៃចម្ងាយពេញរបស់វា។ វាអនុវត្តខណៈការបញ្ចូលនៅតែហួសតំបន់ងាប់។</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>បន្តិចម្ដងៗ</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>បញ្ច្រាសពេលសង្កត់ជាប់</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>ផ្ទាល់ - អានប្រភពដោយផ្ទាល់។ បិទ/បើក - ការចុចម្ដងរក្សាលទ្ធផលឱ្យបើក ហើយការចុចបន្ទាប់លែងវា។ ទ្រីហ្គឺរហ័ស - ហួសតំបន់ងាប់ ការឡើងបន្តិចនឹងលែង ហើយការរុញបន្តិចនឹងចុចម្ដងទៀត។ បន្តិចម្ដងៗ - បង្កើន ឬបន្ថយតម្លៃសន្សំតាមរយៈប៊ូតុង ឡើង/ចុះ។ បញ្ច្រាសពេលសង្កត់ជាប់ - ត្រឡប់លទ្ធផលរបស់ជួរដេក ខណៈប៊ូតុងកែប្រែត្រូវបានសង្កត់ជាប់។ ជម្រាល - ស្រោមអ័ក្សតាមពេលវេលា (ការកើន និងការលែង) ដែលបញ្ជាដោយគ្រាប់ចុចទិស ឡើង/ចុះ។</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>ផ្ទាល់ - អានប្រភពដោយផ្ទាល់។ បិទ/បើក - ការចុចម្ដងរក្សាលទ្ធផលឱ្យបើក ហើយការចុចបន្ទាប់លែងវា។ ទ្រីហ្គឺរហ័ស - ហួសតំបន់ងាប់ ការឡើងបន្តិចនឹងលែង ហើយការរុញបន្តិចនឹងចុចម្ដងទៀត។ បន្តិចម្ដងៗ - បង្កើន ឬបន្ថយតម្លៃសន្សំតាមរយៈប៊ូតុង ឡើង/ចុះ។ បញ្ច្រាសពេលសង្កត់ជាប់ - ត្រឡប់លទ្ធផលរបស់ជួរដេក ខណៈប៊ូតុងកែប្រែត្រូវបានសង្កត់ជាប់។ ជម្រាល - ស្រោមអ័ក្សតាមពេលវេលា (ការកើន និងការលែង) ដែលបញ្ជាដោយគ្រាប់ចុចទិស ឡើង/ចុះ។ តួបូ - ធ្វើសកម្មភាពម្ដងទៀតតាមចន្លោះពេលខាងក្រោម ដរាបណាការបញ្ចូលបង្កនៅតែត្រូវបានសង្កត់។ ពេលចុចយូរ - ដំណើរការម្ដងបន្ទាប់ពីការបញ្ចូលបង្កត្រូវបានសង្កត់ជាប់រហូតដល់រយៈពេលសង្កត់។ ការប៉ះខ្លីជាងនេះមិនធ្វើអ្វីទេ។ ពេលចុចខ្លី - ដំណើរការម្ដងនៅពេលការបញ្ចូលបង្កត្រូវបានលែងមុនពេលរយៈពេលសង្កត់កន្លងផុត។ ការសង្កត់លើសកម្រិតចាប់ផ្ដើមមិនដំណើរការអ្វីទេ ដូច្នេះការប្រើវាជាមួយ «ពេលចុចយូរ» នៅលើប៊ូតុងដដែល ផ្ដល់ការបែងចែករវាងការប៉ះ និងការសង្កត់។ ពេលចុចពីរដង - ដំណើរការនៅពេលការបញ្ចូលបង្កត្រូវបានចុចពីរដងក្នុងចន្លោះពេលចុច។ បើសង្កត់នៅការចុចលើកទីពីរ វានៅតែសកម្មរហូតដល់លែង។</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>ប៊ូតុងដែលបង្កើនតម្លៃសន្សំបន្តិចម្ដងៗពេលសង្កត់ជាប់</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>ឡើង៖ ប៊ូតុងដែលបង្កើនតម្លៃសន្សំបន្តិចម្ដងៗពេលសង្កត់ជាប់។</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>ប៊ូតុងដែលបន្ថយតម្លៃសន្សំបន្តិចម្ដងៗពេលសង្កត់ជាប់</value></data>
@@ -4814,7 +4814,7 @@ PadMorph មិនអាចសរសេរព័ត៌មានលម្អិ�
   <data name="GetProfiles_Community" xml:space="preserve"><value>សហគមន៍</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>នាំចូលឯកសារ</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>ការរក្សាទុកបន្ថែមប្រូហ្វាល់ធម្មតាមួយដែលអ្នកអាចកែសម្រួលបាន។</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>ឡជាងដែកនៅត្រជាក់</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>ការកំណត់រចនាសម្ព័ន្ធសហគមន៍</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>ការរុករកការកំណត់រចនាសម្ព័ន្ធសហគមន៍ភ្ជាប់ PadMorph ដោយផ្ទាល់ទៅ Steam តែនៅពេលអ្នកស្វែងរកប៉ុណ្ណោះ មិនដែលភ្ជាប់ពេលចាប់ផ្ដើមកម្មវិធីទេ។</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>បើកការកំណត់រចនាសម្ព័ន្ធសហគមន៍</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>ស្វែងរកហ្គេម</value></data>

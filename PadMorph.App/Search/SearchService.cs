@@ -639,7 +639,7 @@ namespace PadMorph.Search
             int order = -1000;
             foreach (var (title, tag) in new[]
                      {
-                         (s.Home_Title, "Home"), (s.Devices_Title, "Devices"), (s.Profiles_Title, "Profiles"),
+                         (s.Home_Title, "Home"), (s.Devices_Title, "Devices"), (s.Tester_Title, "Tester"), (s.Profiles_Title, "Profiles"),
                          (s.Extras_Title, "Extras"), (s.Settings_Title, "Settings"), (s.About_Title, "About"),
                      })
                 Add(title, SearchGroup.Pages, SearchTarget.Page, tag, 8, order++);

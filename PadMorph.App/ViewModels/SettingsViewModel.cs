@@ -1124,12 +1124,23 @@ namespace PadMorph.ViewModels
 
         // ── Updates (#457) ──
 
+        /// <summary>Whether the Updates card offers updates at all
+        /// (<see cref="PadMorph.Services.UpdateService.UpdatesAvailable"/>).</summary>
+        public bool UpdatesAvailable => PadMorph.Services.UpdateService.UpdatesAvailable;
+
+        /// <summary>Installing automatically needs the automatic check.</summary>
+        public bool ShowInstallUpdatesAutomatically => UpdatesAvailable && CheckForUpdatesAutomatically;
+
         private bool _checkForUpdatesAutomatically = true;
         /// <summary>Check GitHub at launch and every 12 hours.</summary>
         public bool CheckForUpdatesAutomatically
         {
             get => _checkForUpdatesAutomatically;
-            set => SetProperty(ref _checkForUpdatesAutomatically, value);
+            set
+            {
+                if (SetProperty(ref _checkForUpdatesAutomatically, value))
+                    OnPropertyChanged(nameof(ShowInstallUpdatesAutomatically));
+            }
         }
 
         private bool _installUpdatesAutomatically;
@@ -1806,6 +1817,17 @@ namespace PadMorph.ViewModels
             set => SetProperty(ref _keepHidHideCloaksBetweenLaunches, value);
         }
 
+        private bool _stopRemappingOnCtrlAltDel = true;
+
+        /// <summary>Whether Ctrl+Alt+Del ends every macro and turns the
+        /// virtual controllers off, so a runaway macro or a held pointer
+        /// always has a way out. On by default.</summary>
+        public bool StopRemappingOnCtrlAltDel
+        {
+            get => _stopRemappingOnCtrlAltDel;
+            set => SetProperty(ref _stopRemappingOnCtrlAltDel, value);
+        }
+
         private bool _flydigiEnhancedProtocol = true;
 
         /// <summary>SDL's Flydigi HIDAPI driver switch (#395). See
@@ -2391,8 +2413,8 @@ namespace PadMorph.ViewModels
 
         public double MainWindowLeft { get; set; } = -1;
         public double MainWindowTop { get; set; } = -1;
-        public double MainWindowWidth { get; set; } = 1100;
-        public double MainWindowHeight { get; set; } = 720;
+        public double MainWindowWidth { get; set; } = 1240;
+        public double MainWindowHeight { get; set; } = 780;
         public int MainWindowState { get; set; }
         public bool MainWindowFullScreen { get; set; }
 

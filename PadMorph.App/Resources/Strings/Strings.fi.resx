@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Moottori pysäytetty</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Odotetaan laitteita</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Virtuaaliohjaimen virhe</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Taotaan</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Käynnissä</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Alustetaan</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Virtuaaliohjaimet käytössä</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Virtuaaliohjaimet pois käytöstä</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Tietty profiili</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Näytä tai piilota PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Kytke virtuaaliohjaimet päälle tai pois</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Pysäytä tai jatka kaikkia makroja</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Näytä tai piilota määritykset</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Makrot pysäytetty</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Makrot jatkuvat</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Pysäytä uudelleenmääritys Ctrl+Alt+Del-näppäimillä</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del pysäyttää kaikki makrot ja kytkee virtuaaliohjaimet pois päältä.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del pysäytti uudelleenmäärityksen. Jatka kytkemällä virtuaaliohjaimet takaisin päälle.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Estä hiiren liike</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Pitää osoittimen paikallaan, kun määritys lukee tämän hiiren liikettä. Se estää kaikki hiiret, ja jotkin pelit näkevät liikkeen silti.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Mikä tahansa yhdistetty laite</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (ei yhdistetty)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Laite, jota ei ole Laitteet-sivulla</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Minkä painalluksen peli näkee, kun parin molemmat näppäimet ovat alhaalla</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Pitää pienen sauvan poikkeaman, jotta pelit näyttävät ohjainkehotteita</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Taotaan</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Käynnissä</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Käynnissä: {0}/{1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Valitse makro luettelosta tai luo uusi painamalla Makrot-otsikon vieressä olevaa +-painiketta.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Raaka</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Vaihtotasot</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Käänteinen</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Huippu</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Kylmä</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Joutilas</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Esikatselu</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Ohjaimen testi</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Paina jokaista painiketta, pyöritä molempia sauvoja täysi ympyrä ja vedä molemmat liipaisimet.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Liitä ohjain tai näppäimistö testausta varten.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Moottori on pois päältä, joten mitään ei lueta.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Kaikki testattu toimii.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} painui itsestään uudelleen. Painike voi olla kulunut.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} on ollut pohjassa testin alusta asti.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Pyöritä sitä täysi ympyrä ja päästä irti.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Keskittyy hyvin ja yltää reunaan joka suunnassa.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>Lepää {0} % keskikohdan sivussa. {1} %:n kuollut alue peittää sen.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Yltää heikoimmassa suunnassaan vain {0} prosenttiin.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Vedä pohjaan asti ja päästä irti.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Vetäytyy pohjaan asti ja palaa nollaan.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Yltää vain {0} prosenttiin.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>Lepää {0} prosentissa eikä nollassa.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Lisäosat</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Valinnaisia ominaisuuksia. Jokainen pysyy pois tieltä, kunnes otat sen käyttöön.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0}/{1} päällä</value></data>
@@ -2425,7 +2450,7 @@ Kopio edellisestä versiosta on tässä kansiossa: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Kuinka paljon syötteen on noustava vapautuakseen tai painuttava takaisin alas painaakseen uudelleen, prosentteina sen koko liikematkasta. Asetus on voimassa, kun syöte pysyy kuolleen alueen ulkopuolella.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Asteittainen</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Käännä pidettäessä</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Suora – lukee lähteen kuvaajan. Vaihto – yksi painallus pitää lähdön päällä ja seuraava vapauttaa sen. Rapid Trigger – kuolleen alueen jälkeen pieni nousu vapauttaa ja pieni painallus painaa uudelleen. Asteittainen – kasvattaa tai pienentää kertymää Ylös/Alas-painikkeilla. Käännä pidettäessä – kääntää rivin lähdön, kun muokkauspainiketta pidetään painettuna. Ramppi – aikaan perustuva akselin verhokäyrä (nousu ja vapautus), jota ohjataan Ylös/Alas-suuntanäppäimillä.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Suora – lukee lähteen kuvaajan. Vaihto – yksi painallus pitää lähdön päällä ja seuraava vapauttaa sen. Rapid Trigger – kuolleen alueen jälkeen pieni nousu vapauttaa ja pieni painallus painaa uudelleen. Asteittainen – kasvattaa tai pienentää kertymää Ylös/Alas-painikkeilla. Käännä pidettäessä – kääntää rivin lähdön, kun muokkauspainiketta pidetään painettuna. Ramppi – aikaan perustuva akselin verhokäyrä (nousu ja vapautus), jota ohjataan Ylös/Alas-suuntanäppäimillä. Turbo - Toistaa toimintoja alla olevalla välillä niin kauan kuin laukaisinta pidetään painettuna. Pitkästi painettaessa - Laukeaa kerran, kun laukaisinta on pidetty yhtäjaksoisesti pitoajan verran. Lyhyempi napautus ei tee mitään. Lyhyesti painettaessa - Laukeaa kerran, kun laukaisin vapautetaan ennen pitoajan päättymistä. Kynnyksen yli pitäminen ei laukaise mitään, joten sen yhdistäminen samassa painikkeessa Pitkästi painettaessa -tilan kanssa erottaa napautuksen pidosta. Kahdesti painettaessa - Laukeaa, kun laukaisinta painetaan kahdesti painallusikkunan aikana. Jos toista painallusta pidetään, se pysyy aktiivisena vapautukseen asti.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Painike, joka kasvattaa kertymää, kun sitä pidetään painettuna</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Ylös: painike, joka kasvattaa kertymää, kun sitä pidetään painettuna.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Painike, joka pienentää kertymää, kun sitä pidetään painettuna</value></data>
@@ -2693,6 +2718,8 @@ Kopio edellisestä versiosta on tässä kansiossa: {1}</value></data>
   <data name="Macro_NewMacro" xml:space="preserve"><value>Uusi makro</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Makro {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Nauhoita laukaisin</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Tee ne kerran ohjaimella tai näppäimistöllä. Esc tai Pysäytä lopettaa nauhoituksen.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Nauhoita toimintoja</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Ei asetettu. Napsauta Nauhoita-painiketta.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Painike {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(ei mitään)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph ei voinut kirjoittaa tietoja tiedostoon crash.log PadMorph.exe-tiedosto
   <data name="GetProfiles_Community" xml:space="preserve"><value>Yhteisö</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Tuo tiedosto</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Tallennus lisää tavallisen profiilin, jota voit muokata.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Ahjo on kylmä</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Yhteisön määritykset</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Yhteisön määritysten selaaminen yhdistää PadMorph-sovelluksen suoraan Steamiin vain, kun haet, eikä koskaan käynnistyksen yhteydessä.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Ota yhteisön määritykset käyttöön</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Hae pelejä</value></data>
@@ -6529,7 +6556,7 @@ Haluatko, että PadMorph poistaa niiden asennuksen nyt? Tämä vaatii järjestel
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Se käynnistää tämän ohjelman latautuessaan: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD piilotti tämän ohjaimen peleiltä. Ota Piilota peleiltä käyttöön sille Laitteet-sivulla.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph-ssa ei ole tällaista asetusta: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD esti hiiren liikkeen pääsemästä Windowsiin. PadMorph estää näppäimet ja hiiren painikkeet mutta ei liikettä, joten osoitin liikkuu silti.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD esti hiiren liikkeen pääsemästä Windowsiin. Saat saman ottamalla laitesivulla hiirelle käyttöön asetuksen ”Estä hiiren liike”.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Xbox-virtuaaliohjaimessa ei ole liikettä. Valitse PlayStation- tai Nintendo-ohjaintyyppi, jotta liike lähetetään.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows palasi tähän profiiliin profiilista {0} painikkeella. Voit tehdä saman PadMorph-ssa lisäämällä tälle profiilille profiilin pikavalinnan Profiilit-sivulla.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

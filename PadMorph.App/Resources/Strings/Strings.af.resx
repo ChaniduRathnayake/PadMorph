@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Enjin gestop</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Wag vir toestelle</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Virtuele controller het misluk</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Smee</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Aktief</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Inisialiseer tans</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Virtuele controllers aangeskakel</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Virtuele controllers afgeskakel</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Watter druk speletjies sien wanneer albei sleutels van 'n paar vasgehou word</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Hou 'n klein stokkie-uitwyking vas sodat speletjies controller-aanwysings bly wys</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Smee</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Aktief</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Regstreeks: {0} van {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Kies 'n makro in die lys, of druk + langs Makro's om een te skep.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Rou</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Skakelvlakke</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Omgekeer</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Piek</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Koud</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Ledig</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Voorskou</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Ekstras</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Opsionele kenmerke. Elkeen bly uit die pad totdat jy dit aanskakel.</value></data>
@@ -2295,7 +2295,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Hoe ver die invoer moet styg om los te laat, of weer af moet druk om weer te druk, as persentasie van sy volle beweging. Dit geld solank die invoer verby die dooisone bly.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Inkrementeel</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Keer om tydens hou</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direk - lees die brondeskriptor. Wissel - een druk hou die afvoer aan en die volgende druk laat dit los. Vinnige sneller - verby die dooisone laat 'n klein styging los en druk 'n klein druk weer. Inkrementeel - verhoog 'n akkumulator via Op/Af-knoppies. Keer om tydens hou - draai die ry se afvoer om terwyl 'n wysigerknoppie vasgehou word. Ramp - 'n tydgebaseerde asomhulling (aanslag en loslating) wat deur Op/Af-rigtingsleutels aangedryf word.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direk - lees die brondeskriptor. Wissel - een druk hou die afvoer aan en die volgende druk laat dit los. Vinnige sneller - verby die dooisone laat 'n klein styging los en druk 'n klein druk weer. Inkrementeel - verhoog 'n akkumulator via Op/Af-knoppies. Keer om tydens hou - draai die ry se afvoer om terwyl 'n wysigerknoppie vasgehou word. Ramp - 'n tydgebaseerde asomhulling (aanslag en loslating) wat deur Op/Af-rigtingsleutels aangedryf word. Turbo - Herhaal die aksies by die interval hieronder solank die sneller vasgehou word. By lang druk - Vuur een keer nadat die sneller onafgebroke vir die hou-tyd vasgehou is. ’n Korter tik doen niks. By kort druk - Vuur een keer wanneer die sneller gelos word voordat die hou-tyd verstryk. Langer hou as die drempel vuur niks nie, so dit saam met By lang druk op dieselfde knoppie te gebruik gee tik-teenoor-hou. By dubbele druk - Vuur wanneer die sneller twee keer binne die drukvenster gedruk word. As dit by die tweede druk vasgehou word, bly dit aktief tot los.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Knoppie wat die akkumulator opwaarts laat styg solank dit vasgehou word</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Op: knoppie wat die akkumulator opwaarts laat styg solank dit vasgehou word.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Knoppie wat die akkumulator afwaarts laat daal solank dit vasgehou word</value></data>
@@ -4746,7 +4746,7 @@ PadMorph kon nie die besonderhede na crash.log langs PadMorph.exe skryf nie. Om 
   <data name="GetProfiles_Community" xml:space="preserve"><value>Gemeenskap</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Voer 'n lêer in</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Stoor voeg 'n gewone profiel by wat jy kan wysig.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Die smidse is koud</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Gemeenskapskonfigurasies</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Deurblaai van gemeenskapskonfigurasies koppel PadMorph direk aan Steam, net wanneer jy soek, nooit by die opstart nie.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Skakel gemeenskapskonfigurasies aan</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Soek speletjies</value></data>

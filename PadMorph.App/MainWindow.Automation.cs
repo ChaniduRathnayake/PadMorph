@@ -389,12 +389,27 @@ namespace PadMorph
         /// touched.</summary>
         private void SetAllControllersEnabled(bool on)
         {
+            // After Ctrl+Alt+Del, turning them on brings back the ones it
+            // turned off and leaves the ones the user had off.
+            bool[] cut = on ? SettingsManager.SlotsCutOff : null;
             for (int i = 0; i < InputManager.MaxPads; i++)
             {
                 if (!SettingsManager.SlotCreated[i]) continue;
+                if (cut != null && !cut[i]) continue;
                 if (SettingsManager.SlotEnabled[i] == on) continue;
                 _deviceService.SetSlotEnabled(i, on);
             }
+            RefreshSlotPowerViews();
+        }
+
+        /// <summary>Ctrl+Alt+Del: every virtual controller goes off, and
+        /// <see cref="SettingsManager.SlotsCutOff"/> keeps which were on, so
+        /// turning them back on restores those and a save or a restart does
+        /// not leave them off.</summary>
+        private void CutOffAllControllers()
+        {
+            if (!SettingsManager.CutOffSlots()) return;
+            PadMorph.Services.UiWake.Request();
             RefreshSlotPowerViews();
         }
 

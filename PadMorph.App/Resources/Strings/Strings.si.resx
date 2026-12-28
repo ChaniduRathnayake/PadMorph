@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>එන්ජිම නවතා ඇත</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>උපාංග සඳහා රැඳී සිටිමින්</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>අතථ්‍ය පාලකය අසමත් විය</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>ක්‍රියාත්මකයි</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>ධාවනය වෙමින්</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>ආරම්භ කරමින්</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>අතථ්‍ය පාලක සබලයි</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>අතථ්‍ය පාලක අබලයි</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>යුගලයක යතුරු දෙකම ඔබා ඇති විට ක්‍රීඩා දකින එබීම</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>ක්‍රීඩා පාලක ඉඟි දිගටම පෙන්වන ලෙස කුඩා ස්ටික් අපගමනයක් රඳවයි</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>ක්‍රියාත්මකයි</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>ධාවනය වෙමින්</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>සජීවී: {0}/{1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>ලැයිස්තුවෙන් මැක්‍රෝවක් තෝරන්න, නැතහොත් එකක් සෑදීමට මැක්‍රෝ අසල ඇති + ඔබන්න.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>අමු</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>මාරු ස්ථර</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>ප්‍රතිලෝම</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>උච්චය</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>සීතලයි</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>නිෂ්ක්‍රීය</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>පෙරදසුන</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>අමතර</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>විකල්ප විශේෂාංග. ඔබ ක්‍රියාත්මක කරන තුරු සෑම එකක්ම බාධාවකින් තොරව පසෙක පවතී.</value></data>
@@ -2294,7 +2294,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>මුදා හැරීමට ආදානය කොපමණ ඉහළට එසවිය යුතුද, නැතහොත් නැවත එබීමට කොපමණ පහළට තල්ලු කළ යුතුද යන්න, එහි සම්පූර්ණ චලනයේ ප්‍රතිශතයක් ලෙස. ආදානය ඩෙඩ්සෝන් එක පසු කර ඇති තාක් එය අදාළ වේ.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>වර්ධක</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>රඳවා සිටින විට ප්‍රතිලෝම</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>සෘජු - මූලාශ්‍ර විස්තරකය කියවන්න. ටොගල් - එක් එබීමක් ප්‍රතිදානය ක්‍රියාත්මකව තබන අතර ඊළඟ එබීම එය මුදා හරියි. රැපිඩ් ට්‍රිගර් - ඩෙඩ්සෝන් එක පසු කළ පසු, කුඩා එසවීමක් මුදා හරින අතර කුඩා තල්ලුවක් නැවත ඔබයි. වර්ධක - ඉහළ/පහළ බොත්තම් මඟින් සමුච්චායකයක් ක්‍රමයෙන් වෙනස් කරන්න. රඳවා සිටින විට ප්‍රතිලෝම - විකරණ බොත්තමක් ඔබාගෙන සිටින අතරතුර පේළියේ ප්‍රතිදානය පෙරළන්න. රැම්ප් - ඉහළ/පහළ දිශා යතුරු මඟින් ක්‍රියාත්මක වන, කාලය මත පදනම් වූ අක්ෂ ආවරණයක් (නැගීම සහ මුදා හැරීම).</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>සෘජු - මූලාශ්‍ර විස්තරකය කියවන්න. ටොගල් - එක් එබීමක් ප්‍රතිදානය ක්‍රියාත්මකව තබන අතර ඊළඟ එබීම එය මුදා හරියි. රැපිඩ් ට්‍රිගර් - ඩෙඩ්සෝන් එක පසු කළ පසු, කුඩා එසවීමක් මුදා හරින අතර කුඩා තල්ලුවක් නැවත ඔබයි. වර්ධක - ඉහළ/පහළ බොත්තම් මඟින් සමුච්චායකයක් ක්‍රමයෙන් වෙනස් කරන්න. රඳවා සිටින විට ප්‍රතිලෝම - විකරණ බොත්තමක් ඔබාගෙන සිටින අතරතුර පේළියේ ප්‍රතිදානය පෙරළන්න. රැම්ප් - ඉහළ/පහළ දිශා යතුරු මඟින් ක්‍රියාත්මක වන, කාලය මත පදනම් වූ අක්ෂ ආවරණයක් (නැගීම සහ මුදා හැරීම). ටර්බෝ - ට්‍රිගරය ඔබාගෙන සිටින තාක් කල් පහත කාල පරතරයට ක්‍රියා පුනරාවර්තනය කරයි. දිගු එබීමේදී - ඔබාගෙන සිටීමේ කාලය පුරා ට්‍රිගරය අඛණ්ඩව ඔබාගෙන සිටි පසු එක් වරක් ක්‍රියාත්මක වේ. කෙටි තට්ටු කිරීමක් කිසිවක් නොකරයි. කෙටි එබීමේදී - ඔබාගෙන සිටීමේ කාලය ගෙවී යාමට පෙර ට්‍රිගරය මුදා හැරිය විට එක් වරක් ක්‍රියාත්මක වේ. සීමා අගය පසු කර ඔබාගෙන සිටීම කිසිවක් ක්‍රියාත්මක නොකරයි, එබැවින් එකම බොත්තම මත “දිගු එබීමේදී” සමඟ එය භාවිත කිරීමෙන් තට්ටු කිරීම සහ ඔබාගෙන සිටීම වෙන් කළ හැක. දෙවරක් එබීමේදී - එබීමේ කවුළුව තුළ ට්‍රිගරය දෙවරක් එබූ විට ක්‍රියාත්මක වේ. දෙවන එබීමේදී ඔබාගෙන සිටියහොත්, මුදා හරින තෙක් සක්‍රියව පවතී.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>ඔබාගෙන සිටින අතරතුර සමුච්චායකය ඉහළට වැඩි කරන බොත්තම</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>ඉහළ: ඔබාගෙන සිටින අතරතුර සමුච්චායකය ඉහළට වැඩි කරන බොත්තම.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>ඔබාගෙන සිටින අතරතුර සමුච්චායකය පහළට අඩු කරන බොත්තම</value></data>
@@ -4801,7 +4801,7 @@ PadMorph හට විස්තර PadMorph.exe අසල ඇති crash.log �
   <data name="GetProfiles_Community" xml:space="preserve"><value>ප්‍රජාව</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>ගොනුවක් ආනයනය කරන්න</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>සුරැකීමෙන් ඔබට සංස්කරණය කළ හැකි සාමාන්‍ය පැතිකඩක් එක් වේ.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>කම්මල සීතලයි</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>ප්‍රජා වින්‍යාස</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>ප්‍රජා වින්‍යාස පිරික්සීම PadMorph Steam වෙත සෘජුවම සම්බන්ධ කරයි, ඔබ සොයන විට පමණි, ආරම්භයේදී කිසිවිටෙක නොවේ.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>ප්‍රජා වින්‍යාස සබල කරන්න</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>ක්‍රීඩා සොයන්න</value></data>

@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Η μηχανή σταμάτησε</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Αναμονή για συσκευές</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Το εικονικό χειριστήριο απέτυχε</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Σφυρηλάτηση</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Εκτελείται</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Αρχικοποίηση</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Εικονικά χειριστήρια ενεργοποιημένα</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Εικονικά χειριστήρια απενεργοποιημένα</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Συγκεκριμένο προφίλ</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Εμφάνιση ή απόκρυψη του PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Ενεργοποίηση ή απενεργοποίηση εικονικών χειριστηρίων</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Διακοπή ή συνέχιση όλων των μακροεντολών</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Εμφάνιση ή απόκρυψη αντιστοιχίσεων</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Οι μακροεντολές διακόπηκαν</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Οι μακροεντολές συνεχίζονται</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Διακοπή αντιστοίχισης με Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Το Ctrl+Alt+Del διακόπτει όλες τις μακροεντολές και απενεργοποιεί τα εικονικά χειριστήρια.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Το Ctrl+Alt+Del διέκοψε την αντιστοίχιση. Ενεργοποιήστε ξανά τα εικονικά χειριστήρια για συνέχεια.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Φραγή κίνησης ποντικιού</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Κρατά ακίνητο τον δείκτη όσο μια αντιστοίχιση διαβάζει την κίνηση αυτού του ποντικιού. Φράζει κάθε ποντίκι, και ορισμένα παιχνίδια βλέπουν ακόμη την κίνηση.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Οποιαδήποτε συνδεδεμένη συσκευή</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (δεν είναι συνδεδεμένη)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Συσκευή που δεν υπάρχει στη σελίδα «Συσκευές»</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Ποιο πάτημα βλέπουν τα παιχνίδια όταν κρατιούνται και τα δύο πλήκτρα ενός ζεύγους</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Κρατά μια μικρή απόκλιση του μοχλού ώστε τα παιχνίδια να εμφανίζουν οδηγίες χειριστηρίου</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Σφυρηλάτηση</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Εκτελείται</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Ζωντανά: {0} από {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Επιλέξτε μια μακροεντολή στη λίστα ή πατήστε το + δίπλα στην επικεφαλίδα «Μακροεντολές» για να δημιουργήσετε μία.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Είσοδος</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Επίπεδα αλλαγής</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Ανεστραμμένο</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Κορυφή</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Κρύο</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Σε αδράνεια</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Προεπισκόπηση</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Δοκιμή χειριστηρίου</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Πατήστε κάθε κουμπί, γυρίστε και τα δύο στικ σε πλήρη κύκλο και τραβήξτε και τις δύο σκανδάλες.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Συνδέστε ένα χειριστήριο ή πληκτρολόγιο για δοκιμή.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Η μηχανή είναι κλειστή, οπότε δεν διαβάζεται τίποτα.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Ό,τι δοκιμάστηκε λειτουργεί.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0}: πατήθηκε ξανά μόνο του. Ίσως το κουμπί έχει φθαρεί.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0}: είναι πατημένο από την αρχή της δοκιμής.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Γυρίστε το σε πλήρη κύκλο και αφήστε το.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Κεντράρει καλά και φτάνει στην άκρη παντού.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>Ηρεμεί {0}% μακριά από το κέντρο. Μια νεκρή ζώνη {1}% το κρύβει.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Φτάνει μόνο {0}% στην πιο αδύναμη κατεύθυνση.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Τραβήξτε την ως το τέλος και αφήστε την.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Τραβιέται ως το τέλος και επιστρέφει στο μηδέν.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Φτάνει μόνο {0}%.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>Ηρεμεί στο {0}% αντί στο μηδέν.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Επιπλέον</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Προαιρετικές λειτουργίες. Καθεμία μένει στην άκρη μέχρι να την ενεργοποιήσετε.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>Ενεργά: {0} από {1}</value></data>
@@ -2425,7 +2450,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Πόσο πρέπει να ανέβει η είσοδος για να απελευθερωθεί ή να ξανακατέβει για να πατηθεί ξανά, ως ποσοστό της πλήρους διαδρομής της. Ισχύει όσο η είσοδος παραμένει πέρα από τη νεκρή ζώνη.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Αυξητική</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Αντιστροφή στο κράτημα</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Άμεση - διαβάζει τον περιγραφέα της πηγής. Εναλλαγή - ένα πάτημα κρατά την έξοδο ενεργή και το επόμενο πάτημα την απελευθερώνει. Rapid trigger - πέρα από τη νεκρή ζώνη, μια μικρή άνοδος απελευθερώνει και ένα μικρό πάτημα πατά ξανά. Αυξητική - αυξομειώνει έναν συσσωρευτή με τα κουμπιά Πάνω/Κάτω. Αντιστροφή στο κράτημα - αντιστρέφει την έξοδο της γραμμής όσο κρατιέται ένα κουμπί τροποποίησης. Ράμπα - χρονική περιβάλλουσα άξονα (άνοδος και απελευθέρωση) που οδηγείται από τα πλήκτρα κατεύθυνσης Πάνω/Κάτω.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Άμεση - διαβάζει τον περιγραφέα της πηγής. Εναλλαγή - ένα πάτημα κρατά την έξοδο ενεργή και το επόμενο πάτημα την απελευθερώνει. Rapid trigger - πέρα από τη νεκρή ζώνη, μια μικρή άνοδος απελευθερώνει και ένα μικρό πάτημα πατά ξανά. Αυξητική - αυξομειώνει έναν συσσωρευτή με τα κουμπιά Πάνω/Κάτω. Αντιστροφή στο κράτημα - αντιστρέφει την έξοδο της γραμμής όσο κρατιέται ένα κουμπί τροποποίησης. Ράμπα - χρονική περιβάλλουσα άξονα (άνοδος και απελευθέρωση) που οδηγείται από τα πλήκτρα κατεύθυνσης Πάνω/Κάτω. Turbo - Επαναλαμβάνει τις ενέργειες με το παρακάτω διάστημα για όσο κρατιέται το έναυσμα. Στο παρατεταμένο πάτημα - Εκτελείται μία φορά αφού το έναυσμα κρατηθεί συνεχώς για τον χρόνο κρατήματος. Ένα συντομότερο πάτημα δεν κάνει τίποτα. Στο σύντομο πάτημα - Εκτελείται μία φορά όταν το έναυσμα απελευθερωθεί πριν περάσει ο χρόνος κρατήματος. Αν κρατηθεί πέρα από το κατώφλι, δεν εκτελείται τίποτα, επομένως ο συνδυασμός του με το «Στο παρατεταμένο πάτημα» στο ίδιο κουμπί ξεχωρίζει το σύντομο πάτημα από το κράτημα. Στο διπλό πάτημα - Εκτελείται όταν το έναυσμα πατηθεί δύο φορές μέσα στο χρονικό παράθυρο πατήματος. Αν κρατηθεί στο δεύτερο πάτημα, μένει ενεργό μέχρι την απελευθέρωση.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Κουμπί που αυξάνει σταδιακά τον συσσωρευτή όσο κρατιέται</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Πάνω: κουμπί που αυξάνει σταδιακά τον συσσωρευτή όσο κρατιέται.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Κουμπί που μειώνει σταδιακά τον συσσωρευτή όσο κρατιέται</value></data>
@@ -2693,6 +2718,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>Νέα μακροεντολή</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Μακροεντολή {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Καταγραφή εναύσματος</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Εκτελέστε τις μία φορά στο χειριστήριο ή στο πληκτρολόγιο. Το Esc ή η Διακοπή τερματίζει την καταγραφή.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Καταγραφή ενεργειών</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Δεν έχει οριστεί. Κάντε κλικ στην «Καταγραφή».</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Κουμπί {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(κανένα)</value></data>
@@ -4937,7 +4964,7 @@
   <data name="GetProfiles_Community" xml:space="preserve"><value>Κοινότητα</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Εισαγωγή αρχείου</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Η αποθήκευση προσθέτει ένα κανονικό προφίλ που μπορείτε να επεξεργαστείτε.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Το καμίνι είναι κρύο</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Διαμορφώσεις κοινότητας</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Η περιήγηση στις διαμορφώσεις κοινότητας συνδέει το PadMorph απευθείας με το Steam, μόνο όταν κάνετε αναζήτηση και ποτέ κατά την εκκίνηση.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Ενεργοποίηση διαμορφώσεων κοινότητας</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Αναζήτηση παιχνιδιών</value></data>
@@ -6529,7 +6556,7 @@
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Εκκινεί αυτό το πρόγραμμα όταν φορτωθεί: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>Το reWASD απέκρυπτε αυτό το χειριστήριο από τα παιχνίδια. Ενεργοποιήστε την Απόκρυψη από τα παιχνίδια για αυτό στη σελίδα Συσκευές.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>Το PadMorph δεν έχει τέτοια ρύθμιση: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>Το reWASD εμπόδιζε την κίνηση του ποντικιού να φτάνει στα Windows. Το PadMorph κατακρατά πλήκτρα και κουμπιά του ποντικιού, όχι όμως την κίνηση, οπότε ο δείκτης εξακολουθεί να κινείται.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>Το reWASD εμπόδιζε την κίνηση του ποντικιού να φτάνει στα Windows. Για το ίδιο, ενεργοποιήστε το «Φραγή κίνησης ποντικιού» για το ποντίκι στη σελίδα συσκευών.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Ένα εικονικό χειριστήριο Xbox δεν έχει κίνηση. Επιλέξτε τύπο χειριστηρίου PlayStation ή Nintendo για να στείλετε κίνηση.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>Το DS4Windows επέστρεφε σε αυτό το προφίλ από το {0} με ένα κουμπί. Για να γίνει αυτό στο PadMorph, προσθέστε μια Συντόμευση προφίλ για αυτό το προφίλ στη σελίδα Προφίλ.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

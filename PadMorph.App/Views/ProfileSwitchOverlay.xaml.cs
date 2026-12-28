@@ -233,6 +233,17 @@ namespace PadMorph.Views
         /// green checkmark and disabled a red Cancel glyph, the traffic-light
         /// convention of Windows' own on-screen displays.</summary>
         public void ShowVCsToggle(bool enabled)
+            => ShowOnOff(enabled, enabled
+                ? Strings.Instance.Main_VCsEnabled
+                : Strings.Instance.Main_VCsDisabled);
+
+        /// <summary>The same flyout for Stop All Macros.</summary>
+        public void ShowMacrosStopped(bool stopped)
+            => ShowOnOff(!stopped, stopped
+                ? Strings.Instance.Main_MacrosStopped
+                : Strings.Instance.Main_MacrosResumed);
+
+        private void ShowOnOff(bool enabled, string text)
         {
             _dismissTimer.Stop();
             _initMonitorTimer.Stop();
@@ -246,9 +257,7 @@ namespace PadMorph.Views
             StatusIcon.Text = enabled ? VCsEnabledIcon : VCsDisabledIcon;
             var color = enabled ? EnabledGreen : DisabledRed;
             StatusIcon.Foreground = new SolidColorBrush(color);
-            StatusText.Text = enabled
-                ? Strings.Instance.Main_VCsEnabled
-                : Strings.Instance.Main_VCsDisabled;
+            StatusText.Text = text;
             Mirror(StatusText.Text, color);
 
             ShowFlyout();

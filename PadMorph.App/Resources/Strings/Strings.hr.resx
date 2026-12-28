@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Mehanizam zaustavljen</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Čekanje uređaja</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Pogreška virtualnog kontrolera</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Kovanje</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Pokrenuto</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Inicijalizacija</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Virtualni kontroleri omogućeni</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Virtualni kontroleri onemogućeni</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Koji pritisak igre vide kada se drže obje tipke para</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Drži mali otklon palice da igre i dalje prikazuju oznake kontrolera</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Kovanje</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Pokrenuto</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Uživo: {0} od {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Odaberite makro na popisu ili pritisnite + pokraj naslova Makroi da biste ga stvorili.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Sirovo</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Slojevi pomaka</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Obrnuto</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Vrh</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Hladno</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>U mirovanju</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Pregled</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Dodaci</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Dodatne značajke. Svaka ostaje po strani dok je ne uključite.</value></data>
@@ -2296,7 +2296,7 @@ Kopija prethodne verzije nalazi se u ovoj mapi: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Koliko se ulaz mora podići da bi se otpustio ili ponovno spustiti da bi se ponovno pritisnuo, kao postotak punog hoda. Primjenjuje se dok je ulaz izvan mrtve zone.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Postupno</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Obrni pri držanju</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Izravno - čita deskriptor izvora. Preklopno - jedan pritisak drži izlaz uključenim, a sljedeći ga otpušta. Rapid Trigger - izvan mrtve zone malo podizanje otpušta, a mali pritisak ponovno pritišće. Postupno - povećava ili smanjuje akumulator gumbima Gore/Dolje. Obrni pri držanju - obrće izlaz retka dok se drži modifikatorski gumb. Rampa - vremenska ovojnica osi (napad i otpuštanje) kojom upravljaju tipke smjera Gore/Dolje.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Izravno - čita deskriptor izvora. Preklopno - jedan pritisak drži izlaz uključenim, a sljedeći ga otpušta. Rapid Trigger - izvan mrtve zone malo podizanje otpušta, a mali pritisak ponovno pritišće. Postupno - povećava ili smanjuje akumulator gumbima Gore/Dolje. Obrni pri držanju - obrće izlaz retka dok se drži modifikatorski gumb. Rampa - vremenska ovojnica osi (napad i otpuštanje) kojom upravljaju tipke smjera Gore/Dolje. Turbo - Ponavlja radnje u intervalu ispod dok se pokretač drži. Pri dugom pritisku - Aktivira se jednom nakon što se pokretač neprekidno drži tijekom vremena držanja. Kraći pritisak ne radi ništa. Pri kratkom pritisku - Aktivira se jednom kada se pokretač otpusti prije isteka vremena držanja. Držanje dulje od praga ne aktivira ništa pa uparivanjem s Pri dugom pritisku na istom gumbu dobivate kratki pritisak naspram držanja. Pri dvostrukom pritisku - Aktivira se kada se pokretač pritisne dvaput unutar vremenskog okvira pritiska. Ako se pri drugom pritisku drži, ostaje aktivan do otpuštanja.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Gumb koji povećava akumulator dok se drži</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Gore: gumb koji povećava akumulator dok se drži.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Gumb koji smanjuje akumulator dok se drži</value></data>
@@ -4818,7 +4818,7 @@ PadMorph nije mogao zapisati pojedinosti u crash.log pokraj PadMorph.exe. Za pri
   <data name="GetProfiles_Community" xml:space="preserve"><value>Zajednica</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Uvezi datoteku</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Spremanjem se dodaje običan profil koji možete uređivati.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Kovačnica je hladna</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Konfiguracije zajednice</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Pregledavanje konfiguracija zajednice izravno povezuje PadMorph sa Steamom, i to samo kada pretražujete, nikad pri pokretanju.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Omogući konfiguracije zajednice</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Pretraži igre</value></data>

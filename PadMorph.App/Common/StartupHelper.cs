@@ -25,7 +25,7 @@ namespace PadMorph.Common
     ///
     /// <para>schtasks output is locale-dependent, so this helper drives it by
     /// exit code only (0 = task exists / created / deleted; non-zero = not
-    /// found or error). Same lesson as HM #17 and PadMorph #69: never grep
+    /// found or error). Same lesson as HM #17 and PadForge #69: never grep
     /// the human-readable text on a localized Windows install.</para>
     /// </summary>
     public static class StartupHelper
@@ -214,7 +214,9 @@ namespace PadMorph.Common
             {
                 var psi = new ProcessStartInfo
                 {
-                    FileName = "schtasks.exe",
+                    // By its full path: by name alone, a schtasks.exe left
+                    // beside PadMorph.exe would run, with PadMorph's rights.
+                    FileName = DriverInstaller.System32Tool("schtasks.exe"),
                     Arguments = arguments,
                     UseShellExecute = false,
                     RedirectStandardOutput = true,

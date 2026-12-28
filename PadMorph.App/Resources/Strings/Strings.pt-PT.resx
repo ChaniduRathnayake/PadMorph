@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Motor parado</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>A aguardar dispositivos</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Falha no comando virtual</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>A forjar</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Em execução</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>A inicializar</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Comandos virtuais ativados</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Comandos virtuais desativados</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Que pressão o jogo vê quando as duas teclas de um par estão premidas</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Mantém uma pequena deflexão do manípulo para os jogos continuarem a mostrar os ícones do comando</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>A forjar</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Em execução</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Ativos: {0} de {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Escolha uma macro na lista ou prima + ao lado de Macros para criar uma.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Bruto</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Camadas de shift</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Invertido</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Pico</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Frio</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Inativo</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Pré-visualização</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Extras</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Funcionalidades opcionais. Cada uma fica fora do caminho até a ativar.</value></data>
@@ -2296,7 +2296,7 @@ Existe uma cópia da versão anterior nesta pasta: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Quanto a entrada tem de subir para soltar, ou voltar a descer para premir novamente, em percentagem do seu curso total. Aplica-se enquanto a entrada se mantiver para lá da zona morta.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Incremental</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Inverter ao manter premido</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direto - lê o descritor de origem. Alternar - uma pressão mantém a saída ativa e a pressão seguinte solta-a. Rapid Trigger - para lá da zona morta, uma pequena subida solta e uma pequena descida volta a premir. Incremental - faz variar um acumulador através dos botões Cima/Baixo. Inverter ao manter premido - inverte a saída da linha enquanto um botão modificador estiver premido. Rampa - uma envolvente de eixo baseada no tempo (ataque e libertação) acionada pelas teclas de direção Cima/Baixo.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direto - lê o descritor de origem. Alternar - uma pressão mantém a saída ativa e a pressão seguinte solta-a. Rapid Trigger - para lá da zona morta, uma pequena subida solta e uma pequena descida volta a premir. Incremental - faz variar um acumulador através dos botões Cima/Baixo. Inverter ao manter premido - inverte a saída da linha enquanto um botão modificador estiver premido. Rampa - uma envolvente de eixo baseada no tempo (ataque e libertação) acionada pelas teclas de direção Cima/Baixo. Turbo - Repete as ações ao intervalo abaixo enquanto o acionador estiver premido. Em pressão longa - Dispara uma vez depois de o acionador ter estado continuamente premido durante o tempo de pressão. Um toque mais curto não faz nada. Em pressão curta - Dispara uma vez quando o acionador é solto antes de decorrer o tempo de pressão. Manter premido para lá do limiar não dispara nada, pelo que combiná-lo com “Em pressão longa” no mesmo botão permite distinguir entre toque e pressão longa. Em pressão dupla - Dispara quando o acionador é premido duas vezes dentro da janela de pressão. Se for mantido premido na segunda pressão, fica ativo até ser solto.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Botão que faz subir o acumulador enquanto estiver premido</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Cima: botão que faz subir o acumulador enquanto estiver premido.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Botão que faz descer o acumulador enquanto estiver premido</value></data>
@@ -4818,7 +4818,7 @@ O PadMorph não conseguiu escrever os detalhes em crash.log, junto a PadMorph.ex
   <data name="GetProfiles_Community" xml:space="preserve"><value>Comunidade</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Importar um ficheiro</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Ao guardar, adiciona-se um perfil normal que pode editar.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>A forja está fria</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Configurações da comunidade</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Explorar as configurações da comunidade liga o PadMorph diretamente ao Steam, apenas quando pesquisa e nunca no arranque.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Ativar configurações da comunidade</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Pesquisar jogos</value></data>

@@ -182,7 +182,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>引擎已停止</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>等待设备</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>虚拟控制器创建失败</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>活跃</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>运行中</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>正在初始化</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>虚拟控制器已启用</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>虚拟控制器已禁用</value></data>
@@ -306,6 +306,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>指定配置文件</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>显示或隐藏 PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>开启或关闭虚拟控制器</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>停止或恢复所有宏</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>显示或隐藏映射</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>宏已停止</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>宏已恢复</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>按 Ctrl+Alt+Del 时停止重映射</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del 会停止所有宏并关闭虚拟控制器。</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del 已停止重映射。重新开启虚拟控制器即可继续。</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>拦截鼠标移动</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>当映射读取此鼠标的移动时，让指针保持不动。所有鼠标都会被拦截，部分游戏仍能看到移动。</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>任意已连接设备</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0}（未连接）</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>“设备”页面上没有的设备</value></data>
@@ -1320,7 +1329,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>输入回弹多少即释放、再次按下多少即重新触发，以全行程的百分比表示。仅在输入越过死区时生效。</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>渐增</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>按住反转</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>直接 - 读取来源描述符。切换 - 按一次保持输出，再按一次释放。快速触发 - 越过死区后，稍微抬起即释放，稍微按下即再次触发。渐增 - 通过上/下按钮累加。按住反转 - 按住修改键时翻转该行输出。渐变 - 由上/下方向键驱动的基于时间的轴包络（起音与释音）。</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>直接 - 读取来源描述符。切换 - 按一次保持输出，再按一次释放。快速触发 - 越过死区后，稍微抬起即释放，稍微按下即再次触发。渐增 - 通过上/下按钮累加。按住反转 - 按住修改键时翻转该行输出。渐变 - 由上/下方向键驱动的基于时间的轴包络（起音与释音）。 Turbo - 按住触发器时，按下方间隔重复执行动作。 长按时 - 在触发器被连续按住达到保持时间后触发一次。更短的点按不起作用。 短按时 - 在保持时长到期前松开触发器时触发一次。按住超过阈值则不触发，因此与同一按钮的“长按时”搭配即可区分轻点与长按。 双击时 - 在连按时间内按下两次时触发。若第二次按住不放，将保持激活直到松开。</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>按住时向上累加的按钮</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>向上：按住时向上累加的按钮。</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>按住时向下累加的按钮</value></data>
@@ -1588,6 +1597,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>新建宏</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>宏 {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>录制触发器</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>在控制器或键盘上操作一次。按 Esc 或“停止”结束录制。</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>录制动作</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>未设置。点击录制</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>按钮 {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>（无）</value></data>
@@ -4056,7 +4067,7 @@ PadMorph 无法把详细信息写入 PadMorph.exe 旁边的 crash.log。要报�
   <data name="About_JoyconSinger" xml:space="preserve"><value>joycon-singer</value></data>
   <data name="About_JoyconSingerDesc" xml:space="preserve"><value>Joy-Con HD 振动线格式文档，由 Sergey004 提供。仅用于协议事实参考。</value></data>
   <data name="Dashboard_Slot" xml:space="preserve"><value>槽位</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>冷却</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>空闲</value></data>
   <data name="Devices_EmptyHint" xml:space="preserve"><value>选择一个设备以查看其设置并测试其输入。</value></data>
   <data name="Ds3Pair_NoRadio" xml:space="preserve"><value>没有可用的蓝牙适配器。请开启蓝牙后重试。配对仅用于无线连接，使用数据线时无需配对。</value></data>
   <data name="Ds3Pair_Failed" xml:space="preserve"><value>配对未完成。失败的步骤显示在上方。</value></data>
@@ -4069,7 +4080,7 @@ PadMorph 无法把详细信息写入 PadMorph.exe 旁边的 crash.log。要报�
   <data name="Ds3Pair_PackageRefused" xml:space="preserve"><value>Windows 拒绝了这台电脑上 PadMorph 的 USB 驱动程序，Windows 自带的 WinUSB 驱动程序也未能接管控制器。</value></data>
   <data name="Ds3Pair_Success" xml:space="preserve"><value>就绪。拔下控制器并按下 PS 键，它会出现在你的设备列表中。</value></data>
   <data name="Ds3Pair_Working" xml:space="preserve"><value>正在设置控制器。请保持 USB 连接。</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>锻造中</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>运行中</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>运行中：{0}/{1}</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>输出</value></data>
   <data name="Pad_Chip_Curve" xml:space="preserve"><value>曲线</value></data>
@@ -4119,6 +4130,22 @@ PadMorph 无法把详细信息写入 PadMorph.exe 旁边的 crash.log。要报�
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>一对按键同时按住时游戏看到哪个输入</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>保持摇杆轻微偏移，让游戏持续显示手柄提示</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>预览</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>手柄测试</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>按下每个按键，将两个摇杆各转一整圈，并扣下两个扳机。</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>连接手柄或键盘以进行测试。</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>引擎已关闭，因此不会读取任何输入。</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>所有已测试的部分都正常。</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} 自行再次按下。按键可能已磨损。</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} 自测试开始以来一直处于按下状态。</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>转一整圈，然后松开。</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>回中良好，各个方向都能到达边缘。</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>静止时偏离中心 {0}%。{1}% 的死区可以掩盖。</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>在最弱的方向只能到达 {0}%。</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>扣到底，然后松开。</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>可以扣到底并回到零。</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>只能到达 {0}%。</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>静止在 {0}%，而不是零。</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>附加功能</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>可选功能。每一项在你开启之前都不会打扰你。</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} / {1} 已开启</value></data>
@@ -4741,7 +4768,7 @@ PadMorph 无法把详细信息写入 PadMorph.exe 旁边的 crash.log。要报�
   <data name="GetProfiles_Community" xml:space="preserve"><value>社区</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>导入文件</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>保存后会添加一个可编辑的普通配置文件。</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>锻炉尚冷</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>社区配置</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>浏览社区配置时 PadMorph 才直接连接 Steam，仅在您搜索时连接，启动时绝不连接。</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>启用社区配置</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>搜索游戏</value></data>
@@ -6484,7 +6511,7 @@ PadMorph 无法把详细信息写入 PadMorph.exe 旁边的 crash.log。要报�
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>加载时会自动启动此程序：{0}。</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD 对游戏隐藏了此控制器。请在设备页面为它开启对游戏隐藏。</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph 没有这个设置：{0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD 阻止了鼠标移动传到 Windows。PadMorph 会拦截按键和鼠标按钮，但不拦截移动，因此指针仍会移动。</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD 阻止了鼠标移动传到 Windows。要达到同样效果，请在设备页面为鼠标开启“拦截鼠标移动”。</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Xbox 虚拟控制器没有体感。请选择 PlayStation 或 Nintendo 控制器类型来发送体感。</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows 曾通过一个按钮从 {0} 切换回此配置文件。要在 PadMorph 中实现这一点，请在配置文件页面为此配置文件添加一个配置文件快捷键。</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

@@ -47,6 +47,7 @@ namespace PadMorph.Search
             SearchPage.Window => "window",
             SearchPage.Home => "home",
             SearchPage.About => "about",
+            SearchPage.Tester => "tester",
             _ => "profiles",
         };
 

@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>အင်ဂျင် ရပ်ထားသည်</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>စက်ပစ္စည်းများကို စောင့်နေသည်</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>ဗာချွယ်ကွန်ထရိုလာ မအောင်မြင်ပါ</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>ပုံသွင်းနေသည်</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>လည်ပတ်နေသည်</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>စတင်ပြင်ဆင်နေသည်</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>ဗာချွယ်ကွန်ထရိုလာများ ဖွင့်ထားသည်</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>ဗာချွယ်ကွန်ထရိုလာများ ပိတ်ထားသည်</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>အတွဲတစ်ခု၏ ကီးနှစ်ခုလုံး ဖိထားချိန်တွင် ဂိမ်းမြင်ရမည့် နှိပ်ချက်</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>ဂိမ်းများက ကွန်ထရိုလာ ညွှန်ပြချက်များ ဆက်ပြစေရန် စတစ်ကို အနည်းငယ် တွန်းထားသည်</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>ပုံသွင်းနေသည်</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>လည်ပတ်နေသည်</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>အလုပ်လုပ်နေ: {0}/{1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>စာရင်းထဲရှိ မက်ခရိုတစ်ခုကို ရွေးပါ၊ သို့မဟုတ် အသစ်ဖန်တီးရန် “မက်ခရိုများ” ဘေးရှိ + ကို နှိပ်ပါ။</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>မူရင်း</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Shift အလွှာများ</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>ပြောင်းပြန်</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>အမြင့်ဆုံးမှတ်</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>အေးနေ</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>အားလပ်နေသည်</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>အစမ်းကြည့်</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>အပိုများ</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>ရွေးချယ်နိုင်သော လုပ်ဆောင်ချက်များ။ တစ်ခုချင်းစီသည် သင် မဖွင့်မချင်း မနှောင့်ယှက်ပါ။</value></data>
@@ -2295,7 +2295,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>လွှတ်ရန် ထည့်သွင်းမှု မည်မျှ ပြန်တက်ရမည်၊ သို့မဟုတ် ထပ်နှိပ်ရန် မည်မျှ ပြန်ဆင်းရမည်ကို အပြည့်ရွေ့လျားမှု၏ ရာခိုင်နှုန်းဖြင့် သတ်မှတ်သည်။ ထည့်သွင်းမှုသည် ဒက်ဇုန်ကို ကျော်နေစဉ် သက်ရောက်သည်။</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>အဆင့်လိုက်</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>ဖိထားစဉ် ပြောင်းပြန်လှန်</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>တိုက်ရိုက် - ရင်းမြစ်ကို တိုက်ရိုက် ဖတ်သည်။ အဖွင့်အပိတ် - တစ်ကြိမ်နှိပ်လျှင် အထွက်ကို ဖွင့်ထားပြီး နောက်တစ်ကြိမ်နှိပ်လျှင် လွှတ်သည်။ ရက်ပစ်ထရီဂါ - ဒက်ဇုန်ကျော်လျှင် အနည်းငယ် ပြန်တက်ခြင်းက လွှတ်ပြီး အနည်းငယ် ပြန်တွန်းခြင်းက ထပ်နှိပ်သည်။ အဆင့်လိုက် - အပေါ်/အောက် ခလုတ်များဖြင့် စုဆောင်းတန်ဖိုးကို တဖြည်းဖြည်း ပြောင်းသည်။ ဖိထားစဉ် ပြောင်းပြန်လှန် - မွမ်းမံခလုတ်ကို ဖိထားစဉ် အတန်း၏ အထွက်ကို ပြောင်းပြန်လှန်သည်။ တဖြည်းဖြည်းပြောင်း - အပေါ်/အောက် ဦးတည်ကီးများဖြင့် မောင်းသော အချိန်အခြေပြု ဝင်ရိုးပုံသဏ္ဌာန် (တက်ချိန်နှင့် ပြန်ကျချိန်)။</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>တိုက်ရိုက် - ရင်းမြစ်ကို တိုက်ရိုက် ဖတ်သည်။ အဖွင့်အပိတ် - တစ်ကြိမ်နှိပ်လျှင် အထွက်ကို ဖွင့်ထားပြီး နောက်တစ်ကြိမ်နှိပ်လျှင် လွှတ်သည်။ ရက်ပစ်ထရီဂါ - ဒက်ဇုန်ကျော်လျှင် အနည်းငယ် ပြန်တက်ခြင်းက လွှတ်ပြီး အနည်းငယ် ပြန်တွန်းခြင်းက ထပ်နှိပ်သည်။ အဆင့်လိုက် - အပေါ်/အောက် ခလုတ်များဖြင့် စုဆောင်းတန်ဖိုးကို တဖြည်းဖြည်း ပြောင်းသည်။ ဖိထားစဉ် ပြောင်းပြန်လှန် - မွမ်းမံခလုတ်ကို ဖိထားစဉ် အတန်း၏ အထွက်ကို ပြောင်းပြန်လှန်သည်။ တဖြည်းဖြည်းပြောင်း - အပေါ်/အောက် ဦးတည်ကီးများဖြင့် မောင်းသော အချိန်အခြေပြု ဝင်ရိုးပုံသဏ္ဌာန် (တက်ချိန်နှင့် ပြန်ကျချိန်)။ တာဘို - အစပျိုးခလုတ်ကို ဖိထားသရွေ့ အောက်ပါ ကြားကာလဖြင့် လုပ်ဆောင်ချက်များကို ထပ်ခါလုပ်သည်။ ကြာကြာနှိပ်သည့်အခါ - အစပျိုးခလုတ်ကို ဖိထားချိန်အတိုင်း ဆက်တိုက် ဖိထားပြီးနောက် တစ်ကြိမ် အလုပ်လုပ်သည်။ ထိုထက် တိုသော နှိပ်ခြင်းသည် ဘာမှ မလုပ်ပါ။ ခဏနှိပ်သည့်အခါ - ဖိထားချိန် မကုန်မီ အစပျိုးခလုတ်ကို လွှတ်လိုက်လျှင် တစ်ကြိမ် အလုပ်လုပ်သည်။ စတင်တန်ဖိုးကို ကျော်၍ ဖိထားလျှင် ဘာမှ အလုပ်မလုပ်သောကြောင့် ခလုတ်တစ်ခုတည်းပေါ်တွင် “ကြာကြာနှိပ်သည့်အခါ” နှင့် တွဲသုံးလျှင် ခဏနှိပ်ခြင်းနှင့် ဖိထားခြင်းကို ခွဲခြားနိုင်သည်။ နှစ်ချက်နှိပ်သည့်အခါ - နှိပ်ချိန်ကာလအတွင်း အစပျိုးခလုတ်ကို နှစ်ကြိမ် နှိပ်လျှင် အလုပ်လုပ်သည်။ ဒုတိယအကြိမ် နှိပ်ပြီး ဖိထားလျှင် လွှတ်သည်အထိ ဆက်အသက်ဝင်နေသည်။</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>ဖိထားစဉ် စုဆောင်းတန်ဖိုးကို အပေါ်သို့ တိုးပေးသော ခလုတ်</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>အပေါ်: ဖိထားစဉ် စုဆောင်းတန်ဖိုးကို အပေါ်သို့ တိုးပေးသော ခလုတ်။</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>ဖိထားစဉ် စုဆောင်းတန်ဖိုးကို အောက်သို့ လျှော့ပေးသော ခလုတ်</value></data>
@@ -4812,7 +4812,7 @@ PadMorph သည် အသေးစိတ်များကို PadMorph.exe �
   <data name="GetProfiles_Community" xml:space="preserve"><value>အသိုင်းအဝိုင်း</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>ဖိုင် တင်သွင်းရန်</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>သိမ်းဆည်းလျှင် သင် တည်းဖြတ်နိုင်သော သာမန်ပရိုဖိုင်တစ်ခု ထပ်တိုးသည်။</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>ပန်းပဲဖို အေးနေသည်</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>အသိုင်းအဝိုင်း ဖွဲ့စည်းပုံများ</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>အသိုင်းအဝိုင်း ဖွဲ့စည်းပုံများကို ရှာဖွေကြည့်ရှုခြင်းသည် PadMorph ကို Steam သို့ တိုက်ရိုက် ချိတ်ဆက်စေသည်။ သင် ရှာဖွေသည့်အခါမှသာ ချိတ်ဆက်ပြီး စတင်ဖွင့်ချိန်တွင် ဘယ်တော့မှ မချိတ်ဆက်ပါ။</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>အသိုင်းအဝိုင်း ဖွဲ့စည်းပုံများကို ဖွင့်ရန်</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>ဂိမ်းများ ရှာရန်</value></data>

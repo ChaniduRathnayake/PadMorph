@@ -100,6 +100,7 @@ If nothing explains it, ask the user to show the problem while you call record_p
         {
             ("Home", "What runs now: the engine, the virtual controllers with their devices, and the extras that are on."),
             ("Devices", "Every device PadMorph reads, with its inputs live, its features, hiding it from games (HidHide, Use Only in PadMorph) and its lighting and feedback."),
+            ("Controller Tester", "One controller or keyboard under test: which buttons work, buttons that repeat by themselves, how the sticks center and reach, and how far the triggers pull."),
             ("Controller pages", "One per virtual controller, in the sidebar: its type and preset, the devices assigned, mapping rows, sticks and triggers, motion and touch, force feedback, macros, menus and shift layers."),
             ("Profiles", "The profiles, which game files switch to each, External Control and importing profiles."),
             ("Extras", "Features beside mapping, each with its own page: web controller, head tracking, game telemetry, chat, Remote Link, the motion server, game mods, overlays, the crosshair, the magnifier, Automation and Plugins."),

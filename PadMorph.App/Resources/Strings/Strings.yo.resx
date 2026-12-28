@@ -143,7 +143,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Ẹ́ńjìnnì ti dúró</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>A ń dúró de àwọn ẹ̀rọ</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Ẹ̀rọ ìdarí àfarawé kùnà</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Ń rọ</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Ń ṣiṣẹ́</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Ó ń bẹ̀rẹ̀</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Àwọn ẹ̀rọ ìdarí àfarawé ń ṣiṣẹ́</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>A ti dá àwọn ẹ̀rọ ìdarí àfarawé dúró</value></data>
@@ -275,7 +275,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Títẹ̀ tí àwọn eré ń rí nígbà tí a bá di kọ́kọ́rọ́ méjèèjì nínú àwọn méjì kan mú</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Ó ń di ìtẹ̀sí ọ̀pá kékeré kan mú kí àwọn eré máa fi àmì ẹ̀rọ ìdarí hàn</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Ń rọ</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Ń ṣiṣẹ́</value></data>
   <data name="Dashboard_Port" xml:space="preserve"><value>Pọ́ọ̀tì</value></data>
   <data name="Dashboard_WebControllerPort" xml:space="preserve"><value>Pọ́ọ̀tì ẹ̀rọ ìdarí wẹ́ẹ̀bù</value></data>
   <data name="Dashboard_MotionServerPort" xml:space="preserve"><value>Pọ́ọ̀tì olupin ìṣípòpadà</value></data>
@@ -4140,7 +4140,7 @@ PadMorph kò lè kọ àwọn àlàyé sínú crash.log lẹ́gbẹ̀ẹ́ PadMo
   <data name="GetProfiles_Community" xml:space="preserve"><value>Àwùjọ</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Gbé fáìlì wọlé</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Fífi pamọ́ yóò ṣàfikún profaili lásán tí o lè ṣàtúnṣe.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Ilé àgbẹ̀dẹ ti tutù</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Àwọn config àwùjọ</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Wíwo àwọn config àwùjọ ń so PadMorph mọ́ Steam tààrà, nígbà tí o bá ń wá nìkan, kì í ṣe nígbà ìbẹ̀rẹ̀ rárá.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Mú àwọn config àwùjọ ṣiṣẹ́</value></data>
   <data name="Workshop_Becomes" xml:space="preserve"><value>Yóò di</value></data>

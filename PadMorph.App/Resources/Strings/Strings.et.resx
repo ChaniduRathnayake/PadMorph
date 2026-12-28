@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Mootor peatatud</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Seadmete ootamine</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Virtuaalse kontrolleri tõrge</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Sepistab</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Töötab</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Ettevalmistamine</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Virtuaalsed kontrollerid lubatud</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Virtuaalsed kontrollerid keelatud</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Millist vajutust mäng näeb, kui paari mõlemad klahvid on all</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Hoiab kangi veidi kõrvale, et mängud näitaksid kontrolleri viipasid</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Sepistab</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Töötab</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Töös {0} / {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Valige loendist makro või vajutage uue loomiseks nuppu + pealkirja Makrod kõrval.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Toores</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Nihkekihid</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Ümberpööratud</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Tipp</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Külm</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Ootel</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Eelvaade</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Lisad</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Valikulised funktsioonid. Igaüks püsib tagaplaanil, kuni selle sisse lülitate.</value></data>
@@ -2291,7 +2291,7 @@ Eelmise versiooni koopia on selles kaustas: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Kui palju peab sisend tõusma, et vabastada, või uuesti alla liikuma, et jälle vajutada, protsendina täiskäigust. Kehtib seni, kuni sisend jääb surnud tsoonist kaugemale.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Järkjärguline</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Pööra hoidmisel ümber</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Otsene – loeb allika kirjeldajat. Lülitus – üks vajutus hoiab väljundi sees ja järgmine vajutus vabastab selle. Rapid Trigger – surnud tsoonist kaugemal vabastab väike tõus ja väike surumine vajutab uuesti. Järkjärguline – muudab akumulaatori väärtust nuppudega Üles/Alla. Pööra hoidmisel ümber – pöörab rea väljundi ümber, kuni modifikaatornuppu hoitakse all. Ramp – ajapõhine telje mähisjoon (tõus ja vabastus), mida juhivad suunaklahvid Üles/Alla.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Otsene – loeb allika kirjeldajat. Lülitus – üks vajutus hoiab väljundi sees ja järgmine vajutus vabastab selle. Rapid Trigger – surnud tsoonist kaugemal vabastab väike tõus ja väike surumine vajutab uuesti. Järkjärguline – muudab akumulaatori väärtust nuppudega Üles/Alla. Pööra hoidmisel ümber – pöörab rea väljundi ümber, kuni modifikaatornuppu hoitakse all. Ramp – ajapõhine telje mähisjoon (tõus ja vabastus), mida juhivad suunaklahvid Üles/Alla. Turbo - Kordab toiminguid alloleva intervalliga seni, kuni käivitajat hoitakse all. Pikal vajutusel - Käivitub üks kord, kui käivitajat on hoitud järjest hoidmisaja jooksul. Lühem vajutus ei tee midagi. Lühikesel vajutusel - Käivitub üks kord, kui käivitaja vabastatakse enne hoidmisaja möödumist. Lävest kauem hoidmine ei käivita midagi, nii et kui kasutate seda koos valikuga Pikal vajutusel samal nupul, saate eristada lühikest ja pikka vajutust. Topeltvajutusel - Käivitub, kui käivitajat vajutatakse vajutusakna jooksul kaks korda. Kui teisel vajutusel hoitakse all, jääb see aktiivseks kuni vabastamiseni.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Nupp, mis allhoidmisel suurendab akumulaatori väärtust</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Üles: nupp, mis allhoidmisel suurendab akumulaatori väärtust.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Nupp, mis allhoidmisel vähendab akumulaatori väärtust</value></data>
@@ -4813,7 +4813,7 @@ PadMorph ei saanud üksikasju faili crash.log kirjutada kausta, kus asub PadMorp
   <data name="GetProfiles_Community" xml:space="preserve"><value>Kogukond</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Impordi fail</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Salvestamine lisab tavalise profiili, mida saate muuta.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Ääs on külm</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Kogukonna konfiguratsioonid</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Kogukonna konfiguratsioonide sirvimine ühendab PadMorph'i otse Steamiga, ainult otsimisel ja mitte kunagi käivitamisel.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Luba kogukonna konfiguratsioonid</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Otsi mänge</value></data>

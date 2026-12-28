@@ -9,7 +9,7 @@ namespace PadMorph.Search
     /// <summary>The pages Search reads. A dialog's markup (#600) and the
     /// window's own parts, the tray menu among them, follow the five pages.
     /// Append-only.</summary>
-    internal enum SearchPage { Pad, Settings, Extras, Devices, Profiles, Dialog, Window, Home, About }
+    internal enum SearchPage { Pad, Settings, Extras, Devices, Profiles, Dialog, Window, Home, About, Tester }
 
     /// <summary>How an entry's label is shown on its page, so the locator
     /// looks only at that kind of element.</summary>

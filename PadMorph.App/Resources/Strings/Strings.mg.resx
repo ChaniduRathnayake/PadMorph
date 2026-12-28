@@ -134,7 +134,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Najanona ny motera</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Miandry fitaovana</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Tsy nety ny contrôleur virtoaly</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Manefy</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Mandeha</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Manomana</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Alefa ny contrôleur virtoaly</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Tsy alefa ny contrôleur virtoaly</value></data>
@@ -1398,7 +1398,7 @@ Ao amin'ity lahatahiry ity ny dika mitovy amin'ny version teo aloha: {1}</value>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Ny halavirana tokony hiakaran'ny fampidirana vao alefa, na hidinany indray vao tsindriana indray, amin'ny isan-jato amin'ny diany manontolo. Mihatra izany raha mbola mihoatra ny deadzone ny fampidirana.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Mitombo tsikelikely</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Avadika rehefa tazomina</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Mivantana: mamaky ny descripteur loharano. Mifamadika: ny fanindriana iray mitazona ny vokatra ho mandeha ary ny manaraka manafoana azy. Gâchette haingana: rehefa mihoatra ny deadzone, ny fiakarana kely dia mamela ary ny fanosehana kely dia manindry indray. Mitombo tsikelikely: manova tsikelikely accumulator amin'ny alalan'ny bokotra Miakatra/Midina. Avadika rehefa tazomina: mamadika ny vokatry ny andalana raha tazomina ny bokotra modifier. Ramp: envelope axe mifototra amin'ny fotoana (attack sy release) entin'ny bokotra lalana Miakatra/Midina.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Mivantana: mamaky ny descripteur loharano. Mifamadika: ny fanindriana iray mitazona ny vokatra ho mandeha ary ny manaraka manafoana azy. Gâchette haingana: rehefa mihoatra ny deadzone, ny fiakarana kely dia mamela ary ny fanosehana kely dia manindry indray. Mitombo tsikelikely: manova tsikelikely accumulator amin'ny alalan'ny bokotra Miakatra/Midina. Avadika rehefa tazomina: mamadika ny vokatry ny andalana raha tazomina ny bokotra modifier. Ramp: envelope axe mifototra amin'ny fotoana (attack sy release) entin'ny bokotra lalana Miakatra/Midina. Turbo - Averiny isaky ny elanelam-potoana etsy ambany ny hetsika raha mbola tazomina ny trigger. Amin'ny tsindry maharitra - Miasa indray mandeha rehefa voatazona tsy tapaka mandritra ny fotoana fitazonana ny trigger. Tsy manao na inona na inona ny tsindry fohy kokoa. On Short Press - the output comes on briefly when the input is let go before the hold time. On Double Press - the output comes on for the second of two quick presses.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Bokotra mampiakatra ny accumulator raha tazomina</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Miakatra: bokotra mampiakatra ny accumulator raha tazomina.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Bokotra mampidina ny accumulator raha tazomina</value></data>
@@ -4298,7 +4298,7 @@ Tianao ve hesorin'ny PadMorph izy ireo izao? Mila zon'ny mpitantana izany ary me
   <data name="Search_WhereSeparator" xml:space="preserve"><value>, </value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Izay fanindriana hitan'ny lalao rehefa samy tazomina ny bokotra fitendry roa</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Mitazona deflection kely amin'ny stick mba hampisehoan'ny lalao foana ny famantarana contrôleur</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Manefy</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Mandeha</value></data>
   <data name="Pad_LockFeedback_FoldHint" xml:space="preserve"><value>Famantarana rehefa tonga amin'ny fetrany ny familiana</value></data>
   <data name="Pad_Steering_LockFeedback_Subtitle" xml:space="preserve"><value>Rehefa tonga amin'ny fetra feno ny stick ao amin'ny fomba familiana, ny fidirana Fitongilanana fihetsehana na ny fidirana Mouse Travel, misy famantarana (vibration, trigger na lightbar) mba hahatsapanao ny fetra. Tsy mandeha avokoa par défaut.</value></data>
   <data name="Pad_Steering_Lock_Rumble" xml:space="preserve"><value>Pulse vibration amin'ny fetra</value></data>
@@ -4733,7 +4733,7 @@ Tianao ve hesorin'ny PadMorph izy ireo izao? Mila zon'ny mpitantana izany ary me
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Layer Shift</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Avadika</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Tampony</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Mangatsiaka</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Tsy miasa</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Topi-maso</value></data>
   <data name="Pad_Audio_Crossfeed_Bs2bDefault" xml:space="preserve"><value>Fototra bs2b</value></data>
   <data name="Pad_Audio_Reset_CrossfeedCut" xml:space="preserve"><value>Averina ny cutoff</value></data>

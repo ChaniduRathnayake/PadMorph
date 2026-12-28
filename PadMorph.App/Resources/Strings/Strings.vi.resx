@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Bộ máy đã dừng</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Đang chờ thiết bị</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Tay cầm ảo gặp lỗi</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Đang rèn</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Đang chạy</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Đang khởi tạo</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Đã bật tay cầm ảo</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Đã tắt tay cầm ảo</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Hồ sơ cụ thể</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Hiện hoặc ẩn PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Bật hoặc tắt các tay cầm ảo</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Dừng hoặc tiếp tục mọi macro</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Hiện hoặc ẩn ánh xạ</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Đã dừng macro</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Đã tiếp tục macro</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Dừng ánh xạ lại khi nhấn Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del dừng mọi macro và tắt các tay cầm ảo.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del đã dừng ánh xạ lại. Bật lại các tay cầm ảo để tiếp tục.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Chặn chuyển động chuột</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Giữ con trỏ đứng yên khi một ánh xạ đọc chuyển động của chuột này. Mọi chuột đều bị chặn, và một số trò chơi vẫn thấy chuyển động.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Bất kỳ thiết bị nào đã kết nối</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (chưa kết nối)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Một thiết bị không có trên trang Thiết bị</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Game thấy lần nhấn nào khi giữ cả hai phím của một cặp</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Giữ cần analog lệch nhẹ để game luôn hiện gợi ý tay cầm</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Đang rèn</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Đang chạy</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Chạy: {0} trên {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Chọn một macro trong danh sách, hoặc nhấn + bên cạnh Macro để tạo mới.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Thô</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Lớp Shift</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Đảo ngược</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Đỉnh</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Nguội</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Nhàn rỗi</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Xem trước</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Kiểm tra tay cầm</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Nhấn mọi nút, xoay cả hai cần đủ một vòng và bóp cả hai cò.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Kết nối tay cầm hoặc bàn phím để kiểm tra.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Bộ máy đang tắt nên không đọc được gì.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Mọi thứ đã kiểm tra đều hoạt động.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} tự nhấn lại. Nút có thể đã mòn.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} bị giữ từ khi bắt đầu kiểm tra.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Xoay đủ một vòng rồi thả ra.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Về giữa tốt và chạm mép ở mọi hướng.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>Nằm lệch tâm {0}%. Vùng chết {1}% sẽ che đi.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Chỉ đạt {0}% ở hướng yếu nhất.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Bóp hết cỡ rồi thả ra.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Bóp được hết cỡ và trở về 0.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Chỉ đạt {0}%.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>Nằm ở {0}% thay vì 0.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Tiện ích</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Các tính năng tùy chọn. Mỗi tính năng nằm yên cho đến khi bạn bật nó.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} trên {1} đang bật</value></data>
@@ -2425,7 +2450,7 @@ Bản sao của phiên bản trước nằm trong thư mục này: {1}</value></
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Đầu vào phải nhả lên bao xa để thả, hoặc nhấn xuống lại bao xa để nhấn lần nữa, tính theo phần trăm hành trình đầy đủ của nó. Áp dụng khi đầu vào vẫn nằm ngoài vùng chết.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Tăng giảm dần</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Đảo ngược khi giữ</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Trực tiếp - đọc bộ mô tả nguồn. Bật/tắt - một lần nhấn giữ đầu ra ở trạng thái bật và lần nhấn kế tiếp thả nó ra. Rapid Trigger - ngoài vùng chết, nhả lên một chút sẽ thả và nhấn xuống một chút sẽ nhấn lại. Tăng giảm dần - thay đổi dần một bộ tích lũy bằng các nút Lên/Xuống. Đảo ngược khi giữ - đảo đầu ra của hàng khi một nút bổ trợ được giữ. Dốc - một đường bao trục theo thời gian (tăng và thả) được điều khiển bằng các phím hướng Lên/Xuống.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Trực tiếp - đọc bộ mô tả nguồn. Bật/tắt - một lần nhấn giữ đầu ra ở trạng thái bật và lần nhấn kế tiếp thả nó ra. Rapid Trigger - ngoài vùng chết, nhả lên một chút sẽ thả và nhấn xuống một chút sẽ nhấn lại. Tăng giảm dần - thay đổi dần một bộ tích lũy bằng các nút Lên/Xuống. Đảo ngược khi giữ - đảo đầu ra của hàng khi một nút bổ trợ được giữ. Dốc - một đường bao trục theo thời gian (tăng và thả) được điều khiển bằng các phím hướng Lên/Xuống. Turbo - Lặp lại các hành động theo khoảng thời gian bên dưới chừng nào bộ kích hoạt còn được giữ. Khi nhấn lâu - Kích hoạt một lần sau khi bộ kích hoạt được giữ liên tục trong thời gian giữ. Một lần nhấn ngắn hơn không làm gì. Khi nhấn ngắn - Kích hoạt một lần khi bộ kích hoạt được thả trước khi hết thời gian giữ. Giữ quá ngưỡng sẽ không kích hoạt gì, nên dùng cặp với Khi nhấn lâu trên cùng một nút sẽ phân biệt được nhấn nhanh và giữ. Khi nhấn đúp - Kích hoạt khi bộ kích hoạt được nhấn hai lần trong khoảng thời gian nhấn. Nếu giữ ở lần nhấn thứ hai, nó vẫn hoạt động cho đến khi thả.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Nút làm bộ tích lũy tăng dần khi được giữ</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Lên: nút làm bộ tích lũy tăng dần khi được giữ.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Nút làm bộ tích lũy giảm dần khi được giữ</value></data>
@@ -2693,6 +2718,8 @@ Bản sao của phiên bản trước nằm trong thư mục này: {1}</value></
   <data name="Macro_NewMacro" xml:space="preserve"><value>Macro mới</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Macro {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Ghi bộ kích hoạt</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Thực hiện một lần trên tay cầm hoặc bàn phím. Esc hoặc Dừng sẽ kết thúc ghi.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Ghi hành động</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Chưa đặt. Hãy nhấp Ghi.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Nút {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(không có)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph không ghi được chi tiết vào crash.log cạnh PadMorph.exe. Đ�
   <data name="GetProfiles_Community" xml:space="preserve"><value>Cộng đồng</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Nhập tệp</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Lưu sẽ thêm một hồ sơ thông thường mà bạn có thể chỉnh sửa.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Lò rèn đang nguội</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Cấu hình cộng đồng</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Việc duyệt cấu hình cộng đồng kết nối PadMorph trực tiếp đến Steam, chỉ khi bạn tìm kiếm, không bao giờ lúc khởi động.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Bật cấu hình cộng đồng</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Tìm trò chơi</value></data>
@@ -6529,7 +6556,7 @@ Bạn có muốn PadMorph gỡ cài đặt chúng ngay bây giờ không? Việc
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Hồ sơ tự khởi chạy chương trình này khi được tải: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD đã ẩn tay cầm này khỏi trò chơi. Hãy bật Ẩn khỏi trò chơi cho tay cầm này trên trang Thiết bị.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph không có thiết lập như vậy: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD đã chặn chuyển động chuột không đến được Windows. PadMorph chặn phím và nút chuột nhưng không chặn chuyển động, nên con trỏ vẫn di chuyển.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD đã chặn chuyển động chuột không đến được Windows. Để làm như vậy, hãy bật “Chặn chuyển động chuột” cho chuột trên trang thiết bị.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Tay cầm ảo Xbox không có chuyển động. Hãy chọn loại tay cầm PlayStation hoặc Nintendo để gửi chuyển động.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows đã quay lại hồ sơ này từ {0} bằng một nút. Để làm điều đó trong PadMorph, hãy thêm một Lối tắt hồ sơ cho hồ sơ này trên trang Hồ sơ.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

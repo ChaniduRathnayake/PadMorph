@@ -408,6 +408,24 @@ namespace PadMorph.Views
             vm.PickedTarget = null;
         }
 
+        /// <summary>While a macro records its steps, a key is input to record:
+        /// Space must not press the Stop it stands on, nor Tab move away. The
+        /// recorder reads the keys itself, Esc included.</summary>
+        protected override void OnPreviewKeyDown(KeyEventArgs e)
+        {
+            if (RecordsSteps()) e.Handled = true;
+            base.OnPreviewKeyDown(e);
+        }
+
+        protected override void OnPreviewKeyUp(KeyEventArgs e)
+        {
+            if (RecordsSteps()) e.Handled = true;
+            base.OnPreviewKeyUp(e);
+        }
+
+        private bool RecordsSteps()
+            => DataContext is PadViewModel vm && vm.Macros.Any(m => m.IsRecordingSteps);
+
         /// <summary>Escape lets go of the picked control, for a hand on the
         /// keyboard. Not while a control records: a key may be the input it
         /// waits for. Not from a box being typed into either: the box is in
@@ -3882,6 +3900,7 @@ namespace PadMorph.Views
                 pasted.Add(rc);
             }
 
+            if (string.Equals(pad.ActiveLayerMask, mask, StringComparison.Ordinal)) pad.MappingEditCallback?.Invoke();
             // The swap itself. Everything above built the replacement off to
             // the side; this is the single point where the poll thread's view
             // changes, and it changes from one complete list to another.
@@ -3910,6 +3929,7 @@ namespace PadMorph.Views
             var slotMs = GetSlotMappingSet(_currentPadVm.PadIndex);
             if (slotMs?.Rows == null) return;
 
+            if (string.Equals(_currentPadVm.ActiveLayerMask, mask, StringComparison.Ordinal)) _currentPadVm.MappingEditCallback?.Invoke();
             // Reference swap, same reason as the paste handler above.
             slotMs.Rows = slotMs.Rows.FindAll(
                 r => !(r != null && string.Equals(r.LayerMask, mask, StringComparison.Ordinal)));
@@ -4586,6 +4606,17 @@ namespace PadMorph.Views
         /// first.</summary>
         private void MappingsTabRoot_PreviewKeyDown(object sender, System.Windows.Input.KeyEventArgs e)
         {
+            // Ctrl+Z puts back the last mapping edit. A text box being typed
+            // in undoes its own typing first.
+            if (e.Key == System.Windows.Input.Key.Z
+                && System.Windows.Input.Keyboard.Modifiers == System.Windows.Input.ModifierKeys.Control
+                && !(e.OriginalSource is System.Windows.Controls.Primitives.TextBoxBase { CanUndo: true })
+                && DataContext is PadViewModel undo && undo.CanUndoMapping)
+            {
+                undo.UndoMappingCommand.Execute(null);
+                e.Handled = true;
+                return;
+            }
             if (e.Key == System.Windows.Input.Key.F
                 && (System.Windows.Input.Keyboard.Modifiers & System.Windows.Input.ModifierKeys.Control) != 0)
             {
@@ -6263,6 +6294,7 @@ namespace PadMorph.Views
         string oldKind = mi.PrimaryKindSource?.DescriptorKind ?? "Direct";
         int oldRapidTriggerDistance = mi.PrimaryKindSource?.ParamRapidTriggerDistance
             ?? PadMorph.Engine.Data.MappingSource.DefaultRapidTriggerDistance;
+        int oldPressMs = mi.PrimaryKindSource?.StoredPressMs ?? 0;
         bool demote = !primaryIsCloneDevice && !string.IsNullOrEmpty(oldDesc)
             && !string.IsNullOrEmpty(oldGuid);
 
@@ -6320,6 +6352,7 @@ namespace PadMorph.Views
                     MouseCursorSensitivity = oldMouseCursorSensitivity,
                     IrPointerSensitivity = oldIrPointerSensitivity,
                     ParamRapidTriggerDistance = oldRapidTriggerDistance,
+                    ParamPressMs = oldPressMs,
                 };
                 // The Steer input first, as a load reads a gate
                 // before the settings that go with it.

@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Motor aturat</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Esperant dispositius</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Ha fallat el comandament virtual</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Forjant</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>En execució</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Inicialitzant</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Comandaments virtuals activats</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Comandaments virtuals desactivats</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Perfil concret</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Mostra o amaga PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Activa o desactiva tots els comandaments virtuals</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Atura o reprèn totes les macros</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Mostra o amaga les assignacions</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Macros aturades</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Macros represes</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Atura la reassignació amb Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del atura totes les macros i desactiva els comandaments virtuals.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del ha aturat la reassignació. Torna a activar els comandaments virtuals per continuar.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Bloqueja el moviment del ratolí</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Manté el punter quiet mentre una assignació llegeix el moviment d’aquest ratolí. Bloqueja tots els ratolins, i alguns jocs encara veuen el moviment.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Qualsevol dispositiu connectat</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (no connectat)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Un dispositiu que no és a la pàgina Dispositius</value></data>
@@ -424,13 +433,29 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Quina pulsació veuen els jocs quan es mantenen premudes les dues tecles d'un parell</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Manté una petita desviació de la palanca perquè els jocs mostrin les indicacions del comandament</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Forjant</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>En execució</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>En viu: {0} de {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Selecciona una macro de la llista o prem + al costat de Macros per crear-ne una.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Brut</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>Sortida</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Freda</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Inactiu</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Previsualització</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Prova del comandament</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Prem tots els botons, fes un cercle complet amb els dos sticks i prem els dos gallets.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Connecta un comandament o un teclat per provar-lo.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>El motor està aturat i no es llegeix res.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Tot el que s’ha provat funciona.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} s’ha tornat a prémer sol. Pot ser que el botó estigui gastat.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} està premut des que ha començat la prova.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Fes-lo girar en un cercle complet i deixa’l anar.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Es centra bé i arriba a la vora pertot.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>En repòs queda a un {0}% del centre. Una zona morta del {1}% ho amaga.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Només arriba al {0}% en la direcció més feble.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Prem-lo fins al fons i deixa’l anar.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Arriba fins al fons i torna a zero.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Només arriba al {0}%.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>En repòs queda al {0}% en lloc de zero.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Extres</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Funcions opcionals. Cadascuna es manté apartada fins que l'actives.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} de {1} activats</value></data>
@@ -2292,7 +2317,7 @@ Hi ha una còpia de la versió anterior en aquesta carpeta: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Quant ha de pujar l'entrada per deixar anar, o tornar a baixar per tornar a prémer, com a percentatge del seu recorregut complet. S'aplica mentre l'entrada es manté més enllà de la zona morta.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Incremental</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Inverteix en mantenir premut</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Directe: llegeix el descriptor de la font. Commutació: una pulsació manté la sortida activada i la següent la deixa anar. Rapid Trigger: més enllà de la zona morta, una petita pujada deixa anar i una petita pressió torna a prémer. Incremental: fa variar un acumulador amb els botons Amunt/Avall. Inverteix en mantenir premut: inverteix la sortida de la fila mentre es manté premut un botó modificador. Rampa: una envolupant d'eix basada en el temps (atac i alliberament) controlada amb les tecles de direcció Amunt/Avall.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Directe: llegeix el descriptor de la font. Commutació: una pulsació manté la sortida activada i la següent la deixa anar. Rapid Trigger: més enllà de la zona morta, una petita pujada deixa anar i una petita pressió torna a prémer. Incremental: fa variar un acumulador amb els botons Amunt/Avall. Inverteix en mantenir premut: inverteix la sortida de la fila mentre es manté premut un botó modificador. Rampa: una envolupant d'eix basada en el temps (atac i alliberament) controlada amb les tecles de direcció Amunt/Avall. Turbo - Repeteix les accions amb l'interval de sota mentre es manté premut l'activador. En fer una pulsació llarga - S'activa un cop després que l'activador s'hagi mantingut premut de manera contínua durant el temps de retenció. Un toc més curt no fa res. En fer una pulsació curta - S'activa un cop quan es deixa anar l'activador abans que passi el temps de retenció. Mantenir-lo premut més enllà del llindar no activa res, de manera que, combinat amb En fer una pulsació llarga al mateix botó, permet distingir entre tocar i mantenir premut. En fer una pulsació doble - S'activa quan l'activador es prem dues vegades dins de la finestra de pulsació. Si es manté premut a la segona pulsació, continua actiu fins que es deixa anar.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Botó que fa pujar l'acumulador mentre es manté premut</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Amunt: botó que fa pujar l'acumulador mentre es manté premut.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Botó que fa baixar l'acumulador mentre es manté premut</value></data>
@@ -2560,6 +2585,8 @@ Hi ha una còpia de la versió anterior en aquesta carpeta: {1}</value></data>
   <data name="Macro_NewMacro" xml:space="preserve"><value>Macro nova</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Macro {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Enregistra l'activador</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Fes-les una vegada amb el comandament o el teclat. Esc o Atura acaba l'enregistrament.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Enregistra accions</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>No definit. Fes clic a Enregistra.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Botó {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(cap)</value></data>
@@ -4814,7 +4841,7 @@ PadMorph no ha pogut escriure els detalls a crash.log al costat de PadMorph.exe.
   <data name="GetProfiles_Community" xml:space="preserve"><value>Comunitat</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Importa un fitxer</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>En desar, s'afegeix un perfil normal que pots editar.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>La forja és freda</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Configuracions de la comunitat</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Explorar les configuracions de la comunitat connecta PadMorph directament a Steam, només quan fas una cerca i mai en iniciar-se.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Activa les configuracions de la comunitat</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Cerca jocs</value></data>
@@ -6499,7 +6526,7 @@ Vols que PadMorph els desinstal·li ara? Cal elevar els permisos i pot trigar un
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Inicia aquest programa quan es carrega: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD amagava aquest comandament als jocs. Activa Amaga als jocs per a ell a la pàgina Dispositius.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph no té aquesta opció: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD impedia que el moviment del ratolí arribés a Windows. PadMorph reté tecles i botons del ratolí però no el moviment, de manera que el punter es continua movent.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD impedia que el moviment del ratolí arribés a Windows. Per fer el mateix, activa «Bloqueja el moviment del ratolí» per al ratolí a la pàgina de dispositius.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Un comandament virtual Xbox no té moviment. Tria un tipus de comandament PlayStation o Nintendo per enviar moviment.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows tornava a aquest perfil des de {0} amb un botó. Per fer-ho a PadMorph, afegeix una Drecera de perfil per a aquest perfil a la pàgina Perfils.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve"><value>Quadrícula</value></data>

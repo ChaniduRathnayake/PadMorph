@@ -1716,7 +1716,7 @@ Ang kopya sa miaging bersyon anaa niini nga folder: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance" xml:space="preserve"><value>Gilay-on</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Unsa ka layo ang input kinahanglan mosaka aron mabuhian, o moubos pag-usab aron mapislit balik, isip porsyento sa tibuok nga lihok niini. Molihok kini samtang ang input lapas pa sa deadzone.</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Baliha samtang gikuptan</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct: basaha ang source descriptor. Toggle: ang usa ka pislit mokupot sa output nga naka-on ug ang sunod nga pislit mobuhi niini. Rapid trigger: lapas sa deadzone, ang gamay nga pagsaka mobuhi ug ang gamay nga pagtulod mopislit pag-usab. Incremental: i-ramp ang accumulator pinaagi sa Up/Down nga mga button. Baliha samtang gikuptan: baliha ang output sa row samtang gikuptan ang modifier button. Ramp: usa ka axis envelope nga sukad sa oras (attack ug release) nga gimaneho sa Up/Down nga direction key.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct: basaha ang source descriptor. Toggle: ang usa ka pislit mokupot sa output nga naka-on ug ang sunod nga pislit mobuhi niini. Rapid trigger: lapas sa deadzone, ang gamay nga pagsaka mobuhi ug ang gamay nga pagtulod mopislit pag-usab. Incremental: i-ramp ang accumulator pinaagi sa Up/Down nga mga button. Baliha samtang gikuptan: baliha ang output sa row samtang gikuptan ang modifier button. Ramp: usa ka axis envelope nga sukad sa oras (attack ug release) nga gimaneho sa Up/Down nga direction key. Turbo - Gibalik-balik ang mga aksyon sumala sa interval sa ubos samtang gikuptan ang trigger. Sa taas nga pislit - Modagan kausa human makuptan ang trigger nga padayon sulod sa gidugayon sa pagkupti. Ang mas mubo nga tap walay buhaton. Sa mubo nga pislit - Modagan kausa kung buhian ang trigger sa dili pa matapos ang gidugayon sa pagkupti. Ang pagkupti lapas sa threshold walay padaganon, busa ang pagpares niini sa Sa taas nga pislit sa samang button mohatag og tap o kupti. Sa doble nga pislit - Modagan kung ang trigger mapislit kaduha sulod sa panahon sa pagpislit. Kung kuptan sa ikaduhang pislit, magpabilin kini nga aktibo hangtod buhian.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Button nga mopataas sa accumulator samtang gikuptan</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Up: button nga mopataas sa accumulator samtang gikuptan.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Button nga mopaubos sa accumulator samtang gikuptan</value></data>
@@ -4008,7 +4008,7 @@ Dili masulat sa PadMorph ang mga detalye sa crash.log tupad sa PadMorph.exe. Aro
   <data name="GetProfiles_Community" xml:space="preserve"><value>Komunidad</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>I-import ang file</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Ang pag-save magdugang og ordinaryong profile nga imong ma-edit.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Bugnaw ang Forge</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Mga config sa komunidad</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Ang pag-browse sa mga config sa komunidad magkonektar sa PadMorph direkta sa Steam, kung mangita ka lamang, dili gayud inig sugod.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>I-enable ang mga config sa komunidad</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Pangitaa ang mga dula</value></data>
@@ -6199,7 +6199,7 @@ Gusto ba nimo nga i-uninstall kini sa PadMorph karon? Kinahanglan kini og elevat
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Mga shift nga layer</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Gibali</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Kinapungkayan</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Bugnaw</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Nagpahulay</value></data>
   <data name="Mapping_SourceDeadZoneShape" xml:space="preserve"><value>Porma sa deadzone</value></data>
   <data name="Mapping_SourceDeadZoneShape_Tooltip" xml:space="preserve"><value>Ang Naka-off dili mohilabot sa basa. Ang Axial mosukod niini nga axis lamang. Ang Radial mosukod sa parisan sa stick nga magkauban.</value></data>
   <data name="Mapping_SourceDeadZoneShape_Off" xml:space="preserve"><value>Naka-off</value></data>

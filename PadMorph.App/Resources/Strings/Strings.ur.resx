@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>انجن رکا ہوا ہے</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>آلات کا انتظار ہے</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>ورچوئل کنٹرولر ناکام ہو گیا</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>ڈھلائی جاری</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>چل رہا ہے</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>شروع ہو رہا ہے</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>ورچوئل کنٹرولرز فعال ہیں</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>ورچوئل کنٹرولرز غیر فعال ہیں</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>مخصوص پروفائل</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>PadMorph دکھائیں یا چھپائیں</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>ورچوئل کنٹرولرز آن یا آف کریں</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>تمام میکرو روکیں یا دوبارہ شروع کریں</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>میپنگز دکھائیں یا چھپائیں</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>میکرو رک گئے</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>میکرو دوبارہ شروع ہو گئے</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Ctrl+Alt+Del پر ری میپنگ روکیں</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del تمام میکرو روکتا ہے اور ورچوئل کنٹرولرز آف کرتا ہے۔</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del نے ری میپنگ روک دی۔ جاری رکھنے کے لیے ورچوئل کنٹرولرز دوبارہ آن کریں۔</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>ماؤس کی حرکت روکیں</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>جب کوئی میپنگ اس ماؤس کی حرکت پڑھتی ہے تو پوائنٹر کو ساکن رکھتا ہے۔ یہ ہر ماؤس کو روکتا ہے، اور کچھ گیمز پھر بھی حرکت دیکھتی ہیں۔</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>کوئی بھی منسلک آلہ</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (منسلک نہیں)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>ایسا آلہ جو آلات کے صفحے پر نہیں</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>جوڑے کی دونوں کلیدیں دبی ہوں تو گیم کو کون سی دبی نظر آئے</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>اسٹک کا تھوڑا سا انحراف برقرار رکھتا ہے تاکہ گیمز کنٹرولر کے اشارے دکھاتی رہیں</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>ڈھلائی جاری</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>چل رہا ہے</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>لائیو: {0} از {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>فہرست سے کوئی میکرو منتخب کریں، یا نیا بنانے کے لیے "میکروز" کے ساتھ والا + دبائیں۔</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>خام</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>شفٹ لیئرز</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>الٹا</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>چوٹی</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>ٹھنڈا</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>فارغ</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>پیش منظر</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>کنٹرولر ٹیسٹ</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>ہر بٹن دبائیں، دونوں اسٹکس پورے دائرے میں گھمائیں اور دونوں ٹرگر کھینچیں۔</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>ٹیسٹ کے لیے کنٹرولر یا کی بورڈ جوڑیں۔</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>انجن بند ہے، اس لیے کچھ نہیں پڑھا جا رہا۔</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>جو کچھ جانچا گیا سب کام کرتا ہے۔</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} خود بخود دوبارہ دب گیا۔ بٹن گھسا ہوا ہو سکتا ہے۔</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} ٹیسٹ شروع ہونے سے دبا ہوا ہے۔</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>پورے دائرے میں گھمائیں، پھر چھوڑ دیں۔</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>اچھی طرح مرکز پر آتی ہے اور ہر طرف کنارے تک پہنچتی ہے۔</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>مرکز سے {0}% ہٹ کر رکتی ہے۔ {1}% کا ڈیڈ زون اسے چھپا دیتا ہے۔</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>سب سے کمزور سمت میں صرف {0}% تک پہنچتی ہے۔</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>پورا کھینچیں، پھر چھوڑ دیں۔</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>پورا کھنچتا ہے اور صفر پر واپس آتا ہے۔</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>صرف {0}% تک پہنچتا ہے۔</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>صفر کے بجائے {0}% پر رکتا ہے۔</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>ایکسٹراز</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>اختیاری خصوصیات۔ ہر ایک اس وقت تک راستے سے ہٹی رہتی ہے جب تک آپ اسے آن نہ کریں۔</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{1} میں سے {0} آن</value></data>
@@ -2425,7 +2450,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>چھوٹنے کے لیے ان پٹ کو کتنا اوپر اٹھنا چاہیے، یا دوبارہ دبنے کے لیے کتنا واپس نیچے جانا چاہیے، اس کے پورے سفر کے فیصد کے طور پر۔ یہ اس وقت تک لاگو رہتا ہے جب تک ان پٹ ڈیڈ زون سے آگے رہے۔</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>بتدریج</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>دبائے رکھنے پر الٹائیں</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>براہ راست - ماخذ کا ڈسکرپٹر پڑھیں۔ ٹوگل - ایک بار دبانے سے آؤٹ پٹ آن رہتا ہے اور اگلی بار دبانے سے چھوٹ جاتا ہے۔ ریپڈ ٹرگر - ڈیڈ زون سے آگے، ذرا سا اوپر اٹھنے پر چھوٹ جاتا ہے اور ذرا سا دبانے پر دوبارہ دب جاتا ہے۔ بتدریج - اوپر/نیچے بٹنوں سے اکیومولیٹر کو بتدریج بڑھائیں یا گھٹائیں۔ دبائے رکھنے پر الٹائیں - جب تک موڈیفائر بٹن دبا ہو قطار کا آؤٹ پٹ الٹ دیں۔ ریمپ - وقت پر مبنی محور اینویلپ (اٹیک اور ریلیز) جو اوپر/نیچے سمت کی کلیدوں سے چلتا ہے۔</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>براہ راست - ماخذ کا ڈسکرپٹر پڑھیں۔ ٹوگل - ایک بار دبانے سے آؤٹ پٹ آن رہتا ہے اور اگلی بار دبانے سے چھوٹ جاتا ہے۔ ریپڈ ٹرگر - ڈیڈ زون سے آگے، ذرا سا اوپر اٹھنے پر چھوٹ جاتا ہے اور ذرا سا دبانے پر دوبارہ دب جاتا ہے۔ بتدریج - اوپر/نیچے بٹنوں سے اکیومولیٹر کو بتدریج بڑھائیں یا گھٹائیں۔ دبائے رکھنے پر الٹائیں - جب تک موڈیفائر بٹن دبا ہو قطار کا آؤٹ پٹ الٹ دیں۔ ریمپ - وقت پر مبنی محور اینویلپ (اٹیک اور ریلیز) جو اوپر/نیچے سمت کی کلیدوں سے چلتا ہے۔ ٹربو - جب تک محرک دبا رہے، ایکشنز کو نیچے دیے گئے وقفے سے دہراتا ہے۔ دیر تک دبانے پر - جب محرک دبائے رکھنے کے وقت تک مسلسل دبا رہے تو ایک بار چلتا ہے۔ اس سے مختصر ٹیپ کچھ نہیں کرتا۔ مختصر دبانے پر - جب محرک دبائے رکھنے کا وقت پورا ہونے سے پہلے چھوڑ دیا جائے تو ایک بار چلتا ہے۔ تھریشولڈ سے زیادہ دبائے رکھنے پر کچھ نہیں چلتا، اس لیے اسی بٹن پر اسے "دیر تک دبانے پر" کے ساتھ ملانے سے ٹیپ اور ہولڈ کے الگ الگ کام مل جاتے ہیں۔ دو بار دبانے پر - جب محرک دبانے کی مہلت کے اندر دو بار دبایا جائے تو چلتا ہے۔ اگر دوسری بار دبائے رکھا جائے تو چھوڑنے تک فعال رہتا ہے۔</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>وہ بٹن جو دبائے رکھنے پر اکیومولیٹر کو اوپر کی طرف بڑھاتا ہے</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>اوپر: وہ بٹن جو دبائے رکھنے پر اکیومولیٹر کو اوپر کی طرف بڑھاتا ہے۔</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>وہ بٹن جو دبائے رکھنے پر اکیومولیٹر کو نیچے کی طرف گھٹاتا ہے</value></data>
@@ -2693,6 +2718,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>نیا میکرو</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>میکرو {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>محرک ریکارڈ کریں</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>انہیں کنٹرولر یا کی بورڈ پر ایک بار کریں۔ Esc یا روکیں سے ریکارڈنگ ختم ہوتی ہے۔</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>ایکشن ریکارڈ کریں</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>سیٹ نہیں ہے۔ "ریکارڈ کریں" پر کلک کریں۔</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>بٹن {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(کوئی نہیں)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph تفصیلات PadMorph.exe کے ساتھ crash.log میں نہیں ل�
   <data name="GetProfiles_Community" xml:space="preserve"><value>کمیونٹی</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>فائل درآمد کریں</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>محفوظ کرنے سے ایک عام پروفائل شامل ہوتا ہے جسے آپ ترمیم کر سکتے ہیں۔</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>بھٹی ٹھنڈی ہے</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>کمیونٹی کنفیگز</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>کمیونٹی کنفیگز براؤز کرنے پر PadMorph براہ راست Steam سے منسلک ہوتا ہے، صرف اسی وقت جب آپ تلاش کریں، شروع ہونے پر کبھی نہیں۔</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>کمیونٹی کنفیگز فعال کریں</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>گیمز تلاش کریں</value></data>
@@ -6529,7 +6556,7 @@ PadMorph تفصیلات PadMorph.exe کے ساتھ crash.log میں نہیں ل�
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>یہ لوڈ ہونے پر یہ پروگرام شروع کرتی ہے: {0}۔</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD نے اس کنٹرولر کو گیمز سے چھپایا تھا۔ آلات کے صفحے پر اس کے لیے گیمز سے چھپائیں آن کریں۔</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph میں ایسی کوئی سیٹنگ نہیں: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD نے ماؤس کی حرکت کو Windows تک پہنچنے سے روکا تھا۔ PadMorph کیز اور ماؤس بٹن روک لیتا ہے لیکن حرکت نہیں روکتا، اس لیے پوائنٹر پھر بھی حرکت کرتا ہے۔</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD نے ماؤس کی حرکت کو Windows تک پہنچنے سے روکا تھا۔ یہی کرنے کے لیے ڈیوائسز کے صفحے پر ماؤس کے لیے “ماؤس کی حرکت روکیں” آن کریں۔</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Xbox ورچوئل کنٹرولر میں موشن نہیں ہوتا۔ موشن بھیجنے کے لیے PlayStation یا Nintendo کنٹرولر کی قسم چنیں۔</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows ایک بٹن دبانے پر {0} سے اس پروفائل پر واپس آتا تھا۔ PadMorph میں ایسا کرنے کے لیے پروفائلز کے صفحے پر اس پروفائل کے لیے پروفائل شارٹ کٹ شامل کریں۔</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

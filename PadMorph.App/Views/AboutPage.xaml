@@ -112,6 +112,7 @@
                                    Content="{Binding Settings_ReleaseNotes, Source={x:Static strings:Strings.Instance}}"
                                    AutomationProperties.AutomationId="About_ReleaseNotes"/>
                         <ui:Button Padding="14,0" MinHeight="36" Command="{Binding CheckForUpdatesNowCommand}"
+                                   Visibility="{Binding UpdatesAvailable, Converter={StaticResource BoolToVisibilityConverter}}"
                                    Content="{Binding About_CheckForUpdates, Source={x:Static strings:Strings.Instance}}"
                                    AutomationProperties.AutomationId="About_CheckForUpdates"/>
                     </controls:FlexLinePanel>

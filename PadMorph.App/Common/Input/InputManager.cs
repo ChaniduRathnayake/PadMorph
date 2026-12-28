@@ -522,11 +522,20 @@ namespace PadMorph.Common.Input
         /// </summary>
         public volatile bool PendingToggleWindow;
 
+        /// <summary>Set when a shortcut or a macro step shows or hides the
+        /// mappings overlay. Consumed by InputService on the UI thread.</summary>
+        public volatile bool PendingToggleMappings;
+
         /// <summary>
         /// Pending bulk VC disable/enable toggle queued by global macro
         /// evaluation. Consumed by InputService on the UI thread.
         /// </summary>
         public volatile bool PendingToggleVCsDisabled;
+
+        /// <summary>Set when macros stopped or resumed
+        /// (<see cref="MacrosStopped"/> says which). Consumed by InputService
+        /// on the UI thread, which says so.</summary>
+        public volatile bool PendingMacroStopNotice;
 
         /// <summary>
         /// Set true while recording a shortcut combo. Suppresses global macro
@@ -2428,6 +2437,7 @@ namespace PadMorph.Common.Input
                                 // Evaluate global macros (profile shortcuts) even in idle
                                 // so the user can switch away from an empty profile.
                                 EvaluateGlobalMacros();
+                                ApplyMacroStopRequest();
                                 // The slot macros that read a device's
                                 // connection (#600 item 43): the engine idles
                                 // once the last device drops, which is the

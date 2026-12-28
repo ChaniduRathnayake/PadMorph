@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>引擎已停止</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>正在等待裝置</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>虛擬控制器發生錯誤</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>鍛造中</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>執行中</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>正在初始化</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>虛擬控制器已啟用</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>虛擬控制器已停用</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>指定設定檔</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>顯示或隱藏 PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>開啟或關閉虛擬控制器</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>停止或繼續所有巨集</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>顯示或隱藏對應</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>巨集已停止</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>巨集已繼續</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>按 Ctrl+Alt+Del 時停止重新對應</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del 會停止所有巨集並關閉虛擬控制器。</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del 已停止重新對應。重新開啟虛擬控制器即可繼續。</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>攔截滑鼠移動</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>當對應讀取此滑鼠的移動時，令指標保持不動。所有滑鼠都會被攔截，部分遊戲仍會看到移動。</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>任何已連接的裝置</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0}（未連接）</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>「裝置」頁面上沒有的裝置</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>同時按住成對按鍵時，遊戲會看到哪一個按下動作</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>保持搖桿小幅推動，讓遊戲持續顯示控制器提示</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>鍛造中</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>執行中</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>運行中：{0} / {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>在清單中選擇巨集，或按「巨集」旁的 + 來建立一個。</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>原始</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>切換層</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>反轉</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>峰值</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>未生火</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>閒置</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>預覽</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>控制器測試</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>按下每個按鈕，將兩個搖桿各轉一整圈，並扣下兩個扳機。</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>連接控制器或鍵盤以進行測試。</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>引擎已關閉，因此不會讀取任何輸入。</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>所有已測試的部分都正常。</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} 自行再次按下。按鈕可能已磨損。</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} 自測試開始以來一直處於按下狀態。</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>轉一整圈，然後放開。</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>回中良好，各個方向都能到達邊緣。</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>靜止時偏離中心 {0}%。{1}% 的死區可以掩蓋。</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>在最弱的方向只能到達 {0}%。</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>扣到底，然後放開。</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>可以扣到底並回到零。</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>只能到達 {0}%。</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>靜止在 {0}%，而不是零。</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>附加功能</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>選用功能。每項功能在你開啟之前都不會打擾你。</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} / {1} 已開啟</value></data>
@@ -2425,7 +2450,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>輸入要回升多少才放開，或再壓下多少才再次按下，以其全行程的百分比表示。只在輸入保持超過死區時適用。</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>遞增</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>按住時反轉</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>直接 - 讀取來源描述元。切換 - 按一下保持輸出開啟，再按一下放開。快速觸發 - 超過死區後，稍微回升即放開，稍微壓下即再次按下。遞增 - 以上/下按鈕令累加器升降。按住時反轉 - 按住修飾按鈕時翻轉該列的輸出。漸變 - 由上/下方向鍵驅動、按時間變化的軸包絡（上升和回落）。</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>直接 - 讀取來源描述元。切換 - 按一下保持輸出開啟，再按一下放開。快速觸發 - 超過死區後，稍微回升即放開，稍微壓下即再次按下。遞增 - 以上/下按鈕令累加器升降。按住時反轉 - 按住修飾按鈕時翻轉該列的輸出。漸變 - 由上/下方向鍵驅動、按時間變化的軸包絡（上升和回落）。 連發 - 只要按住觸發條件，便會按下方的間隔重複執行動作。 長按時 - 觸發條件持續按住達到按住時間後，便會觸發一次。較短的輕按沒有作用。 短按時 - 在按住時間結束前放開觸發條件，便會觸發一次。按住超過閾值則不會觸發，因此在同一個按鈕上與「長按時」配合使用，便可區分輕按和按住。 按兩下時 - 在按下時限內按下觸發條件兩次便會觸發。若第二次按下後按住不放，會保持作用直至放開。</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>按住時令累加器上升的按鈕</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>上：按住時令累加器上升的按鈕。</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>按住時令累加器下降的按鈕</value></data>
@@ -2693,6 +2718,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>新巨集</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>巨集 {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>錄製觸發條件</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>在控制器或鍵盤上操作一次。按 Esc 或「停止」結束錄製。</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>錄製動作</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>尚未設定。請按「錄製」。</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>按鈕 {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>（無）</value></data>
@@ -4937,7 +4964,7 @@ PadMorph 無法把詳細資料寫入 PadMorph.exe 旁的 crash.log。要回報�
   <data name="GetProfiles_Community" xml:space="preserve"><value>社群</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>匯入檔案</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>儲存後會加入一個可供編輯的普通設定檔。</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>熔爐尚未生火</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>社群配置</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>瀏覽社群配置時，PadMorph 會直接連接 Steam，但只限你搜尋的時候，啟動時絕不會連接。</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>啟用社群配置</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>搜尋遊戲</value></data>
@@ -6529,7 +6556,7 @@ PadMorph 無法把詳細資料寫入 PadMorph.exe 旁的 crash.log。要回報�
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>載入時，它會自動啟動此程式：{0}。</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD 曾對遊戲隱藏此控制器。請在裝置頁面為它開啟對遊戲隱藏。</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph 沒有此設定：{0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD 曾阻止滑鼠移動傳到 Windows。PadMorph 會攔截按鍵和滑鼠按鈕，但不會攔截移動，因此指標仍會移動。</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD 曾阻止滑鼠移動傳到 Windows。如要相同效果，請在裝置頁面為滑鼠開啟「攔截滑鼠移動」。</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Xbox 虛擬控制器沒有動作。請選擇 PlayStation 或 Nintendo 控制器類型來傳送動作。</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows 曾透過按鈕從 {0} 切換回此設定檔。若要在 PadMorph 中做到這一點，請在設定檔頁面為此設定檔加入設定檔快捷鍵。</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

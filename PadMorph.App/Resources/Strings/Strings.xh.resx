@@ -245,7 +245,7 @@
   <data name="Pad_Kind_AnalogPull" xml:space="preserve"><value>Ukutsala kwe-analog</value></data>
   <data name="Pad_Kind_LeftHand_Format" xml:space="preserve"><value>{0}, isandla sasekhohlo</value></data>
   <data name="Pad_Kind_RightHand_Format" xml:space="preserve"><value>{0}, isandla sasekunene</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Iyakhanda</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Iyasebenza</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Ezisebenzayo: {0} kwe-{1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Khetha i-macro kuluhlu, okanye cinezela u-+ ecaleni kwe-Macros ukuze wenze enye.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Ekrwada</value></data>
@@ -4084,7 +4084,7 @@ Ungathanda ukuba i-PadMorph izisuse ngoku? Oku kufuna imvume yomlawuli kwaye kun
   <data name="Main_EngineStopped" xml:space="preserve"><value>Injini imisiwe</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Kulindwe izixhobo</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Isilawuli esibonakalayo sisilele</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Iyakhanda</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Iyasebenza</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Iyaqaliswa</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Izilawuli ezibonakalayo zivuliwe</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Izilawuli ezibonakalayo zivaliwe</value></data>
@@ -4210,7 +4210,7 @@ Ungathanda ukuba i-PadMorph izisuse ngoku? Oku kufuna imvume yomlawuli kwaye kun
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Imaleko</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Iguquliwe</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Incopho</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Ibandayo</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Ayenzi nto</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Isibonisi</value></data>
   <data name="Pad_Audio_Crossfeed_Bs2bDefault" xml:space="preserve"><value>Okumiselweyo kwe-bs2b</value></data>
   <data name="Pad_Audio_EqCol_On" xml:space="preserve"><value>Kuvuliwe</value></data>

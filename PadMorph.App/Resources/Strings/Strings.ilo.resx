@@ -137,7 +137,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Nagsardeng ti engine</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Agur-uray kadagiti device</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Napaay ti virtual controller</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Agpanpanday</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Agtartaray</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Agsagsagana</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Naka-on dagiti virtual controller</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Naka-off dagiti virtual controller</value></data>
@@ -4011,7 +4011,7 @@ Saan a nabaelan ti PadMorph nga isurat dagiti detalye iti crash.log iti abay ti 
   <data name="Pad_Socd_FoldHint" xml:space="preserve"><value>No ania a pindot ti makita dagiti ay-ayam no maiggaman ti dua a button ti maysa a pares</value></data>
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>No ania a pindot ti makita dagiti ay-ayam no maiggaman ti dua a key ti maysa a pares</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Agpanpanday</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Agtartaray</value></data>
   <data name="Pad_LockFeedback_FoldHint" xml:space="preserve"><value>Senial no dumanon ti panagmaneho iti pagpatinggaan</value></data>
   <data name="Pad_Steering_LockFeedback_Subtitle" xml:space="preserve"><value>No dumanon iti naan-anay a lock ti stick nga adda iti mode ti panagmaneho, ti input a Kiling ti galaw wenno ti input a Mouse Travel, agpatokar iti cue (rumble, trigger wenno lightbar) tapno marikna ti beddeng. Naiddep amin a kas default.</value></data>
   <data name="Pad_Steering_Lock_Rumble" xml:space="preserve"><value>Pulse ti rumble iti lock</value></data>
@@ -4399,7 +4399,7 @@ Saan a nabaelan ti PadMorph nga isurat dagiti detalye iti crash.log iti abay ti 
   <data name="GetProfiles_Community" xml:space="preserve"><value>Komunidad</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Iyalis ti maysa a file</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Ti panangidulin ket mangnayon iti gagangay a profile a mabalinmo nga i-edit.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Nalamiis ti pandayan</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Dagiti config ti komunidad</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Ti panangkita kadagiti config ti komunidad ket mangikonekta a direkta iti PadMorph iti Steam, no agsapulka laeng, saan a pulos iti panagrugi.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Isindi dagiti config ti komunidad</value></data>
   <data name="Workshop_Becomes" xml:space="preserve"><value>Agbalin a</value></data>
@@ -4593,7 +4593,7 @@ Saan a nabaelan ti PadMorph nga isurat dagiti detalye iti crash.log iti abay ti 
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Dagiti shift layer</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Nabaliktad</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Tuktok</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Nalamiis</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Agin-inana</value></data>
   <data name="Pad_Audio_Crossfeed_Bs2bDefault" xml:space="preserve"><value>Kasisigud ti bs2b</value></data>
   <data name="Pad_Audio_EqCol_On" xml:space="preserve"><value>Nakasindi</value></data>
   <data name="Pad_Audio_EqCol_Type" xml:space="preserve"><value>Kita</value></data>

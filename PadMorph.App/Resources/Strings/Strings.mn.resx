@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Хөдөлгүүр зогссон</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Төхөөрөмж хүлээж байна</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Виртуал контроллерт алдаа гарлаа</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Урлаж байна</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Ажиллаж байна</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Бэлтгэж байна</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Виртуал контроллерүүд идэвхтэй</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Виртуал контроллерүүд идэвхгүй</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Хосын хоёр товчлуур хоёулаа дарагдсан үед тоглоом аль даралтыг харах</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Тоглоом контроллерийн товчны зааврыг харуулсаар байхаар стикийг бага зэрэг хазайлгасан байлгана</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Урлаж байна</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Ажиллаж байна</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Идэвхтэй: {0}/{1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Жагсаалтаас макро сонгох, эсвэл шинээр үүсгэхийн тулд Макро гарчгийн хажууд байгаа + товчийг дарна уу.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Түүхий</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Shift давхаргууд</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Урвуу</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Оргил</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Хүйтэн</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Сул зогсолт</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Урьдчилан харах</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Нэмэлтүүд</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Нэмэлт боломжууд. Та асаах хүртэл аль нь ч саад болохгүй.</value></data>
@@ -2296,7 +2296,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Суллахын тулд оролт хэр өндөр дээшлэх, эсвэл дахин дарахын тулд хэр доош буух ёстойг бүтэн явалтын хувиар заана. Оролт үхсэн бүсээс цааш байх үед үйлчилнэ.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Хуримтлалт</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Дарж барихад урвуулах</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Шууд - эх үүсвэрийн тодорхойлогчийг уншина. Сэлгэх - нэг даралт гаралтыг асаалттай барьж, дараагийн даралт суллана. Rapid Trigger - үхсэн бүсээс цааш бага зэрэг дээшлэхэд суллагдаж, бага зэрэг дарахад дахин дарагдана. Хуримтлалт - Дээш/Доош товчнуудаар хуримтлуулагчийг өсгөнө эсвэл бууруулна. Дарж барихад урвуулах - өөрчлөгч товч дарагдсан байх үед мөрийн гаралтыг урвуулна. Аажим шилжилт - Дээш/Доош чиглэлийн товчлуураар удирдагдах, цаг хугацаанд суурилсан тэнхлэгийн өсөлт ба суллалт (attack, release).</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Шууд - эх үүсвэрийн тодорхойлогчийг уншина. Сэлгэх - нэг даралт гаралтыг асаалттай барьж, дараагийн даралт суллана. Rapid Trigger - үхсэн бүсээс цааш бага зэрэг дээшлэхэд суллагдаж, бага зэрэг дарахад дахин дарагдана. Хуримтлалт - Дээш/Доош товчнуудаар хуримтлуулагчийг өсгөнө эсвэл бууруулна. Дарж барихад урвуулах - өөрчлөгч товч дарагдсан байх үед мөрийн гаралтыг урвуулна. Аажим шилжилт - Дээш/Доош чиглэлийн товчлуураар удирдагдах, цаг хугацаанд суурилсан тэнхлэгийн өсөлт ба суллалт (attack, release). Турбо - Өдөөгчийг барьж байх хугацаанд үйлдлүүдийг доорх интервалаар давтана. Удаан дарахад - Өдөөгчийг барих хугацааны турш тасралтгүй барьсны дараа нэг удаа ажиллана. Түүнээс богино товшилт юу ч хийхгүй. Богино дарахад - Барих хугацаа дуусахаас өмнө өдөөгчийг суллахад нэг удаа ажиллана. Босгоос хэтрүүлэн барьвал юу ч ажиллахгүй тул нэг товч дээр «Удаан дарахад» сонголттой хослуулбал товших ба барих хоёрыг ялгана. Давхар дарахад - Өдөөгчийг дарах цонхны хугацаанд хоёр удаа дарахад ажиллана. Хоёр дахь дарахдаа барьвал суллах хүртэл идэвхтэй байна.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Дарж барих үед хуримтлуулагчийг өсгөх товч</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Дээш: дарж барих үед хуримтлуулагчийг өсгөх товч.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Дарж барих үед хуримтлуулагчийг бууруулах товч</value></data>
@@ -4818,7 +4818,7 @@ PadMorph дэлгэрэнгүйг PadMorph.exe-ийн хажууд байгаа 
   <data name="GetProfiles_Community" xml:space="preserve"><value>Олон нийт</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Файл импортлох</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Хадгалахад засах боломжтой энгийн профайл нэмэгдэнэ.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Дархны зуух хүйтэн байна</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Олон нийтийн тохиргоо</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Олон нийтийн тохиргоог үзэхэд PadMorph нь Steam-д шууд холбогдоно. Зөвхөн таныг хайх үед холбогдох бөгөөд программ эхлэхэд хэзээ ч холбогдохгүй.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Олон нийтийн тохиргоог идэвхжүүлэх</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Тоглоом хайх</value></data>

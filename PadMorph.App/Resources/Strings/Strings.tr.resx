@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Motor durduruldu</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Cihazlar bekleniyor</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Sanal kontrolcü hatası</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>İşleniyor</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Çalışıyor</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Başlatılıyor</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Sanal kontrolcüler etkin</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Sanal kontrolcüler devre dışı</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Belirli profil</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>PadMorph'u göster veya gizle</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Sanal kontrolcüleri aç veya kapat</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Tüm makroları durdur veya sürdür</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Eşlemeleri göster veya gizle</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Makrolar durduruldu</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Makrolar sürdürüldü</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Ctrl+Alt+Del ile yeniden eşlemeyi durdur</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del tüm makroları durdurur ve sanal kontrolcüleri kapatır.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del yeniden eşlemeyi durdurdu. Sürdürmek için sanal kontrolcüleri yeniden açın.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Fare hareketini engelle</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Bir eşleme bu farenin hareketini okurken imleci sabit tutar. Tüm fareleri engeller ve bazı oyunlar hareketi yine de görür.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Bağlı herhangi bir cihaz</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (bağlı değil)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Cihazlar sayfasında olmayan bir cihaz</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Bir çiftin iki tuşu da basılıyken oyunların hangi basışı gördüğü</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Küçük bir çubuk itişini tutar, oyunlar kontrolcü istemlerini göstermeyi sürdürür</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>İşleniyor</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Çalışıyor</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Canlı: {0} / {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Listeden bir makro seçin veya yeni bir tane oluşturmak için Makrolar'ın yanındaki + düğmesine basın.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Ham</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Shift katmanları</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Ters</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Tepe</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Soğuk</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Boşta</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Önizleme</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Kontrolcü Testi</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Her düğmeye basın, iki çubuğu da tam daire çevirin ve iki tetiği de çekin.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Test etmek için bir kontrolcü veya klavye bağlayın.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Motor kapalı, bu yüzden hiçbir şey okunmuyor.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Test edilen her şey çalışıyor.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} kendi kendine yeniden basıldı. Düğme aşınmış olabilir.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} test başladığından beri basılı.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Tam daire çevirip bırakın.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>İyi ortalanıyor ve her yönde kenara ulaşıyor.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>Merkezden %{0} uzakta duruyor. %{1} ölü bölge bunu gizler.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>En zayıf yönünde yalnızca %{0} değerine ulaşıyor.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Sonuna kadar çekip bırakın.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Sonuna kadar çekiliyor ve sıfıra dönüyor.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Yalnızca %{0} değerine ulaşıyor.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>Sıfır yerine %{0} değerinde duruyor.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Ekstralar</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>İsteğe bağlı özellikler. Her biri siz açana kadar yolunuzdan çekilir.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} / {1} açık</value></data>
@@ -2425,7 +2450,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Girişin bırakılmış sayılması için ne kadar yükselmesi veya yeniden basılmış sayılması için ne kadar aşağı itilmesi gerektiği (tam hareket mesafesinin yüzdesi olarak). Giriş ölü bölgenin ötesinde kaldığı sürece uygulanır.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Artımlı</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Basılı tutunca ters çevir</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Doğrudan - kaynak tanımlayıcısını okur. Aç/kapat - bir basış çıkışı açık tutar, sonraki basış bırakır. Rapid Trigger - ölü bölgeyi geçtikten sonra küçük bir yükselme bırakır, küçük bir itme yeniden basar. Artımlı - bir biriktiriciyi Yukarı/Aşağı düğmeleriyle artırıp azaltır. Basılı tutunca ters çevir - bir değiştirici düğme basılı tutulurken satırın çıkışını ters çevirir. Rampa - Yukarı/Aşağı yön tuşlarıyla sürülen, zamana dayalı bir eksen zarfı (atak ve bırakma).</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Doğrudan - kaynak tanımlayıcısını okur. Aç/kapat - bir basış çıkışı açık tutar, sonraki basış bırakır. Rapid Trigger - ölü bölgeyi geçtikten sonra küçük bir yükselme bırakır, küçük bir itme yeniden basar. Artımlı - bir biriktiriciyi Yukarı/Aşağı düğmeleriyle artırıp azaltır. Basılı tutunca ters çevir - bir değiştirici düğme basılı tutulurken satırın çıkışını ters çevirir. Rampa - Yukarı/Aşağı yön tuşlarıyla sürülen, zamana dayalı bir eksen zarfı (atak ve bırakma). Turbo - Tetikleyici basılı tutulduğu sürece eylemleri aşağıdaki aralıkla yineler. Uzun basınca - Tetikleyici, basılı tutma süresi boyunca kesintisiz basılı tutulduktan sonra bir kez tetiklenir. Daha kısa bir basış hiçbir şey yapmaz. Kısa basınca - Tetikleyici, basılı tutma süresi dolmadan bırakıldığında bir kez tetiklenir. Eşiğin ötesinde basılı tutmak hiçbir şeyi tetiklemez, bu yüzden aynı düğmede Uzun basınca ile birlikte kullanmak kısa basma ile basılı tutmayı ayırmanızı sağlar. Çift basınca - Tetikleyiciye basma penceresi içinde iki kez basıldığında tetiklenir. İkinci basışta basılı tutulursa bırakılana kadar etkin kalır.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Basılı tutulurken biriktiriciyi yukarı doğru artıran düğme</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Yukarı: basılı tutulurken biriktiriciyi yukarı doğru artıran düğme.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Basılı tutulurken biriktiriciyi aşağı doğru azaltan düğme</value></data>
@@ -2693,6 +2718,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>Yeni makro</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Makro {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Tetikleyiciyi kayda al</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Kumandada veya klavyede bir kez yapın. Esc veya Durdur kaydı bitirir.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Eylemleri kayda al</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Ayarlanmadı. Kayda al'a tıklayın.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Düğme {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(yok)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph ayrıntıları PadMorph.exe'nin yanındaki crash.log dosyasına yazamad
   <data name="GetProfiles_Community" xml:space="preserve"><value>Topluluk</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Dosya içe aktar</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Kaydetmek, düzenleyebileceğiniz sıradan bir profil ekler.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Ocak soğuk</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Topluluk yapılandırmaları</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Topluluk yapılandırmalarına göz atmak PadMorph'u doğrudan Steam'e bağlar. Bu yalnızca arama yaptığınızda olur, açılışta asla olmaz.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Topluluk yapılandırmalarını etkinleştir</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Oyun ara</value></data>
@@ -6529,7 +6556,7 @@ PadMorph bunları şimdi kaldırsın mı? Bu işlem yönetici izni gerektirir ve
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Yüklendiğinde şu programı başlatır: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD bu denetleyiciyi oyunlardan gizledi. Cihazlar sayfasında bunun için Oyunlardan gizle ayarını açın.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph'da böyle bir ayar yok: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD fare hareketinin Windows'a ulaşmasını engelledi. PadMorph tuşları ve fare düğmelerini engeller ama hareketi engellemez, bu yüzden imleç yine de hareket eder.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD fare hareketinin Windows’a ulaşmasını engelledi. Aynısı için cihazlar sayfasında fare için “Fare hareketini engelle” ayarını açın.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Xbox sanal denetleyicisinde hareket yoktur. Hareket göndermek için bir PlayStation veya Nintendo denetleyici türü seçin.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows bir düğmeyle {0} profilinden bu profile geri döndü. PadMorph'da bunu yapmak için Profiller sayfasında bu profil için bir Profil kısayolu ekleyin.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

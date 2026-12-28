@@ -413,7 +413,7 @@ namespace PadMorph.ViewModels
         /// <summary>
         /// The tag string of the currently selected navigation item.
         /// Used by MainWindow to determine which page to display.
-        /// Values: "Home", "Devices", "Profiles", "Extras", "Pad1"–"Pad16", "Settings", "About"
+        /// Values: "Home", "Devices", "Tester", "Profiles", "Extras", "Pad1"–"Pad16", "Settings", "About"
         /// </summary>
         public string SelectedNavTag
         {

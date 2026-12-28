@@ -38,6 +38,7 @@ namespace PadMorph.ViewModels
         private void OnCultureChanged()
         {
             OnPropertyChanged(nameof(RecordTriggerButtonText));
+            OnPropertyChanged(nameof(RecordStepsButtonText));
             OnPropertyChanged(nameof(RecordTriggerIcon));
             OnPropertyChanged(nameof(TriggerDisplayText));
             OnPropertyChanged(nameof(TriggerPressWindowToolTip));
@@ -2840,7 +2841,7 @@ namespace PadMorph.ViewModels
         public RelayCommand AddActionCommand =>
             _addActionCommand ??= new RelayCommand(() =>
             {
-                var action = new MacroAction { Type = MacroActionType.ButtonPress, ButtonStyle = _buttonStyle, CustomButtonCount = _customButtonCount, RawProfileId = _extendedProfileId, CarriesPressure = _carriesPressure };
+                var action = NewStep(MacroActionType.ButtonPress);
                 Actions.Add(action);
                 SelectedAction = action;
             });
@@ -4934,6 +4935,8 @@ namespace PadMorph.ViewModels
             PadMorph.Services.SwitchProfileMode.Previous => Strings.Instance.Profiles_ShortcutMode_Previous,
             PadMorph.Services.SwitchProfileMode.ToggleWindow => Strings.Instance.Profiles_ShortcutMode_ToggleWindow,
             PadMorph.Services.SwitchProfileMode.ToggleVCsDisabled => Strings.Instance.Profiles_ShortcutMode_ToggleVCsDisabled,
+            PadMorph.Services.SwitchProfileMode.StopAllMacros => Strings.Instance.Profiles_ShortcutMode_StopAllMacros,
+            PadMorph.Services.SwitchProfileMode.ShowMappings => Strings.Instance.Profiles_ShortcutMode_ShowMappings,
             // A step that names no profile switches nothing
             // (InputManager.RunProfileShortcutAction), so it reads as the step
             // alone, as a Play Sound step with no file does.
@@ -7929,6 +7932,10 @@ namespace PadMorph.ViewModels
     {
         public Guid Guid { get; set; }
         public string Name { get; set; } = string.Empty;
+
+        /// <summary>What a screen reader and an assistant read of a box's
+        /// choice that a template draws.</summary>
+        public override string ToString() => Name ?? string.Empty;
     }
 
     /// <summary>Which axes a <see cref="MacroActionType.MouseRecenter"/> action
@@ -8665,6 +8672,10 @@ namespace PadMorph.ViewModels
 
         /// <summary>Re-evaluates IsChecked when button state is changed externally.</summary>
         public void Refresh() => OnPropertyChanged(nameof(IsChecked));
+
+        /// <summary>What a screen reader and an assistant read of a box's
+        /// choice that a template draws.</summary>
+        public override string ToString() => Label ?? string.Empty;
     }
 
     /// <summary>
@@ -8692,6 +8703,10 @@ namespace PadMorph.ViewModels
         // by Equals, and an item equal only to itself made the box write null and drop the pick.
         public override bool Equals(object obj) => obj is MacroOutputChannelOption o && o.Value.Equals(Value);
         public override int GetHashCode() => Value.GetHashCode();
+
+        /// <summary>What a screen reader and an assistant read of a box's
+        /// choice that a template draws.</summary>
+        public override string ToString() => Name ?? string.Empty;
     }
 
     /// <summary>Display-name resolver for <see cref="MacroOutputChannel"/> values.
@@ -9206,6 +9221,10 @@ namespace PadMorph.ViewModels
                 OnPropertyChanged(nameof(IsChecked));
             }
         }
+
+        /// <summary>What a screen reader and an assistant read of a box's
+        /// choice that a template draws.</summary>
+        public override string ToString() => Label ?? string.Empty;
     }
 
     /// <summary>Checkbox-bindable option representing one
@@ -9262,5 +9281,9 @@ namespace PadMorph.ViewModels
                 OnPropertyChanged();
             }
         }
+
+        /// <summary>What a screen reader and an assistant read of a box's
+        /// choice that a template draws.</summary>
+        public override string ToString() => Label ?? string.Empty;
     }
 }

@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Vélin stöðvuð</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Bíður eftir tækjum</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Sýndarstýringin brást</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Smíðar</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Í gangi</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Frumstillir</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Sýndarstýringar virkar</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Sýndarstýringar óvirkar</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Tiltekið snið</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Sýna eða fela PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Kveikja eða slökkva á sýndarstýringum</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Stöðva eða halda áfram með öll fjölvi</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Sýna eða fela varpanir</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Fjölvi stöðvuð</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Fjölvi halda áfram</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Stöðva endurvörpun með Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del stöðvar öll fjölvi og slekkur á sýndarstýringum.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del stöðvaði endurvörpun. Kveiktu aftur á sýndarstýringunum til að halda áfram.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Loka á hreyfingu músar</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Heldur bendlinum kyrrum meðan vörpun les hreyfingu þessarar músar. Lokað er á allar mýs og sumir leikir sjá hreyfinguna samt.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Hvaða tengda tæki sem er</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (ekki tengt)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Tæki sem er ekki á síðunni Tæki</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Hvaða ýtingu leikir sjá þegar báðum lyklum pars er haldið inni</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Heldur litlu útslagi á pinna svo leikir sýni áfram ábendingar fyrir leikjastýringu</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Smíðar</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Í gangi</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Virkar: {0} af {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Veldu fjölva á listanum eða ýttu á + við hliðina á „Fjölvar“ til að búa til nýjan.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Hrátt</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Skiptilög</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Umsnúið</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Hámark</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Kalt</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Aðgerðalaust</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Forskoðun</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Stýripinnapróf</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Ýttu á alla hnappa, snúðu báðum pinnum heilan hring og togaðu í báða gikki.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Tengdu stýripinna eða lyklaborð til að prófa.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Slökkt er á vélinni, svo ekkert er lesið.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Allt sem var prófað virkar.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} ýttist aftur af sjálfu sér. Hnappurinn gæti verið slitinn.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} hefur verið niðri frá upphafi prófsins.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Snúðu honum heilan hring og slepptu.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Miðjast vel og nær að brún allan hringinn.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>Hvílir {0}% frá miðju. Dautt svæði upp á {1}% felur það.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Nær aðeins {0}% í veikustu átt sinni.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Togaðu hann alla leið og slepptu.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Togast alla leið og fer aftur á núll.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Nær aðeins {0}%.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>Hvílir á {0}% í stað núlls.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Aukaeiginleikar</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Valfrjálsir eiginleikar. Hver þeirra heldur sig til hlés þar til þú kveikir á honum.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>Kveikt á {0} af {1}</value></data>
@@ -2425,7 +2450,7 @@ Afrit af fyrri útgáfu er í þessari möppu: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Hversu langt inntakið þarf að lyftast til að sleppa, eða þrýstast aftur niður til að ýta á ný, sem hlutfall af fullri færslu þess. Gildir á meðan inntakið helst utan dauða svæðisins.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Stigvaxandi</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Snúa við á meðan haldið er</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Beint - les lýsi uppsprettunnar. Víxl - ein ýting heldur úttakinu virku og næsta ýting sleppir því. Rapid Trigger - utan dauða svæðisins sleppir smá lyfting og smá þrýstingur ýtir aftur. Stigvaxandi - breytir safngildi með upp/niður-hnöppum. Snúa við á meðan haldið er - snýr úttaki línunnar við á meðan breytihnappi er haldið inni. Rampur - tímaháður ferill áss (ris og losun) sem stefnulyklar upp/niður stýra.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Beint - les lýsi uppsprettunnar. Víxl - ein ýting heldur úttakinu virku og næsta ýting sleppir því. Rapid Trigger - utan dauða svæðisins sleppir smá lyfting og smá þrýstingur ýtir aftur. Stigvaxandi - breytir safngildi með upp/niður-hnöppum. Snúa við á meðan haldið er - snýr úttaki línunnar við á meðan breytihnappi er haldið inni. Rampur - tímaháður ferill áss (ris og losun) sem stefnulyklar upp/niður stýra. Túrbó - Endurtekur aðgerðirnar með bilinu hér fyrir neðan svo lengi sem ræsinum er haldið inni. Við langa ýtingu - Keyrist einu sinni eftir að ræsinum hefur verið haldið samfellt inni í haldtímann. Styttri ýting gerir ekkert. Við stutta ýtingu - Keyrist einu sinni þegar ræsinum er sleppt áður en haldtíminn er liðinn. Ef haldið er lengur gerist ekkert, svo með „Við langa ýtingu“ á sama hnappi fæst greinarmunur á stuttri ýtingu og haldi. Við tvöfalda ýtingu - Keyrist þegar ýtt er tvisvar á ræsinn innan tímagluggans. Ef haldið er inni í seinni ýtingunni helst hann virkur þar til sleppt er.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Hnappur sem hækkar safngildið á meðan honum er haldið inni</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Upp: hnappur sem hækkar safngildið á meðan honum er haldið inni.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Hnappur sem lækkar safngildið á meðan honum er haldið inni</value></data>
@@ -2693,6 +2718,8 @@ Afrit af fyrri útgáfu er í þessari möppu: {1}</value></data>
   <data name="Macro_NewMacro" xml:space="preserve"><value>Nýr fjölvi</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Fjölvi {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Taka upp ræsi</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Framkvæmdu þær einu sinni á stýripinnanum eða lyklaborðinu. Esc eða Stöðva lýkur upptökunni.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Taka upp aðgerðir</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Ekki stillt. Smelltu á „Taka upp“.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Hn. {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(ekkert)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph gat ekki skrifað nánari upplýsingar í crash.log við hlið PadMorph
   <data name="GetProfiles_Community" xml:space="preserve"><value>Samfélag</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Flytja inn skrá</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Vistun bætir við venjulegu sniði sem þú getur breytt.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Smiðjan er köld</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Stillingar frá samfélaginu</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Þegar skoðaðar eru stillingar frá samfélaginu tengist PadMorph Steam beint, aðeins þegar þú leitar, aldrei við ræsingu.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Virkja stillingar frá samfélaginu</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Leita að leikjum</value></data>
@@ -6529,7 +6556,7 @@ Viltu að PadMorph fjarlægi þá núna? Þetta krefst stjórnandaréttinda og g
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Það ræsir þetta forrit þegar það hleðst: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD faldi þennan stýripinna fyrir leikjum. Kveiktu á Fela fyrir leikjum fyrir hann á Tækjasíðunni.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph hefur enga slíka stillingu: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD kom í veg fyrir að hreyfing músar næði til Windows. PadMorph heldur lyklum og músarhnöppum til baka en ekki hreyfingu, svo bendillinn hreyfist áfram.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD kom í veg fyrir að hreyfing músar næði til Windows. Til að gera það sama skaltu kveikja á „Loka á hreyfingu músar“ fyrir músina á tækjasíðunni.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Xbox-sýndarstýripinni hefur enga hreyfingu. Veldu PlayStation- eða Nintendo-gerð stýripinna til að senda hreyfingu.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows sneri aftur í þetta snið úr {0} með hnappi. Til að gera það í PadMorph skaltu bæta við flýtileið sniðs fyrir þetta snið á síðunni Snið.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

@@ -175,7 +175,7 @@ namespace PadMorph.Services.Catalog
             // The sidebar's pages, which the window builds in code.
             foreach (var (tag, words) in new[]
                      {
-                         ("Home", s.Home_Title), ("Devices", s.Devices_Title), ("Profiles", s.Profiles_Title),
+                         ("Home", s.Home_Title), ("Devices", s.Devices_Title), ("Tester", s.Tester_Title), ("Profiles", s.Profiles_Title),
                          ("Extras", s.Extras_Title), ("Settings", s.Settings_Title), ("About", s.About_Title),
                      })
                 list.Add(new LiveEntry("page/" + tag, LiveKind.Page, words, string.Empty, tag));

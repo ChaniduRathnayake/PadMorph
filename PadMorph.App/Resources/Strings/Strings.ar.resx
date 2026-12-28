@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>المحرك متوقف</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>بانتظار الأجهزة</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>فشلت وحدة التحكم الظاهرية</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>قيد السبك</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>قيد التشغيل</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>جارٍ التهيئة</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>وحدات التحكم الظاهرية مفعلة</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>وحدات التحكم الظاهرية معطلة</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>أي ضغطة تراها الألعاب عند الضغط على مفتاحي زوج معا</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>يثبّت انحرافا صغيرا للعصا لتواصل الألعاب عرض رموز وحدة التحكم</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>قيد السبك</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>قيد التشغيل</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>مباشر: {0} من {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>اختر ماكرو من القائمة، أو اضغط + بجانب «وحدات الماكرو» لإنشاء واحد.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>خام</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>طبقات التحويل</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>معكوس</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>الذروة</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>بارد</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>خامل</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>معاينة</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>الإضافات</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>ميزات اختيارية. كل واحدة تبقى بعيدة عن طريقك حتى تشغلها.</value></data>
@@ -2296,7 +2296,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>المسافة التي يجب أن يرتفعها المدخل ليتحرر، أو ينخفضها ليتم ضغطه من جديد، كنسبة مئوية من مساره الكامل. تسري ما دام المدخل متجاوزا المنطقة الميتة.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>تزايدي</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>عكس عند الضغط المستمر</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>مباشر - قراءة واصف المصدر. تبديل - ضغطة تبقي المخرج مفعلا والضغطة التالية تحرره. الزناد السريع - بعد تجاوز المنطقة الميتة، ارتفاع صغير يحرر وضغط صغير يضغط من جديد. تزايدي - زيادة قيمة تراكمية أو إنقاصها عبر زري أعلى/أسفل. عكس عند الضغط المستمر - قلب مخرج الصف ما دام زر التعديل مضغوطا. تصاعد - غلاف زمني للمحور (هجوم وتحرير) تشغّله مفاتيح الاتجاه أعلى/أسفل.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>مباشر - قراءة واصف المصدر. تبديل - ضغطة تبقي المخرج مفعلا والضغطة التالية تحرره. الزناد السريع - بعد تجاوز المنطقة الميتة، ارتفاع صغير يحرر وضغط صغير يضغط من جديد. تزايدي - زيادة قيمة تراكمية أو إنقاصها عبر زري أعلى/أسفل. عكس عند الضغط المستمر - قلب مخرج الصف ما دام زر التعديل مضغوطا. تصاعد - غلاف زمني للمحور (هجوم وتحرير) تشغّله مفاتيح الاتجاه أعلى/أسفل. توربو - يكرر الإجراءات بالفاصل الزمني أدناه ما دام مدخل التشغيل مضغوطا. عند الضغطة المطولة - ينطلق مرة واحدة بعد أن يبقى مدخل التشغيل مضغوطا باستمرار طوال مدة الضغط المستمر. الضغطة الأقصر لا تفعل شيئا. عند الضغطة القصيرة - ينطلق مرة واحدة عند تحرير مدخل التشغيل قبل انقضاء مدة الضغط المستمر. الضغط بعد العتبة لا يطلق شيئا، لذا استخدامه مع «عند الضغطة المطولة» على الزر نفسه يعطي التمييز بين الضغطة القصيرة والضغط المستمر. عند الضغطة المزدوجة - ينطلق عند ضغط مدخل التشغيل مرتين خلال نافذة الضغط. إذا بقي مضغوطا في الضغطة الثانية، يظل نشطا حتى التحرير.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>زر يزيد القيمة التراكمية ما دام مضغوطا</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>أعلى: زر يزيد القيمة التراكمية ما دام مضغوطا.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>زر ينقص القيمة التراكمية ما دام مضغوطا</value></data>
@@ -4817,7 +4817,7 @@
   <data name="GetProfiles_Community" xml:space="preserve"><value>المجتمع</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>استيراد ملف</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>يضيف الحفظ ملف تعريف عاديا يمكنك تعديله.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>المسبك بارد</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>تكوينات المجتمع</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>تصفح تكوينات المجتمع يصل PadMorph مباشرة بخدمة Steam، فقط عندما تبحث، ولا يحدث ذلك أبدا عند بدء التشغيل.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>تفعيل تكوينات المجتمع</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>البحث في الألعاب</value></data>

@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Naur postannen</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Hora cerf</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Maethas nem dewant</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Maga</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Cuia</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Iestad</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Maethais nem echuiannen</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Maethais nem lorthannen</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Panu cilannen</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Tano egor tobla PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Echuio egor lortho maethais nem</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Posto egor echuio pân carthas</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Tano egor tobla Theinas</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Carthas postannen</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Carthas echuiannen</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Posto minnad na Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del posta pân carthas a lortha i vaethais nem.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del postant i vinnad. Echuio i vaethais nem ad an padad.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Posto mîn nigol</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Heb i dill dhínen ir minnad henia mîn nigol hen. Posta pân nigyl, a tiriel rim cenir i vîn eno.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Carf iannannen pân</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (ú-iannannen)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Carf ú-vi palt Cerf</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>I nistad i cenir in thelias ir ledil tad o ialthad mangannen</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Manga haered dithen o vang, a in thelias tanar ui sarth maethas</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Maga</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Cuia</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Cui: {0} o {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Cilo carthas ben narth, egor nisto + bo Carthas an echad min.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Ú-gwistannen</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Talan gwistad</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Dadhrannen</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Aegas</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Ring</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Sedha</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Glinthad</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Tirad Vathron</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Nasto bain i dolt, rino i thyrn mi rind bân, a hando i thriw.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Nodo vathron egor dheltha an dirad.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Dîn i vachor, ú-henion nad.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Bân i dirannen maer.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} nastannen ad an în. Gern i dolt.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} dadbennen o yrn in dirad.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Rino mi rind bân, ar leithio.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Maer nan enedh a pada nan rain bain.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>Posta {0}% o enedh. Thurin na thalath {1}%.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Pada {0}% erui mi vên thind.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Hando na vethed, ar leithio.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Hannen na vethed a dandol na ledh.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Pada {0}% erui.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>Posta na {0}% ú na ledh.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Goiannad</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Goiannad ú-anírannen. Min pân retha lorn naden echuial hon.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} o {1} cui</value></data>
@@ -2426,7 +2451,7 @@ Lammad o PadMorph iaur vi colch hen: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Mae haered i minnad orthar an leithiad, egor dannar dan an nistad dan, sui % o i raeth pân. Echuida ir i minnad eno ab i sad lost.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Nediad</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Dadhrad vi Manc</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Erui: henna i eithel. Gwistad: nistad er manga i etholad cui, a i nistad abor leithia. Tas Lim: ab i sad lost, orthad nîth leithia a nistad nîth nista dan. Nediad: ortha egor dúda i noth nediad vi sern Am/Dad. Dadhrad vi Manc: dadhra i etholad o i rib ir sarn dadhrad mangar. Pend: lûg tholos ben lû (orthad a leithiad), sestannen vi ledil Am/Dad.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Erui: henna i eithel. Gwistad: nistad er manga i etholad cui, a i nistad abor leithia. Tas Lim: ab i sad lost, orthad nîth leithia a nistad nîth nista dan. Nediad: ortha egor dúda i noth nediad vi sern Am/Dad. Dadhrad vi Manc: dadhra i etholad o i rib ir sarn dadhrad mangar. Pend: lûg tholos ben lû (orthad a leithiad), sestannen vi ledil Am/Dad. Nistad laew - Car i gared ad ben i lû nu, lo i echuidad mangannen. Vi Nistad ann - Echuida erlu ab i echuidad mangannen anuir an i lû manc. Aphad estent ú car alnad. Vi Nistad estent - Echuida erlu ir i echuidad leithiannen nui i lû manc. Manc or i taeg echuida alnad, a ialthad hon gu Vi Nistad ann bo i sarn ain anna aphad egor manc. Vi Nistad tâd - Echuida ir i echuidad nistannen tad ben i lû nistad. Ir mangannen vi nistad tadui, bâr cui naden leithiad.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Sarn i ortha i noth nediad ir mangar</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Am: sarn i ortha i noth nediad ir mangar.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Sarn i dúda i noth nediad ir mangar</value></data>
@@ -2694,6 +2719,8 @@ Lammad o PadMorph iaur vi colch hen: {1}</value></data>
   <data name="Macro_NewMacro" xml:space="preserve"><value>Carthas hain</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Carthas {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Teitho echuidad</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Caro hain erui na vaen egor na theng. Esc egor Posto meth i deithad.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Teitho Cerdir</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Ú-sestannen. Nisto Teitho.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Sarn {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(lad)</value></data>
@@ -4951,7 +4978,7 @@ PadMorph ú-pol teitha i narn na crash.log ned PadMorph.exe. An teithad hen, ies
   <data name="GetProfiles_Community" xml:space="preserve"><value>Covas</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Gedo parlas</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Haudhad goianna panu senu, i pol gwista.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>I Gamp ring</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Panui covas</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Cestad panui covas ianna PadMorph na Steam, ero mi cestad, allu vi iestad.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Echuido Panui covas</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Cesto telias</value></data>
@@ -6602,7 +6629,7 @@ Dangara PadMorph hain sí? Sen aníra maeth orchal a lû dithen.</value></data>
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Iesta i guru hen ir edra: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD toblant i vaethas hen o thelias. Echuido Toblo o thelias an hon bo i balt Cerf.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph ú cen i cilith hen: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD bostant mîn nigol tolo na Windows. PadMorph heb ledil a sairn nigol, ú mîn, sí i dill glenna eno.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD bostant mîn nigol tolo na Windows. An cared i sen, echuio “Posto mîn nigol” an i nigol.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Maethas nem Xbox pen mîn. Cilo nûr maethas PlayStation egor Nintendo an menna mîn.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows dammen na i phanu hen o {0} bo sarn. An car hen mi PadMorph, goianno Ledil ferui panu an i phanu hen bo i balt Panui.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

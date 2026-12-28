@@ -3077,7 +3077,7 @@ E leʻi mafai e PadMorph ona tusi faʻamatalaga i le crash.log i tafatafa o PadM
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Shift layer</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Faʻafeliuina</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Tumutumu</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Malulu</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Nofo fua</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Vaʻai Muamua</value></data>
   <data name="Pad_Audio_Crossfeed_Bs2bDefault" xml:space="preserve"><value>bs2b masani</value></data>
   <data name="Pad_Audio_EqCol_On" xml:space="preserve"><value>Ola</value></data>

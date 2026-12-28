@@ -847,6 +847,7 @@ namespace PadMorph.Common.Input
                         taken |= (byte)(1 << bit);
                 _sentButtons = buttons;
             }
+            if (dx != 0 || dy != 0) OwnHidOutput.NoteMotion();
             try
             {
                 _sink.SubmitMouse(new HMMouseState

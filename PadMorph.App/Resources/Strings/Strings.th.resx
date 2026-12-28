@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>เอนจินหยุดแล้ว</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>กำลังรออุปกรณ์</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>คอนโทรลเลอร์เสมือนล้มเหลว</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>กำลังหลอม</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>กำลังทำงาน</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>กำลังเริ่มต้น</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>เปิดใช้งานคอนโทรลเลอร์เสมือนแล้ว</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>ปิดใช้งานคอนโทรลเลอร์เสมือนแล้ว</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>โปรไฟล์ที่ระบุ</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>แสดงหรือซ่อน PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>เปิดหรือปิดคอนโทรลเลอร์เสมือน</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>หยุดหรือเล่นแมโครทั้งหมดต่อ</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>แสดงหรือซ่อนการแมป</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>หยุดแมโครแล้ว</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>แมโครทำงานต่อแล้ว</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>หยุดการรีแมปเมื่อกด Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del จะหยุดแมโครทั้งหมดและปิดคอนโทรลเลอร์เสมือน</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del หยุดการรีแมปแล้ว เปิดคอนโทรลเลอร์เสมือนอีกครั้งเพื่อใช้งานต่อ</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>กันการเคลื่อนที่ของเมาส์</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>ทำให้ตัวชี้อยู่นิ่งขณะที่การแมปอ่านการเคลื่อนที่ของเมาส์นี้ มีผลกับเมาส์ทุกตัว และบางเกมยังเห็นการเคลื่อนที่อยู่</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>อุปกรณ์ใดก็ได้ที่เชื่อมต่ออยู่</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (ไม่ได้เชื่อมต่อ)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>อุปกรณ์ที่ไม่อยู่ในหน้าอุปกรณ์</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>การกดที่เกมเห็นเมื่อกดคีย์ทั้งคู่ค้างพร้อมกัน</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>ค้างการเอียงก้านเล็กน้อยเพื่อให้เกมแสดงปุ่มของคอนโทรลเลอร์ต่อไป</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>กำลังหลอม</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>กำลังทำงาน</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>ทำงาน: {0} จาก {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>เลือกแมโครในรายการ หรือกด + ข้าง “แมโคร” เพื่อสร้างใหม่</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>ดิบ</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>เลเยอร์ชิฟต์</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>กลับ</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>จุดสูงสุด</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>เย็น</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>ว่าง</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>แสดงตัวอย่าง</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>ทดสอบคอนโทรลเลอร์</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>กดทุกปุ่ม หมุนสติ๊กทั้งสองให้ครบวง และดึงทริกเกอร์ทั้งสอง</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>เชื่อมต่อคอนโทรลเลอร์หรือคีย์บอร์ดเพื่อทดสอบ</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>เอนจินปิดอยู่ จึงไม่มีการอ่านค่า</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>ทุกอย่างที่ทดสอบใช้งานได้</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} ถูกกดซ้ำเอง ปุ่มอาจสึกหรอ</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} ถูกกดค้างตั้งแต่เริ่มทดสอบ</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>หมุนให้ครบวงแล้วปล่อย</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>กลับสู่กึ่งกลางได้ดีและถึงขอบทุกทิศทาง</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>หยุดห่างจากกึ่งกลาง {0}% เดดโซน {1}% จะซ่อนไว้</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>ไปได้เพียง {0}% ในทิศทางที่อ่อนที่สุด</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>ดึงจนสุดแล้วปล่อย</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>ดึงได้จนสุดและกลับสู่ศูนย์</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>ไปได้เพียง {0}%</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>หยุดที่ {0}% แทนที่จะเป็นศูนย์</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>ส่วนเสริม</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>ฟีเจอร์เสริม แต่ละอย่างจะไม่รบกวนจนกว่าคุณจะเปิดใช้</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>เปิด {0} จาก {1}</value></data>
@@ -2425,7 +2450,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>ระยะที่อินพุตต้องยกขึ้นเพื่อปล่อย หรือกดกลับลงเพื่อกดอีกครั้ง คิดเป็นเปอร์เซ็นต์ของระยะกดเต็ม มีผลขณะที่อินพุตยังอยู่เลยเดดโซน</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>เพิ่มทีละขั้น</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>กลับทิศเมื่อกดค้าง</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>โดยตรง - อ่านดิสคริปเตอร์ของแหล่งที่มา สลับเปิด/ปิด - กดหนึ่งครั้งเพื่อคงเอาต์พุตไว้ และกดครั้งถัดไปเพื่อปล่อย แรพิดทริกเกอร์ - เมื่อเลยเดดโซน การยกขึ้นเล็กน้อยจะปล่อย และการกดลงเล็กน้อยจะกดอีกครั้ง เพิ่มทีละขั้น - ไล่ค่าตัวสะสมด้วยปุ่มขึ้น/ลง กลับทิศเมื่อกดค้าง - กลับเอาต์พุตของแถวขณะกดปุ่มตัวปรับเปลี่ยนค้างไว้ แรมป์ - เอนเวโลปของแกนตามเวลา (แอตแทกและรีลีส) ที่ควบคุมด้วยคีย์ทิศทางขึ้น/ลง</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>โดยตรง - อ่านดิสคริปเตอร์ของแหล่งที่มา สลับเปิด/ปิด - กดหนึ่งครั้งเพื่อคงเอาต์พุตไว้ และกดครั้งถัดไปเพื่อปล่อย แรพิดทริกเกอร์ - เมื่อเลยเดดโซน การยกขึ้นเล็กน้อยจะปล่อย และการกดลงเล็กน้อยจะกดอีกครั้ง เพิ่มทีละขั้น - ไล่ค่าตัวสะสมด้วยปุ่มขึ้น/ลง กลับทิศเมื่อกดค้าง - กลับเอาต์พุตของแถวขณะกดปุ่มตัวปรับเปลี่ยนค้างไว้ แรมป์ - เอนเวโลปของแกนตามเวลา (แอตแทกและรีลีส) ที่ควบคุมด้วยคีย์ทิศทางขึ้น/ลง เทอร์โบ - ทำแอ็กชันซ้ำตามช่วงเวลาด้านล่างตลอดเวลาที่กดตัวเรียกใช้ค้างไว้ เมื่อกดค้างนาน - ทำงานหนึ่งครั้งหลังจากกดตัวเรียกใช้ค้างต่อเนื่องครบเวลากดค้าง การแตะที่สั้นกว่าจะไม่มีผล เมื่อกดสั้น - ทำงานหนึ่งครั้งเมื่อปล่อยตัวเรียกใช้ก่อนครบเวลากดค้าง การกดค้างเกินค่าเกณฑ์จะไม่ทำอะไร การใช้คู่กับ “เมื่อกดค้างนาน” บนปุ่มเดียวกันจึงแยกการแตะกับการกดค้างได้ เมื่อกดสองครั้ง - ทำงานเมื่อกดตัวเรียกใช้สองครั้งภายในช่วงเวลาการกด หากกดค้างในการกดครั้งที่สอง จะทำงานอยู่จนกว่าจะปล่อย</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>ปุ่มที่ไล่ค่าตัวสะสมขึ้นขณะกดค้าง</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>ขึ้น: ปุ่มที่ไล่ค่าตัวสะสมขึ้นขณะกดค้าง</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>ปุ่มที่ไล่ค่าตัวสะสมลงขณะกดค้าง</value></data>
@@ -2693,6 +2718,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>แมโครใหม่</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>แมโคร {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>บันทึกตัวเรียกใช้</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>ทำหนึ่งครั้งบนคอนโทรลเลอร์หรือคีย์บอร์ด กด Esc หรือหยุดเพื่อจบการบันทึก</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>บันทึกแอ็กชัน</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>ยังไม่ได้ตั้ง คลิกปุ่มบันทึก</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>ปุ่ม {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(ไม่มี)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph เขียนรายละเอียดลงใน crash.log ข
   <data name="GetProfiles_Community" xml:space="preserve"><value>ชุมชน</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>นำเข้าไฟล์</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>การบันทึกจะเพิ่มโปรไฟล์ปกติที่คุณแก้ไขได้</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>เตาหลอมยังเย็นอยู่</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>คอนฟิกจากชุมชน</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>การเรียกดูคอนฟิกจากชุมชนจะเชื่อมต่อ PadMorph กับ Steam โดยตรง เฉพาะเมื่อคุณค้นหา และไม่เชื่อมต่อตอนเริ่มโปรแกรม</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>เปิดใช้คอนฟิกจากชุมชน</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>ค้นหาเกม</value></data>
@@ -6529,7 +6556,7 @@ PadMorph เขียนรายละเอียดลงใน crash.log ข
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>โปรไฟล์จะเริ่มโปรแกรมนี้เมื่อโหลด: {0}</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD เคยซ่อนคอนโทรลเลอร์นี้จากเกม เปิด ซ่อนจากเกม สำหรับคอนโทรลเลอร์นี้ในหน้าอุปกรณ์</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph ไม่มีการตั้งค่านี้: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD เคยกันการเคลื่อนที่ของเมาส์ไม่ให้ไปถึง Windows PadMorph กันได้เฉพาะปุ่มคีย์บอร์ดและปุ่มเมาส์ แต่กันการเคลื่อนที่ไม่ได้ ตัวชี้จึงยังเคลื่อนที่อยู่</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD เคยกันการเคลื่อนที่ของเมาส์ไม่ให้ไปถึง Windows หากต้องการแบบเดียวกัน ให้เปิด “กันการเคลื่อนที่ของเมาส์” สำหรับเมาส์ในหน้าอุปกรณ์</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>คอนโทรลเลอร์เสมือน Xbox ไม่มีการเคลื่อนไหว เลือกประเภทคอนโทรลเลอร์ PlayStation หรือ Nintendo เพื่อส่งการเคลื่อนไหว</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows เคยสลับกลับมาที่โปรไฟล์นี้จาก {0} ด้วยปุ่มหนึ่ง หากต้องการทำแบบนี้ใน PadMorph ให้เพิ่มทางลัดโปรไฟล์สำหรับโปรไฟล์นี้ในหน้าโปรไฟล์</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

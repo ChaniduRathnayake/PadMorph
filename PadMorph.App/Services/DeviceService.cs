@@ -240,8 +240,10 @@ namespace PadMorph.Services
                 {
                     device.HidHideEnabled = false;
                     device.ConsumeInputEnabled = false;
+                    device.MuteMouseMovement = false;
                     row.HidHideEnabled = false;
                     row.ConsumeInputEnabled = false;
+                    row.MuteMouseMovement = false;
                 }
             }
             row.SetAssignedSlots(remaining);
@@ -308,6 +310,7 @@ namespace PadMorph.Services
             {
                 ud.HidHideEnabled = row.HidHideEnabled;
                 ud.ConsumeInputEnabled = row.ConsumeInputEnabled;
+                ud.MuteMouseMovement = row.MuteMouseMovement;
                 // Force Raw Joystick Mode makes the device's mapping manual,
                 // so nothing its Bliss-Box port owed a slot is filled.
                 if (row.ForceRawJoystickMode && !ud.ForceRawJoystickMode)
@@ -385,10 +388,12 @@ namespace PadMorph.Services
             {
                 device.HidHideEnabled = false;
                 device.ConsumeInputEnabled = false;
+                device.MuteMouseMovement = false;
                 if (row != null)
                 {
                     row.HidHideEnabled = false;
                     row.ConsumeInputEnabled = false;
+                    row.MuteMouseMovement = false;
                 }
             }
 
@@ -542,6 +547,7 @@ namespace PadMorph.Services
             if (slotIndex < 0 || slotIndex >= InputManager.MaxPads) return;
 
             SettingsManager.SlotEnabled[slotIndex] = enabled;
+            SettingsManager.ForgetSlotCutOff(slotIndex);
             UiWake.Request();
             _settingsService.MarkDirty();
         }

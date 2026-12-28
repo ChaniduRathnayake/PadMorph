@@ -93,6 +93,7 @@ namespace PadMorph.Search
         {
             "HomePage" => SearchPage.Home,
             "AboutPage" => SearchPage.About,
+            "TesterPage" => SearchPage.Tester,
             "MainWindow" => SearchPage.Window,
             _ => SearchPage.Dialog,
         };
@@ -248,7 +249,7 @@ namespace PadMorph.Search
             /// <summary>A source of the catalog alone (a dialog, Home, About,
             /// the window): its buttons are entries whatever their words,
             /// an icon button's by its screen-reader name.</summary>
-            private bool CatalogOnly => _page is SearchPage.Dialog or SearchPage.Window or SearchPage.Home or SearchPage.About;
+            private bool CatalogOnly => _page is SearchPage.Dialog or SearchPage.Window or SearchPage.Home or SearchPage.About or SearchPage.Tester;
 
             public void Run()
             {

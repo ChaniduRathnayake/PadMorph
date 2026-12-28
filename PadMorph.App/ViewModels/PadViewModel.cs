@@ -7133,6 +7133,10 @@ namespace PadMorph.ViewModels
                 get => _name;
                 set => SetProperty(ref _name, value);
             }
+
+            /// <summary>What a screen reader and an assistant read of a box's
+            /// choice that a template draws.</summary>
+            public override string ToString() => Name ?? string.Empty;
         }
 
         public System.Collections.ObjectModel.ObservableCollection<MirrorSourceOption> MirrorSourceOptions { get; } = new();

@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>इंजिन थांबले</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>डिव्हाइसची प्रतीक्षा</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>व्हर्च्युअल कंट्रोलर अयशस्वी</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>घडवत आहे</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>सुरू आहे</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>सुरू होत आहे</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>व्हर्च्युअल कंट्रोलर सक्षम</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>व्हर्च्युअल कंट्रोलर अक्षम</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>जोडीच्या दोन्ही की दाबलेल्या असताना गेमला कोणता दाब दिसतो</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>गेम कंट्रोलर प्रॉम्प्ट दाखवत राहावेत म्हणून स्टिक थोडी वळलेली ठेवते</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>घडवत आहे</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>सुरू आहे</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>{1} पैकी {0} सक्रिय</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>यादीतील एक मॅक्रो निवडा, किंवा नवीन तयार करण्यासाठी “मॅक्रो” शेजारील + दाबा.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>रॉ</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>शिफ्ट लेयर</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>उलट</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>शिखर</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>थंड</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>निष्क्रिय</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>पूर्वावलोकन</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>अतिरिक्त</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>पर्यायी वैशिष्ट्ये. तुम्ही चालू करेपर्यंत प्रत्येक वैशिष्ट्य बाजूला राहते.</value></data>
@@ -2293,7 +2293,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>इनपुट सोडण्यासाठी किती वर यावे, किंवा पुन्हा दाबण्यासाठी किती खाली ढकलावे, त्याच्या पूर्ण हालचालीच्या टक्केवारीत. इनपुट डेडझोनच्या पुढे असताना हे लागू होते.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>वाढीव</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>होल्डवर उलट करा</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>थेट - स्रोत डिस्क्रिप्टर वाचतो. टॉगल - एक दाब आउटपुट चालू ठेवतो आणि पुढचा दाब सोडतो. रॅपिड ट्रिगर - डेडझोनच्या पुढे, थोडे वर येणे सोडते आणि थोडे ढकलणे पुन्हा दाबते. वाढीव - वर/खाली बटणांद्वारे संचयक वाढवतो. होल्डवर उलट करा - मॉडिफायर बटण दाबून असताना रांगेचे आउटपुट उलटवतो. रॅम्प - वर/खाली दिशा कीद्वारे चालणारा वेळेवर आधारित अक्ष लिफाफा (अटॅक आणि रिलीज).</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>थेट - स्रोत डिस्क्रिप्टर वाचतो. टॉगल - एक दाब आउटपुट चालू ठेवतो आणि पुढचा दाब सोडतो. रॅपिड ट्रिगर - डेडझोनच्या पुढे, थोडे वर येणे सोडते आणि थोडे ढकलणे पुन्हा दाबते. वाढीव - वर/खाली बटणांद्वारे संचयक वाढवतो. होल्डवर उलट करा - मॉडिफायर बटण दाबून असताना रांगेचे आउटपुट उलटवतो. रॅम्प - वर/खाली दिशा कीद्वारे चालणारा वेळेवर आधारित अक्ष लिफाफा (अटॅक आणि रिलीज). टर्बो - ट्रिगर दाबून ठेवेपर्यंत क्रिया खालील अंतराने पुन्हा पुन्हा चालवते. दीर्घ दाबावर - होल्ड वेळेपर्यंत ट्रिगर सतत दाबून ठेवल्यावर एकदा चालते. त्यापेक्षा लहान टॅपने काहीही होत नाही. लघु दाबावर - होल्ड वेळ संपण्यापूर्वी ट्रिगर सोडल्यावर एकदा चालते. थ्रेशोल्डपेक्षा जास्त वेळ दाबून ठेवल्यास काहीही चालत नाही, म्हणून त्याच बटणावर दीर्घ दाबावर सोबत जोडल्यास टॅप-विरुद्ध-होल्ड मिळते. दुहेरी दाबावर - प्रेस विंडोमध्ये ट्रिगर दोनदा दाबल्यावर चालते. दुसऱ्या दाबावर दाबून ठेवल्यास, सोडेपर्यंत ते सक्रिय राहते.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>दाबून ठेवल्यावर संचयक वर चढवणारे बटण</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>वर: दाबून ठेवल्यावर संचयक वर चढवणारे बटण.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>दाबून ठेवल्यावर संचयक खाली उतरवणारे बटण</value></data>
@@ -4815,7 +4815,7 @@ PadMorph ला तपशील PadMorph.exe च्या शेजारील 
   <data name="GetProfiles_Community" xml:space="preserve"><value>समुदाय</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>फाइल आयात करा</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>जतन केल्यावर तुम्ही संपादित करू शकता असे सामान्य प्रोफाइल जोडले जाते.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>फोर्ज थंड आहे</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>समुदाय कॉन्फिग</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>समुदाय कॉन्फिग ब्राउझ केल्याने PadMorph थेट Steam शी जोडते, फक्त तुम्ही शोध घेता तेव्हा, सुरू होताना कधीही नाही.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>समुदाय कॉन्फिग सक्षम करा</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>गेम शोधा</value></data>

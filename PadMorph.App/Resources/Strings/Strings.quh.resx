@@ -139,7 +139,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Motor sayachisqa</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Dispositivokunata suyachkan</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Control virtual mana llamk'arqanchu</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Forjachkan</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Llank'achkan</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Qallarichkan</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Control virtualkuna hap'ichisqa</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Control virtualkuna wañuchisqa</value></data>
@@ -286,14 +286,14 @@
   <data name="Pad_Socd_FoldHint" xml:space="preserve"><value>Iskay botonkuna kuska hap'isqa kaqtinku, mayqin ñit'iyta pukllaykuna rikunku</value></data>
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Iskay teclakuna kuska hap'isqa kaqtinku, mayqin ñit'iyta pukllaykuna rikunku</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Forjachkan</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Llank'achkan</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Chawa</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>Lluqsiq</value></data>
   <data name="Pad_Chip_Curve" xml:space="preserve"><value>Curva</value></data>
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Shift capakuna</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>T'ikrasqa</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Punta</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Chiri</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Samachkan</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Ñawpaqta qhaway</value></data>
   <data name="GameMods_PortInUse_Format" xml:space="preserve"><value>{0} puertota huk programa llamk'achishan, DSX hina. Chay programata wisq'ay, utaq huk puertota akllay.</value></data>
   <data name="GameMods_UnknownSender" xml:space="preserve"><value>Huk pukllay mod</value></data>

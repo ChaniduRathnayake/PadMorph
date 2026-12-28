@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Enjin dihentikan</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Menunggu peranti</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Pengawal maya gagal</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Menempa</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Berjalan</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Memulakan</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Pengawal Maya Didayakan</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Pengawal Maya Dinyahdayakan</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Tekanan mana yang dilihat permainan apabila kedua-dua kekunci dalam sepasang ditahan</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Menahan pesongan kayu bedik yang kecil supaya permainan terus menunjukkan paparan pengawal</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Menempa</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Berjalan</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Aktif: {0} daripada {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Pilih makro dalam senarai, atau tekan + di sebelah Makro untuk mencipta satu.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Mentah</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Lapisan Shift</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Terbalik</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Puncak</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Sejuk</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Melahu</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Pratonton</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Tambahan</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Ciri pilihan. Setiap satu tidak mengganggu sehingga anda menghidupkannya.</value></data>
@@ -2296,7 +2296,7 @@ Salinan versi sebelumnya berada dalam folder ini: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Sejauh mana input mesti naik untuk dilepaskan, atau ditolak semula ke bawah untuk ditekan sekali lagi, sebagai peratusan daripada gerakan penuhnya. Ia terpakai selagi input kekal melepasi zon mati.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Berperingkat</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Songsang Semasa Tahan</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Terus - baca deskriptor sumber. Togol - satu tekanan menahan output hidup dan tekanan seterusnya melepaskannya. Pencetus Pantas - melepasi zon mati, kenaikan kecil melepaskan dan tolakan kecil menekan semula. Berperingkat - menaikkan penumpuk melalui butang Atas/Bawah. Songsang Semasa Tahan - membalikkan output baris semasa butang pengubah suai ditahan. Tanjakan - sampul paksi berasaskan masa (serangan dan pelepasan) yang digerakkan oleh kekunci arah Atas/Bawah.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Terus - baca deskriptor sumber. Togol - satu tekanan menahan output hidup dan tekanan seterusnya melepaskannya. Pencetus Pantas - melepasi zon mati, kenaikan kecil melepaskan dan tolakan kecil menekan semula. Berperingkat - menaikkan penumpuk melalui butang Atas/Bawah. Songsang Semasa Tahan - membalikkan output baris semasa butang pengubah suai ditahan. Tanjakan - sampul paksi berasaskan masa (serangan dan pelepasan) yang digerakkan oleh kekunci arah Atas/Bawah. Turbo - Mengulang tindakan pada sela di bawah selagi pencetus ditahan. Semasa Tekan Lama - Dicetuskan sekali selepas pencetus ditahan berterusan selama masa tahan. Ketikan yang lebih singkat tidak melakukan apa-apa. Semasa Tekan Singkat - Dicetuskan sekali apabila pencetus dilepaskan sebelum masa tahan berlalu. Menahan melepasi ambang tidak mencetuskan apa-apa, jadi menggandingkannya dengan Semasa Tekan Lama pada butang yang sama memberikan ketik lawan tahan. Semasa Tekan Dua Kali - Dicetuskan apabila pencetus ditekan dua kali dalam tetingkap tekan. Jika ditahan pada tekanan kedua, ia kekal aktif sehingga dilepaskan.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Butang yang menaikkan penumpuk ke atas semasa ditahan</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Atas: butang yang menaikkan penumpuk ke atas semasa ditahan.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Butang yang menurunkan penumpuk ke bawah semasa ditahan</value></data>
@@ -4816,7 +4816,7 @@ PadMorph tidak dapat menulis butirannya ke crash.log di sebelah PadMorph.exe. Un
   <data name="GetProfiles_Community" xml:space="preserve"><value>Komuniti</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Import Fail</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Menyimpan menambah profil biasa yang boleh anda sunting.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Tempa Masih Sejuk</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Konfigurasi Komuniti</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Melayari konfigurasi komuniti menyambungkan PadMorph terus ke Steam, hanya apabila anda mencari, tidak pernah semasa permulaan.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Dayakan Konfigurasi Komuniti</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Cari Permainan</value></data>

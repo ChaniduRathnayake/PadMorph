@@ -61,6 +61,7 @@ namespace PadMorph.ViewModels
             if (d == null) return names;
             if (d.ShowInputHidingSection && d.ShowHidHideToggle && d.IsHidHideAvailable) names.Add(nameof(DeviceRowViewModel.HidHideEnabled));
             if (d.ShowInputHidingSection && d.ShowConsumeToggle) names.Add(nameof(DeviceRowViewModel.ConsumeInputEnabled));
+            if (d.ShowInputHidingSection && d.ShowMuteMouseMovement) names.Add(nameof(DeviceRowViewModel.MuteMouseMovement));
             if (d.ShowPowerSection && d.ShowIdleDisconnect) names.Add(nameof(DeviceRowViewModel.IdleDisconnectMinutes));
             if (d.ShowPowerSection && d.ShowQuickCharge) names.Add(nameof(DeviceRowViewModel.QuickChargeEnabled));
             if (d.ShowNativeArrows) names.Add(nameof(DeviceRowViewModel.BlissBoxNativeArrows));

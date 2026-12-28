@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Huminto ang engine</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Naghihintay ng mga device</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Pumalya ang virtual controller</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Nagpapanday</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Tumatakbo</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Inihahanda</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Naka-enable ang mga virtual controller</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Naka-disable ang mga virtual controller</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Aling pindot ang makikita ng laro kapag sabay na hawak ang dalawang key ng isang pares</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Humahawak ng maliit na deflection ng stick para patuloy na ipakita ng laro ang mga prompt ng controller</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Nagpapanday</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Tumatakbo</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Live: {0} sa {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Pumili ng macro sa listahan, o pindutin ang + sa tabi ng Mga Macro para gumawa ng isa.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Raw</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Mga Shift Layer</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Baligtad</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Tuktok</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Malamig</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Idle</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Preview</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Mga Extra</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Mga opsyonal na feature. Hindi ito makakaabala hangga't hindi mo ino-on.</value></data>
@@ -2296,7 +2296,7 @@ May kopya ng nakaraang bersyon sa folder na ito: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Gaano kalayo dapat tumaas ang input para bumitaw, o bumalik pababa para muling pumindot, bilang porsyento ng buong biyahe nito. Ipinapatupad habang nasa labas ng deadzone ang input.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Incremental</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Invert Habang Hawak</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct - basahin ang source descriptor. Toggle - ang isang pindot ay pinapanatiling naka-on ang output at ang susunod na pindot ay bumibitaw. Rapid Trigger - lampas sa deadzone, ang maliit na pagtaas ay bumibitaw at ang maliit na pagtulak ay muling pumipindot. Incremental - itaas-baba ang accumulator gamit ang mga Up/Down button. Invert Habang Hawak - baligtarin ang output ng row habang nakahawak ang modifier button. Ramp - time-based na axis envelope (attack at release) na pinapatakbo ng mga Up/Down direction key.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct - basahin ang source descriptor. Toggle - ang isang pindot ay pinapanatiling naka-on ang output at ang susunod na pindot ay bumibitaw. Rapid Trigger - lampas sa deadzone, ang maliit na pagtaas ay bumibitaw at ang maliit na pagtulak ay muling pumipindot. Incremental - itaas-baba ang accumulator gamit ang mga Up/Down button. Invert Habang Hawak - baligtarin ang output ng row habang nakahawak ang modifier button. Ramp - time-based na axis envelope (attack at release) na pinapatakbo ng mga Up/Down direction key. Turbo - Inuulit ang mga aksyon sa interval sa ibaba hangga't hawak ang trigger. Sa Mahabang Pindot - Gumagana nang isang beses pagkatapos hawakan nang tuloy-tuloy ang trigger sa buong hold time. Walang gagawin ang mas maikling tap. Sa Maikling Pindot - Gumagana nang isang beses kapag binitawan ang trigger bago lumipas ang hold time. Kapag lumampas sa threshold ang paghawak, walang gagana, kaya ang pagsasama nito sa Sa Mahabang Pindot sa parehong button ay nagbibigay ng tap-vs-hold. Sa Dobleng Pindot - Gumagana kapag dalawang beses pinindot ang trigger sa loob ng press window. Kung hawak sa ikalawang pindot, mananatili itong aktibo hanggang bitawan.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Button na unti-unting nagtataas ng accumulator habang hawak</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Up: button na unti-unting nagtataas ng accumulator habang hawak.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Button na unti-unting nagbababa ng accumulator habang hawak</value></data>
@@ -4639,7 +4639,7 @@ Hindi maisulat ng PadMorph ang mga detalye sa crash.log sa tabi ng PadMorph.exe.
   <data name="GetProfiles_Community" xml:space="preserve"><value>Community</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Mag-import ng File</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Ang pag-save ay magdaragdag ng karaniwang profile na maaari mong i-edit.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Malamig ang Forge</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Community Configs</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Ang pag-browse ng community config ay direktang ikinokonekta ang PadMorph sa Steam, kapag naghahanap ka lang at hindi kailanman sa startup.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>I-enable ang Community Configs</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Maghanap ng Laro</value></data>

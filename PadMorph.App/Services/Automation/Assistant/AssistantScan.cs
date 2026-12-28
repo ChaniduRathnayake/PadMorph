@@ -38,6 +38,27 @@ namespace PadMorph.Services.Automation
             MacroActionType.ToggleMouseButton, MacroActionType.ToggleWheel,
         };
 
+        /// <summary>What the user is asked about before a profile file comes
+        /// in by hand: each program its macros run, and each sound they would
+        /// fetch from another computer, which hands that computer the user's
+        /// sign-in to Windows. A macro that is always on runs with no press,
+        /// so a shared profile is asked about before it is imported.</summary>
+        internal static List<string> Programs(ProfileData profile)
+        {
+            var lines = new List<string>();
+            foreach (var macro in profile?.Macros ?? System.Array.Empty<MacroData>())
+                foreach (var action in macro?.Actions ?? System.Array.Empty<ActionData>())
+                {
+                    if (action == null) continue;
+                    bool remote = action.Type == MacroActionType.PlaySound
+                        && action.SoundFilePath?.Trim().Replace('/', '\\').StartsWith(@"\\", System.StringComparison.Ordinal) == true;
+                    if (action.Type != MacroActionType.RunProgram && !remote) continue;
+                    foreach (string line in Macro(new MacroData { Actions = new[] { action } }))
+                        if (!lines.Contains(line)) lines.Add(line);
+                }
+            return lines;
+        }
+
         /// <summary>What one macro would do outside PadMorph.</summary>
         internal static List<string> Macro(MacroData macro)
         {

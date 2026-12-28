@@ -454,7 +454,8 @@ namespace PadMorph.Common.Input
         /// descriptor (gyro, touchpad, motion): every kind but the ones that
         /// read a descriptor or keys.</summary>
         private static bool ReadsWithoutDescriptor(string kind)
-            => !(string.IsNullOrEmpty(kind) || kind is "Direct" or "Toggle" or "RapidTrigger" or "Incremental" or "Ramped" or "InvertOnHold");
+            => !(string.IsNullOrEmpty(kind) || kind is "Direct" or "Toggle" or "RapidTrigger" or "Incremental" or "Ramped" or "InvertOnHold"
+                || PadMorph.Engine.Common.Mapping.SourceEvaluator.IsPressModeKind(kind));
 
         private OutputCause ReadCause(string deviceGuid, string descriptor, IReadOnlyList<Guid> devices, bool wholeDevice)
         {

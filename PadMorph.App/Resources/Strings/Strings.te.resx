@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>ఇంజిన్ ఆగింది</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>పరికరాల కోసం వేచి ఉంది</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>వర్చువల్ కంట్రోలర్ విఫలమైంది</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>ఫోర్జింగ్</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>నడుస్తోంది</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>ప్రారంభమవుతోంది</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>వర్చువల్ కంట్రోలర్లు ప్రారంభించబడ్డాయి</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>వర్చువల్ కంట్రోలర్లు నిలిపివేయబడ్డాయి</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>నిర్దిష్ట ప్రొఫైల్</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>PadMorph ను చూపు లేదా దాచు</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>వర్చువల్ కంట్రోలర్లను ఆన్ లేదా ఆఫ్ చేయి</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>అన్ని మాక్రోలను ఆపు లేదా కొనసాగించు</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>మ్యాపింగ్‌లను చూపు లేదా దాచు</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>మాక్రోలు ఆగాయి</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>మాక్రోలు కొనసాగుతున్నాయి</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Ctrl+Alt+Del నొక్కితే రీమ్యాపింగ్ ఆపు</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del అన్ని మాక్రోలను ఆపి, వర్చువల్ కంట్రోలర్లను ఆఫ్ చేస్తుంది.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del రీమ్యాపింగ్‌ను ఆపింది. కొనసాగించడానికి వర్చువల్ కంట్రోలర్లను మళ్లీ ఆన్ చేయండి.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>మౌస్ కదలికను ఆపు</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>ఒక మ్యాపింగ్ ఈ మౌస్ కదలికను చదువుతున్నప్పుడు పాయింటర్‌ను కదలకుండా ఉంచుతుంది. ఇది అన్ని మౌస్‌లను ఆపుతుంది, కొన్ని గేమ్‌లు కదలికను ఇంకా చూస్తాయి.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>కనెక్ట్ అయిన ఏ పరికరమైనా</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (కనెక్ట్ కాలేదు)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>పరికరాలు పేజీలో లేని పరికరం</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>జతలోని రెండు కీలు నొక్కి ఉన్నప్పుడు గేమ్‌లకు ఏ నొక్కు కనిపిస్తుంది</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>చిన్న స్టిక్ విక్షేపాన్ని పట్టి ఉంచి, గేమ్‌లు కంట్రోలర్ సూచనలు చూపేలా చేస్తుంది</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>ఫోర్జింగ్</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>నడుస్తోంది</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>లైవ్: {1} లో {0}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>జాబితాలో ఒక మాక్రోను ఎంచుకోండి, లేదా కొత్తది సృష్టించడానికి “మాక్రోలు” పక్కన ఉన్న + నొక్కండి.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>రా</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>షిఫ్ట్ లేయర్లు</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>విలోమం</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>శిఖరం</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>కోల్డ్</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>నిష్క్రియం</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>ప్రివ్యూ</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>కంట్రోలర్ పరీక్ష</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>ప్రతి బటన్‌ను నొక్కండి, రెండు స్టిక్‌లను పూర్తి వృత్తంలో తిప్పండి, రెండు ట్రిగ్గర్‌లను లాగండి.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>పరీక్షించడానికి కంట్రోలర్ లేదా కీబోర్డ్‌ను కనెక్ట్ చేయండి.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>ఇంజిన్ ఆఫ్‌లో ఉంది, కాబట్టి ఏదీ చదవబడదు.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>పరీక్షించినవన్నీ పనిచేస్తున్నాయి.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} తనంతట తానే మళ్లీ నొక్కుకుంది. బటన్ అరిగిపోయి ఉండవచ్చు.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} పరీక్ష మొదలైనప్పటి నుండి నొక్కి ఉంది.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>పూర్తి వృత్తంలో తిప్పి, వదిలేయండి.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>బాగా మధ్యకు వస్తుంది, అన్ని వైపులా అంచును చేరుతుంది.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>మధ్య నుండి {0}% దూరంలో ఆగుతుంది. {1}% డెడ్‌జోన్ దీన్ని దాస్తుంది.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>బలహీనమైన దిశలో {0}% మాత్రమే చేరుతుంది.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>పూర్తిగా లాగి, వదిలేయండి.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>పూర్తిగా లాగబడుతుంది, సున్నాకు తిరిగి వస్తుంది.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>{0}% మాత్రమే చేరుతుంది.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>సున్నాకు బదులు {0}% వద్ద ఆగుతుంది.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>ఎక్స్‌ట్రాలు</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>ఐచ్ఛిక ఫీచర్లు. మీరు ఆన్ చేసే వరకు ప్రతిదీ పక్కనే ఉంటుంది.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{1} లో {0} ఆన్</value></data>
@@ -2425,7 +2450,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>విడుదల కావడానికి ఇన్‌పుట్ ఎంత పైకి రావాలి, లేదా మళ్లీ నొక్కడానికి ఎంత కిందికి నెట్టాలి, దాని పూర్తి కదలికలో శాతంగా. ఇన్‌పుట్ డెడ్ జోన్ దాటి ఉన్నంతసేపు ఇది వర్తిస్తుంది.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>క్రమానుగత</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>హోల్డ్‌లో విలోమం</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>నేరుగా - మూల డిస్క్రిప్టర్‌ను చదువుతుంది. టోగుల్ - ఒక నొక్కు అవుట్‌పుట్‌ను ఆన్‌లో ఉంచుతుంది, తర్వాతి నొక్కు విడుదల చేస్తుంది. రాపిడ్ ట్రిగ్గర్ - డెడ్ జోన్ దాటాక, చిన్న పెరుగుదల విడుదల చేస్తుంది, చిన్న నెట్టు మళ్లీ నొక్కుతుంది. క్రమానుగత - Up/Down బటన్ల ద్వారా అక్యుములేటర్‌ను పెంచుతుంది. హోల్డ్‌లో విలోమం - మాడిఫైయర్ బటన్ నొక్కి ఉన్నంతసేపు వరుస అవుట్‌పుట్‌ను తిప్పుతుంది. ర్యాంప్ - Up/Down దిశ కీలతో నడిచే, సమయం ఆధారిత అక్ష ఎన్వలప్ (అటాక్ మరియు రిలీజ్).</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>నేరుగా - మూల డిస్క్రిప్టర్‌ను చదువుతుంది. టోగుల్ - ఒక నొక్కు అవుట్‌పుట్‌ను ఆన్‌లో ఉంచుతుంది, తర్వాతి నొక్కు విడుదల చేస్తుంది. రాపిడ్ ట్రిగ్గర్ - డెడ్ జోన్ దాటాక, చిన్న పెరుగుదల విడుదల చేస్తుంది, చిన్న నెట్టు మళ్లీ నొక్కుతుంది. క్రమానుగత - Up/Down బటన్ల ద్వారా అక్యుములేటర్‌ను పెంచుతుంది. హోల్డ్‌లో విలోమం - మాడిఫైయర్ బటన్ నొక్కి ఉన్నంతసేపు వరుస అవుట్‌పుట్‌ను తిప్పుతుంది. ర్యాంప్ - Up/Down దిశ కీలతో నడిచే, సమయం ఆధారిత అక్ష ఎన్వలప్ (అటాక్ మరియు రిలీజ్). టర్బో - ట్రిగ్గర్ పట్టుకున్నంత సేపు కింద ఉన్న వ్యవధిలో చర్యలను పునరావృతం చేస్తుంది. ఎక్కువసేపు నొక్కినప్పుడు - ట్రిగ్గర్ను హోల్డ్ సమయం వరకు నిరంతరంగా పట్టుకున్న తర్వాత ఒకసారి అమలవుతుంది. అంతకంటే చిన్న ట్యాప్ ఏమీ చేయదు. తక్కువసేపు నొక్కినప్పుడు - హోల్డ్ సమయం గడవక ముందే ట్రిగ్గర్ విడిచినప్పుడు ఒకసారి అమలవుతుంది. థ్రెషోల్డ్ దాటి పట్టుకుంటే ఏదీ అమలు కాదు, కాబట్టి అదే బటన్పై ఎక్కువసేపు నొక్కినప్పుడుతో జతచేస్తే ట్యాప్, హోల్డ్ రెండూ లభిస్తాయి. రెండుసార్లు నొక్కినప్పుడు - నొక్కు విండోలో ట్రిగ్గర్ను రెండుసార్లు నొక్కినప్పుడు అమలవుతుంది. రెండవ నొక్కులో పట్టుకుంటే, విడిచే వరకు క్రియాశీలంగా ఉంటుంది.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>నొక్కి ఉంచినప్పుడు అక్యుములేటర్‌ను పైకి పెంచే బటన్</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>పైకి: నొక్కి ఉంచినప్పుడు అక్యుములేటర్‌ను పైకి పెంచే బటన్.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>నొక్కి ఉంచినప్పుడు అక్యుములేటర్‌ను కిందికి తగ్గించే బటన్</value></data>
@@ -2693,6 +2718,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>కొత్త మాక్రో</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>మాక్రో {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>ట్రిగ్గర్‌ను రికార్డ్ చేయి</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>వాటిని కంట్రోలర్ లేదా కీబోర్డ్‌పై ఒకసారి చేయండి. Esc లేదా ఆపు రికార్డింగ్‌ను ముగిస్తుంది.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>చర్యలను రికార్డ్ చేయి</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>సెట్ చేయలేదు. రికార్డ్ నొక్కండి.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>బటన్ {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(ఏదీ లేదు)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph వివరాలను PadMorph.exe పక్కన crash.log లో 
   <data name="GetProfiles_Community" xml:space="preserve"><value>కమ్యూనిటీ</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>ఫైల్ దిగుమతి చేయి</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>సేవ్ చేస్తే సవరించగల సాధారణ ప్రొఫైల్ జోడించబడుతుంది.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>ఫోర్జ్ చల్లబడింది</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>కమ్యూనిటీ కాన్ఫిగరేషన్లు</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>కమ్యూనిటీ కాన్ఫిగరేషన్లను బ్రౌజ్ చేయడం PadMorph ను నేరుగా Steam కు కనెక్ట్ చేస్తుంది, మీరు శోధించినప్పుడు మాత్రమే, ప్రారంభంలో ఎప్పుడూ కాదు.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>కమ్యూనిటీ కాన్ఫిగరేషన్లను ఎనేబుల్ చేయి</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>గేమ్లను శోధించు</value></data>
@@ -6529,7 +6556,7 @@ PadMorph వాటిని ఇప్పుడు అన్ఇన్స్టా
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>ఇది లోడ్ అయినప్పుడు ఈ ప్రోగ్రామ్‌ను ప్రారంభిస్తుంది: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD ఈ కంట్రోలర్‌ను గేమ్‌ల నుండి దాచింది. పరికరాలు పేజీలో దీని కోసం గేమ్‌ల నుండి దాచు ను ఆన్ చేయండి.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph-లో అలాంటి సెట్టింగ్ లేదు: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD మౌస్ కదలిక Windowsకు చేరకుండా ఆపింది. PadMorph కీలు మరియు మౌస్ బటన్లను ఆపుతుంది కానీ కదలికను ఆపదు, కాబట్టి పాయింటర్ ఇంకా కదులుతుంది.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD మౌస్ కదలిక Windowsకు చేరకుండా ఆపింది. అదే చేయడానికి పరికరాల పేజీలో మౌస్ కోసం “మౌస్ కదలికను ఆపు” ఆన్ చేయండి.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Xbox వర్చువల్ కంట్రోలర్‌కు మోషన్ ఉండదు. మోషన్ పంపడానికి PlayStation లేదా Nintendo కంట్రోలర్ రకాన్ని ఎంచుకోండి.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows ఒక బటన్ ద్వారా {0} నుండి ఈ ప్రొఫైల్‌కు తిరిగి వచ్చింది. PadMorph-లో అలా చేయడానికి, ప్రొఫైళ్లు పేజీలో ఈ ప్రొఫైల్ కోసం ఒక ప్రొఫైల్ షార్ట్కట్ జోడించండి.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

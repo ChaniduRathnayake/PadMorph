@@ -253,7 +253,7 @@
   <data name="Pad_Kind_MouseButton" xml:space="preserve"><value>Konopo ya mouse</value></data>
   <data name="Pad_Kind_LeftHand_Format" xml:space="preserve"><value>{0}, seatla sa molema</value></data>
   <data name="Pad_Kind_RightHand_Format" xml:space="preserve"><value>{0}, seatla sa moja</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>E a bopa</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>E a dira</value></data>
   <data name="RemoteLink_Connect" xml:space="preserve"><value>Golaganya</value></data>
   <data name="RemoteLink_Connected" xml:space="preserve"><value>E golagantswe</value></data>
   <data name="RemoteLink_PairTitle" xml:space="preserve"><value>Kopanya le khomputara e nngwe?</value></data>
@@ -3309,7 +3309,7 @@ A o batla gore PadMorph e di tlose jaanong? Se se tlhoka tetla ya admin mme se k
   <data name="GetProfiles_Community" xml:space="preserve"><value>Setšhaba</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Tsenya faele</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Go boloka go oketsa porofaele e e tlwaelegileng e o ka e fetolang.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Forge e tsididi</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Di config tsa setšhaba</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Go batla di config tsa setšhaba go golaganya PadMorph le Steam ka tlhamalalo, fela fa o batla, e seng fa e simolola.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Bulela di config tsa setšhaba</value></data>
   <data name="Workshop_Becomes" xml:space="preserve"><value>E nna</value></data>
@@ -3372,7 +3372,7 @@ A o batla gore PadMorph e di tlose jaanong? Se se tlhoka tetla ya admin mme se k
   <data name="Main_EngineStopped" xml:space="preserve"><value>Enjine e emisitswe</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>E letetse didirisiwa</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Controller ya virtual e paletswe</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>E a bopa</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>E a dira</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Go simolodisa</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Dicontroller tsa virtual di kgontshitswe</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Dicontroller tsa virtual ga di a kgontshiwa</value></data>
@@ -3411,7 +3411,7 @@ A o batla gore PadMorph e di tlose jaanong? Se se tlhoka tetla ya admin mme se k
   <data name="DreamcastScreen_Subtitle" xml:space="preserve"><value>Ga go sepe se fitlhang kwa port go fitlha o boloka.</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>E a dira: {0} ya {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Tlhopha macro mo lenaneong, kgotsa tobetsa + fa thoko ga Dimacro go dira e nngwe.</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>E tsididi</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>E iketlile</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Ponelopele</value></data>
   <data name="Profiles_Starters" xml:space="preserve"><value>Diporofaele tsa go simolola</value></data>
   <data name="Profiles_StartersHint" xml:space="preserve"><value>Diporofaele tse di setseng di baakantswe tsa mofuta otlhe wa metshameko. Tlhopha nngwe, abela controller epe fela, mme o tshameke.</value></data>

@@ -165,7 +165,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Injiniin dhaabbateera</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Meeshaalee eeggachaa jira</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Kontirolaan fakkeessaa hin milkoofne</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Tumaa jira</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Hojjechaa jira</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Jalqabaa jira</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Kontirolaawwan fakkeessaa banameera</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Kontirolaawwan fakkeessaa cufameera</value></data>
@@ -3196,7 +3196,7 @@ PadMorph amma akka isaan haqu barbaaddaa? Kun hayyama bulchaa barbaada, yeroo mu
   <data name="Pad_Kind_LeftHand_Format" xml:space="preserve"><value>{0}, harka bitaa</value></data>
   <data name="Pad_Kind_RightHand_Format" xml:space="preserve"><value>{0}, harka mirgaa</value></data>
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Tumaa jira</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Hojjechaa jira</value></data>
   <data name="Macro_Do_Header" xml:space="preserve"><value>Godhi</value></data>
   <data name="Common_Rename" xml:space="preserve"><value>Maqaa jijjiiri</value></data>
   <data name="Menu_NewMenu" xml:space="preserve"><value>Baafata haaraa</value></data>
@@ -3450,7 +3450,7 @@ PadMorph amma akka isaan haqu barbaaddaa? Kun hayyama bulchaa barbaada, yeroo mu
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Sadarkaalee Shift</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Garagalfame</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Fiixee</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Qorraa</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Hojii malee</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Argisiisa</value></data>
   <data name="FlydigiScreen_Subtitle" xml:space="preserve"><value>Hanga ati ergituutti wanti tokkollee to'ataa hin ga'u.</value></data>
   <data name="FlydigiScreen_Hint_ProfileName" xml:space="preserve"><value>Maqaa piroofaayilii hojii irra jiruu akkuma yeroo ati ergitu jiru. Kontirolaan jijjiirraa piroofaayilii keessa illee ni qabata.</value></data>

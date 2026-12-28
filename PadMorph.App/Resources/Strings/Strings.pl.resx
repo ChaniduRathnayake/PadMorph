@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Silnik zatrzymany</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Oczekiwanie na urządzenia</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Błąd wirtualnego kontrolera</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Kucie</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Działa</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Inicjowanie</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Wirtualne kontrolery włączone</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Wirtualne kontrolery wyłączone</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Określony profil</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Pokaż lub ukryj PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Włącz lub wyłącz wirtualne kontrolery</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Zatrzymaj lub wznów wszystkie makra</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Pokaż lub ukryj mapowania</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Makra zatrzymane</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Makra wznowione</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Zatrzymaj mapowanie po Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del zatrzymuje wszystkie makra i wyłącza wirtualne kontrolery.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del zatrzymał mapowanie. Włącz ponownie wirtualne kontrolery, aby wznowić.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Blokuj ruch myszy</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Utrzymuje kursor w miejscu, gdy mapowanie odczytuje ruch tej myszy. Blokuje wszystkie myszy, a niektóre gry nadal widzą ruch.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Dowolne podłączone urządzenie</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (niepodłączone)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Urządzenie, którego nie ma na stronie Urządzenia</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Które naciśnięcie widzi gra, gdy oba klawisze pary są wciśnięte</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Utrzymuje niewielkie wychylenie drążka, by gry nadal pokazywały podpowiedzi kontrolera</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Kucie</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Działa</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Aktywne: {0} z {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Wybierz makro z listy lub naciśnij + obok nagłówka Makra, aby utworzyć nowe.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Surowe</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Warstwy Shift</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Odwrócony</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Szczyt</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Zimny</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Bezczynny</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Podgląd</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Test kontrolera</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Naciśnij każdy przycisk, obróć obie gałki pełnym kołem i pociągnij oba spusty.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Podłącz kontroler lub klawiaturę, aby je przetestować.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Silnik jest wyłączony, więc nic nie jest odczytywane.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Wszystko, co przetestowano, działa.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0}: samoistne ponowne naciśnięcie. Przycisk może być zużyty.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0}: wciśnięty od początku testu.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Obróć pełnym kołem i puść.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Dobrze wraca do środka i wszędzie sięga krawędzi.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>W spoczynku {0}% od środka. Martwa strefa {1}% to ukryje.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>W najsłabszym kierunku sięga tylko {0}%.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Pociągnij do końca i puść.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Wciska się do końca i wraca do zera.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Sięga tylko {0}%.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>W spoczynku {0}% zamiast zera.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Dodatki</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Funkcje opcjonalne. Każda zostaje w tle, dopóki jej nie włączysz.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>włączone: {0} z {1}</value></data>
@@ -2425,7 +2450,7 @@ Kopia poprzedniej wersji znajduje się w tym folderze: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Jak daleko wejście musi się unieść, aby nastąpiło zwolnienie, lub ponownie opuścić, aby nastąpiło naciśnięcie, jako procent pełnego skoku. Działa, dopóki wejście pozostaje poza martwą strefą.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Przyrostowe</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Odwrócenie przy przytrzymaniu</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Bezpośrednie – odczyt deskryptora źródła. Przełączanie – jedno naciśnięcie włącza wyjście, a następne je zwalnia. Rapid Trigger – poza martwą strefą niewielkie uniesienie zwalnia, a niewielkie wciśnięcie naciska ponownie. Przyrostowe – zmiana akumulatora przyciskami W górę/W dół. Odwrócenie przy przytrzymaniu – odwraca wyjście wiersza, gdy przytrzymany jest przycisk modyfikatora. Rampa – czasowa obwiednia osi (atak i zwolnienie) sterowana klawiszami kierunków W górę/W dół.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Bezpośrednie – odczyt deskryptora źródła. Przełączanie – jedno naciśnięcie włącza wyjście, a następne je zwalnia. Rapid Trigger – poza martwą strefą niewielkie uniesienie zwalnia, a niewielkie wciśnięcie naciska ponownie. Przyrostowe – zmiana akumulatora przyciskami W górę/W dół. Odwrócenie przy przytrzymaniu – odwraca wyjście wiersza, gdy przytrzymany jest przycisk modyfikatora. Rampa – czasowa obwiednia osi (atak i zwolnienie) sterowana klawiszami kierunków W górę/W dół. Turbo - Powtarza akcje w podanym niżej interwale, dopóki wyzwalacz jest przytrzymany. Przy długim naciśnięciu - Uruchamia się raz, gdy wyzwalacz jest nieprzerwanie przytrzymany przez czas przytrzymania. Krótsze naciśnięcie nic nie robi. Przy krótkim naciśnięciu - Uruchamia się raz, gdy wyzwalacz zostanie zwolniony przed upływem czasu przytrzymania. Przytrzymanie dłużej niż próg niczego nie uruchamia, więc połączenie z trybem Przy długim naciśnięciu na tym samym przycisku daje rozróżnienie krótkiego naciśnięcia i przytrzymania. Przy podwójnym naciśnięciu - Uruchamia się, gdy wyzwalacz zostanie naciśnięty dwa razy w oknie naciśnięć. Jeśli przy drugim naciśnięciu jest przytrzymany, pozostaje aktywne do zwolnienia.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Przycisk, który podczas przytrzymania zwiększa akumulator</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>W górę: przycisk, który podczas przytrzymania zwiększa akumulator.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Przycisk, który podczas przytrzymania zmniejsza akumulator</value></data>
@@ -2693,6 +2718,8 @@ Kopia poprzedniej wersji znajduje się w tym folderze: {1}</value></data>
   <data name="Macro_NewMacro" xml:space="preserve"><value>Nowe makro</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Makro {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Nagraj wyzwalacz</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Wykonaj je raz na kontrolerze lub klawiaturze. Esc lub Zatrzymaj kończy nagrywanie.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Nagraj akcje</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Nie ustawiono. Kliknij Nagraj.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Przyc. {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(brak)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph nie mógł zapisać szczegółów w pliku crash.log obok pliku PadMorph
   <data name="GetProfiles_Community" xml:space="preserve"><value>Społeczność</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Importuj plik</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Zapisanie dodaje zwykły profil, który możesz edytować.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Kuźnia jest zimna</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Konfiguracje społeczności</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Przeglądanie konfiguracji społeczności łączy PadMorph bezpośrednio ze Steam, tylko podczas wyszukiwania i nigdy przy uruchamianiu.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Włącz konfiguracje społeczności</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Szukaj gier</value></data>
@@ -6529,7 +6556,7 @@ Czy PadMorph ma je teraz odinstalować? Wymaga to uprawnień administratora i mo
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Przy wczytaniu uruchamia ten program: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD ukrywał ten kontroler przed grami. Włącz dla niego Ukryj przed grami na stronie Urządzenia.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph nie zna takiego ustawienia: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD blokował dotarcie ruchu myszy do Windows. PadMorph blokuje klawisze i przyciski myszy, ale nie ruch, więc kursor nadal się porusza.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD blokował dotarcie ruchu myszy do Windows. Aby zrobić to samo, włącz „Blokuj ruch myszy” dla myszy na stronie urządzeń.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Wirtualny kontroler Xbox nie ma ruchu. Wybierz typ kontrolera PlayStation lub Nintendo, aby wysyłać ruch.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows wracał do tego profilu z profilu {0} po naciśnięciu przycisku. Aby zrobić to w PadMorph, dodaj Skrót profilu dla tego profilu na stronie Profile.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

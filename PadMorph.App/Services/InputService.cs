@@ -501,6 +501,11 @@ namespace PadMorph.Services
         /// from the #91 profile-shortcut mode <see cref="SwitchProfileMode.ToggleVCsDisabled"/>.</summary>
         public Action ToggleVCsDisabled { get; set; }
 
+        /// <summary>Turns every virtual controller off for Ctrl+Alt+Del,
+        /// remembering which were on. Set by MainWindow, as
+        /// <see cref="ToggleVCsDisabled"/> is.</summary>
+        public Action CutOffRemapping { get; set; }
+
         /// <summary>Raised on the UI thread after an auto (foreground-match)
         /// switch actually changes the active profile. Manual paths
         /// (shortcuts, Load button, switcher flyout) never raise it. The
@@ -2648,6 +2653,8 @@ namespace PadMorph.Services
         {
             if (System.Threading.Interlocked.Exchange(ref _stopped, 1) != 0) return;
 
+            StopMacroStepRecording();
+
             // Re-enable any Bluetooth LE devnodes still inside their #162
             // disconnect window. The delayed re-enable task dies with the
             // process, and a stranded-disabled node leaves the pad unable
@@ -2723,6 +2730,7 @@ namespace PadMorph.Services
                 }
                 // The device overlays (#600) end with the window they show on.
                 StopDeviceOverlays();
+                CloseMappingsOverlay();
                 if (_shiftLayerFlyout != null)
                 {
                     _shiftLayerFlyout.Close();
@@ -3554,6 +3562,20 @@ namespace PadMorph.Services
                         if (_mainVm.Dashboard.EnableControllersOverlay)
                             ShowVCsToggleOverlay(anyEnabled);
                     }
+                }
+
+                // ── Show or hide the mappings overlay ──
+                if (_inputManager.PendingToggleMappings)
+                {
+                    _inputManager.PendingToggleMappings = false;
+                    ToggleMappingsOverlay();
+                }
+
+                // ── Stop All Macros stopped or resumed them ──
+                if (_inputManager.PendingMacroStopNotice)
+                {
+                    _inputManager.PendingMacroStopNotice = false;
+                    SayMacrosStopped(_inputManager.MacrosStopped);
                 }
 
                 UiThreadMeter.Lap(ref lap, "macroflags");
@@ -16951,12 +16973,14 @@ namespace PadMorph.Services
 
             foreach (var ud in snapshot)
             {
-                if (!ud.ConsumeInputEnabled) continue;
+                if (!ud.ConsumeInputEnabled && !MutesMovement(ud)) continue;
                 if (!HasAnySlotAssignment(ud.InstanceGuid)) continue;
                 // A device PadMorph reads over WinUSB never reaches the hook,
                 // and the hook cannot tell keyboards apart, so its mapped keys
                 // would be swallowed on every other keyboard instead (#549).
                 if (ServedByPadMorphDriver(ud)) continue;
+                if (MutesMovement(ud)) CollectMutedMovement(ud, rowGated);
+                if (!ud.ConsumeInputEnabled) continue;
 
                 // Collect all mapped virtual key codes / mouse buttons from this device's mappings.
                 CollectSuppressedInputs(ud, suppressedKeys, suppressedMouse, rowGated);
@@ -17931,6 +17955,7 @@ namespace PadMorph.Services
             // Input hiding toggle state.
             row.HidHideEnabled = ud.HidHideEnabled;
             row.ConsumeInputEnabled = ud.ConsumeInputEnabled;
+            row.MuteMouseMovement = ud.MuteMouseMovement;
             row.ForceRawJoystickMode = ud.ForceRawJoystickMode;
             row.IsHiddenFromList = ud.HiddenFromList;
             row.IsHidHideAvailable = _mainVm.Settings.IsHidHideInstalled;
@@ -19372,7 +19397,7 @@ namespace PadMorph.Services
         /// layout. The rule of InputManager.SpeaksGamepadLayout without its
         /// Bliss-Box placement: a placed port's state stays raw, so the fixed
         /// slots would read the wrong axes.</summary>
-        private static bool ShowsGamepadTest(UserDevice ud)
+        internal static bool ShowsGamepadTest(UserDevice ud)
             => ud.Device is PadMorph.Engine.RemoteLink.RemotePeerDevice { Info.GamepadLayout: bool layout }
                 ? layout && !ud.ForceRawJoystickMode
                 : InputManager.InSdlGamepadLayout(ud.ForceRawJoystickMode, ud.Device, ud.CapType);
@@ -20024,7 +20049,7 @@ namespace PadMorph.Services
         /// on the poll thread.</summary>
         private bool WindowRecorderListens()
             => _recordingMacro != null || _recordingVariable != null || _recordingAxisSourceAction != null
-               || Views.PadPage.Recorder?.IsRecording == true;
+               || _stepRecorder != null || Views.PadPage.Recorder?.IsRecording == true;
         private int _recordingVariablePadIndex;
         private DateTime _recordingVariableStartTime;
         /// <summary>Snapshot of axis values at the start of variable recording.
@@ -21208,7 +21233,7 @@ namespace PadMorph.Services
                 PadSettings = padSettings.ToArray(),
                 SlotMappingSets = msSnapshot,
                 SlotCreated = (bool[])SettingsManager.SlotCreated.Clone(),
-                SlotEnabled = (bool[])SettingsManager.SlotEnabled.Clone(),
+                SlotEnabled = SettingsManager.SlotEnabledToSave(),
                 SlotControllerTypes = Enumerable.Range(0, _mainVm.Pads.Count)
                     .Select(i => (int)_mainVm.Pads[i].OutputType).ToArray(),
                 SlotProfileIds = Enumerable.Range(0, _mainVm.Pads.Count)
@@ -21840,6 +21865,9 @@ namespace PadMorph.Services
             if (profile == null)
                 return;
 
+            // The macro being recorded goes with the outgoing profile.
+            StopMacroStepRecording();
+
             // The pass after it carries the profile to the engine, applied
             // from the Automation pipe or a dialog with the timer parked too.
             RequestUiPass();
@@ -21936,9 +21964,9 @@ namespace PadMorph.Services
                     }
 
                     SettingsManager.SlotCreated[i] = willCreate;
-                    SettingsManager.SlotEnabled[i] = (profile.SlotEnabled != null && i < profile.SlotEnabled.Length)
+                    SettingsManager.SetSlotEnabledFromProfile(i, (profile.SlotEnabled != null && i < profile.SlotEnabled.Length)
                         ? profile.SlotEnabled[i]
-                        : willCreate;
+                        : willCreate);
 
                     // HM profile slug. Step 5's per-slot diff
                     // (InputManager.Step5.VirtualDevices.cs:514-527) reads this

@@ -181,7 +181,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Motor paradu</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Ta spera dispozitivus</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Komandu virtual falha</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Ta forja</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Ta funsiona</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Ta inisializa</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Komandus virtual ativadu</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Komandus virtual dizativadu</value></data>
@@ -416,8 +416,8 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Kal karga ki jogu ta odja kantu tudu dôs tékla di un par sta sigurado</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Ta manti stick un poku dizviadu pa jogu kontinua ta mostra botons di komandu</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Ta forja</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Friu</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Ta funsiona</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Paradu</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Previzualizason</value></data>
   <data name="Dashboard_MotionServer" xml:space="preserve"><value>Servidor di muvimentu</value></data>
   <data name="Dashboard_DsuDescription" xml:space="preserve"><value>Servidor di protokolu DSU/CemuHook Motion Provider pa dadus di jiroskópiu i aselerómetru.</value></data>
@@ -5079,7 +5079,7 @@ Bu kre pa PadMorph dizinstala-s gosi? Isu ta pidi permison di administrador i e 
   <data name="GetProfiles_Community" xml:space="preserve"><value>Komunidadi</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Inporta un fixeru</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Guarda ta djunta un perfil normal ki bu pode edita.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Forja sta friu</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Konfigurason di komunidadi</value></data>
   <data name="Workshop_Becomes" xml:space="preserve"><value>Ta bira</value></data>
   <data name="Workshop_Becomes_Tip" xml:space="preserve"><value>Ta skodji komandu virtual ki ta resebe botons i sticks di konfigurason. Si téklas i mouse ta bai sénpri pa un komandu Tekladu + Mouse.</value></data>
   <data name="Workshop_Layers" xml:space="preserve"><value>Kamadas</value></data>

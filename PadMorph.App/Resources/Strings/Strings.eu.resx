@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Motorra geldituta</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Gailuen zain</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Kontrolagailu birtualak huts egin du</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Forjatzen</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Exekutatzen</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Hasieratzen</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Kontrolagailu birtualak gaituta</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Kontrolagailu birtualak desgaituta</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Bikote bateko bi teklak sakatuta daudenean jokoak zein sakatze ikusten duen</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Palankaren desbideratze txiki bati eusten dio, jokoek kontrolagailuaren ikonoak erakusten jarrai dezaten</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Forjatzen</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Exekutatzen</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Martxan: {0} / {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Hautatu makro bat zerrendan, edo sakatu Makroak izenburuaren ondoko + bat sortzeko.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Gordina</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Aldaketa-geruzak</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Alderantzikatua</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Gailurra</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Hotza</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Inaktibo</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Aurrebista</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Gehigarriak</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Aukerako eginbideak. Bakoitzak ez du trabarik egiten zuk aktibatu arte.</value></data>
@@ -2295,7 +2295,7 @@ Aurreko bertsioaren kopia bat karpeta honetan dago: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Sarrerak zenbat igo behar duen askatzeko, edo zenbat jaitsi behar duen berriro sakatzeko, bere ibilbide osoaren ehuneko gisa. Sarrerak gune hila gainditzen duen bitartean aplikatzen da.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Inkrementala</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Alderantzikatu eustean</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Zuzena - irakurri iturburuaren deskriptorea. Txandakatu - sakatze batek irteera aktibatuta mantentzen du, eta hurrengo sakatzeak askatu egiten du. Rapid Trigger - gune hila gainditu ondoren, igoera txiki batek askatu egiten du, eta bultzada txiki batek berriro sakatzen du. Inkrementala - handitu metagailu bat Gora/Behera botoien bidez. Alderantzikatu eustean - alderantzikatu errenkadaren irteera aldarazle-botoi bati eusten zaion bitartean. Arrapala - denboran oinarritutako ardatz-inguratzailea (erasoa eta askatzea), Gora/Behera norabide-teklek eragina.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Zuzena - irakurri iturburuaren deskriptorea. Txandakatu - sakatze batek irteera aktibatuta mantentzen du, eta hurrengo sakatzeak askatu egiten du. Rapid Trigger - gune hila gainditu ondoren, igoera txiki batek askatu egiten du, eta bultzada txiki batek berriro sakatzen du. Inkrementala - handitu metagailu bat Gora/Behera botoien bidez. Alderantzikatu eustean - alderantzikatu errenkadaren irteera aldarazle-botoi bati eusten zaion bitartean. Arrapala - denboran oinarritutako ardatz-inguratzailea (erasoa eta askatzea), Gora/Behera norabide-teklek eragina. Turboa - Ekintzak beheko tartean errepikatzen ditu abiarazleari eusten zaion bitartean. Sakatze luzean - Behin abiarazten da abiarazleari euste-denboran zehar etengabe eutsi ondoren. Ukitu laburrago batek ez du ezer egiten. Sakatze laburrean - Behin abiarazten da abiarazlea euste-denbora igaro aurretik askatzen denean. Atalasetik harago eutsiz gero, ez da ezer abiarazten. Beraz, botoi berean «Sakatze luzean» aukerarekin konbinatuz gero, ukitua eta eustea bereiz daitezke. Sakatze bikoitzean - Abiarazlea sakatze-leihoaren barruan bi aldiz sakatzen denean abiarazten da. Bigarren sakatzean eusten bazaio, aktibo jarraitzen du askatu arte.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Eutsi bitartean metagailua gorantz handitzen duen botoia</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Gora: eutsi bitartean metagailua gorantz handitzen duen botoia.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Eutsi bitartean metagailua beherantz txikitzen duen botoia</value></data>
@@ -4813,7 +4813,7 @@ PadMorph-k ezin izan ditu xehetasunak crash.log fitxategian idatzi, PadMorph.exe
   <data name="GetProfiles_Community" xml:space="preserve"><value>Komunitatea</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Inportatu fitxategi bat</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Gordetzean profil arrunt bat gehitzen da, editatu dezakezuna.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Sutegia hotz dago</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Komunitatearen konfigurazioak</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Komunitatearen konfigurazioak arakatzeak PadMorph Steam-era konektatzen du zuzenean, bilatzen duzunean soilik, inoiz ez abiaraztean.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Gaitu komunitatearen konfigurazioak</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Bilatu jokoak</value></data>

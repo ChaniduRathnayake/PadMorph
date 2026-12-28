@@ -4908,7 +4908,7 @@ Yu wantem PadMorph i tekemaot olgeta naoia? Hemia i nidim raet blong admin mo i 
   <data name="GetProfiles_Starters" xml:space="preserve"><value>Stat</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Impotem wan fael</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Taem yu sevem, i putum wan profael nomo we yu save jenisim.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Forge i kol</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Ol konfig blong komuniti</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Taem yu lukluk ol konfig blong komuniti, PadMorph i joen stret long Steam, taem yu lukaotem nomo, neva taem hem i stat.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Yusum ol konfig blong komuniti</value></data>
   <data name="Workshop_Becomes" xml:space="preserve"><value>I kam</value></data>
@@ -5184,7 +5184,7 @@ Yu wantem PadMorph i tekemaot olgeta naoia? Hemia i nidim raet blong admin mo i 
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Ol layer</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>I tanem raon</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Antap</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Kol</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>I stap spel</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Lukluk fastaem</value></data>
   <data name="FlydigiScreen_Subtitle" xml:space="preserve"><value>I no gat samting i kasem kontrola kasem we yu sendem.</value></data>
   <data name="FlydigiScreen_Hint_Picture" xml:space="preserve"><value>Wan pikja o GIF we yu jusum, we i fitim 160 bae 80 piksel blong skrin. Kontrola i kipim kasem we yu sendem narafala.</value></data>

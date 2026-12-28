@@ -476,6 +476,7 @@ namespace PadMorph.Services.Automation
                 SearchPage.Profiles => s.Profiles_Title,
                 SearchPage.Home => s.Home_Title,
                 SearchPage.About => s.About_Title,
+                SearchPage.Tester => s.Tester_Title,
                 SearchPage.Window => s.Common_PadMorph,
                 _ => s.Search_Group_Dialogs,
             };
@@ -1077,7 +1078,7 @@ namespace PadMorph.Services.Automation
                         children = all.Where(c => (c.Entry != null && c.Entry.Page == page && c.Entry.Kind is SearchKind.Card or SearchKind.Extra or SearchKind.Section && c.Showing
                                                    && (page != SearchPage.Pad || ReferenceEquals(c.Pad, _pageOf(SearchPage.Pad)?.DataContext)))
                                                   || (c.Live?.Payload is LiveItem li && li.Id.StartsWith(tag?.ToLowerInvariant() + "/", StringComparison.Ordinal)));
-                        element = page == SearchPage.Home ? _parts.CatalogPageOf?.Invoke(SearchPage.Home) : page == SearchPage.About ? _parts.CatalogPageOf?.Invoke(SearchPage.About) : _pageOf(page);
+                        element = page is SearchPage.Home or SearchPage.About or SearchPage.Tester ? _parts.CatalogPageOf?.Invoke(page) : _pageOf(page);
                         break;
                     }
                     case LiveKind.Controller:
@@ -1181,6 +1182,7 @@ namespace PadMorph.Services.Automation
             "Extras" => SearchPage.Extras,
             "Settings" => SearchPage.Settings,
             "About" => SearchPage.About,
+            "Tester" => SearchPage.Tester,
             _ => SearchPage.Pad,
         };
 
@@ -2256,9 +2258,9 @@ namespace PadMorph.Services.Automation
             }
             // Home's and About's own markup: the page, then the folds on the
             // way, as a landing opens them.
-            if (p.Entry?.Page is SearchPage.Home or SearchPage.About)
+            if (p.Entry?.Page is SearchPage.Home or SearchPage.About or SearchPage.Tester)
             {
-                OpenPageOf(p.Entry.Page == SearchPage.Home ? "Home" : "About", Target(p));
+                OpenPageOf(p.Entry.Page.ToString(), Target(p));
                 return;
             }
             if (p.LiveItem is { Kind: LiveKind.PluginDeclaration } declared)
@@ -2678,6 +2680,7 @@ namespace PadMorph.Services.Automation
                     SearchPage.Profiles => "Profiles",
                     SearchPage.Home => "Home",
                     SearchPage.About => "About",
+                    SearchPage.Tester => "Tester",
                     _ => null,
                 };
             }
@@ -2716,6 +2719,7 @@ namespace PadMorph.Services.Automation
                 {
                     if (ReferenceEquals(here, catalogPage(SearchPage.Home))) return "Home";
                     if (ReferenceEquals(here, catalogPage(SearchPage.About))) return "About";
+                    if (ReferenceEquals(here, catalogPage(SearchPage.Tester))) return "Tester";
                 }
             }
             return null;

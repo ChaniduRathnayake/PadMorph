@@ -4081,7 +4081,7 @@ Gusto mo daw na i-uninstall na ini kan PadMorph ngunyan? Kaipuhan ini nin elevat
   <data name="GetProfiles_Community" xml:space="preserve"><value>Komunidad</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Mag-import nin file</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>An pag-save nagdudugang nin ordinaryong profile na puede mong baguhon.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Malipot an Forge</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Mga config kan komunidad</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>An paghanap nin mga config kan komunidad nagkokonektar sa PadMorph direkta sa Steam, kun naghahanap ka sana, bako kun nagpupuon an app.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>I-enable an mga config kan komunidad</value></data>
   <data name="Workshop_Becomes" xml:space="preserve"><value>Magigin</value></data>
@@ -4404,7 +4404,7 @@ Dai naisurat kan PadMorph an mga detalye sa crash.log sa lado kan PadMorph.exe. 
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Mga shift layer</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Baliktad</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Pinakahalangkaw</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Malipot</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Nagpapahingalo</value></data>
   <data name="Pad_Audio_Crossfeed_Bs2bDefault" xml:space="preserve"><value>Default kan bs2b</value></data>
   <data name="Pad_Audio_CrossfeedCut" xml:space="preserve"><value>Cutoff</value></data>
   <data name="Pad_Audio_CrossfeedCut_Tooltip" xml:space="preserve"><value>Crossover na frequency. Sa ibaba kaini nagsasarabay an mga channel pa-mono, sa ibabaw kaini nananatili sindang bulag, kaya an mas hababang cutoff mas dikit an crossfeed.</value></data>

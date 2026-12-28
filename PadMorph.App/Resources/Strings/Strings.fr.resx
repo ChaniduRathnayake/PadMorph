@@ -182,7 +182,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Moteur arrêté</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>En attente d'appareils</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Échec du contrôleur virtuel</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Actif</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>En cours</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Initialisation</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Contrôleurs virtuels activés</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Contrôleurs virtuels désactivés</value></data>
@@ -306,6 +306,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Profil spécifique</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Afficher ou masquer PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Activer ou désactiver les contrôleurs virtuels</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Arrêter ou reprendre toutes les macros</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Afficher ou masquer les mappings</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Macros arrêtées</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Macros reprises</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Arrêter la réassignation avec Ctrl+Alt+Suppr</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Suppr arrête toutes les macros et désactive les contrôleurs virtuels.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Suppr a arrêté la réassignation. Réactivez les contrôleurs virtuels pour reprendre.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Bloquer les mouvements de la souris</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Garde le pointeur immobile tant qu’une assignation lit les mouvements de cette souris. Toutes les souris sont bloquées, et certains jeux voient encore les mouvements.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>N'importe quel appareil connecté</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (non connecté)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Un appareil absent de la page Appareils</value></data>
@@ -1320,7 +1329,7 @@ Une copie de la version précédente se trouve dans ce dossier : {1}</value></da
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>De combien l'entrée doit remonter pour relâcher, ou redescendre pour appuyer à nouveau, en pourcentage de sa course complète. S'applique tant que l'entrée reste au-delà de la zone morte.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Incrémental</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Inverser au maintien</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct - lire le descripteur de source. Bascule - un appui maintient la sortie active et l'appui suivant la relâche. Rapid Trigger - au-delà de la zone morte, une légère remontée relâche et une légère pression déclenche à nouveau. Incrémental - incrémenter un accumulateur via les boutons Haut/Bas. Inverser au maintien - inverser la sortie de la ligne lorsqu'un bouton modificateur est maintenu. Rampe - une enveloppe d'axe temporelle (attaque et relâchement) pilotée par les touches de direction Haut/Bas.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct - lire le descripteur de source. Bascule - un appui maintient la sortie active et l'appui suivant la relâche. Rapid Trigger - au-delà de la zone morte, une légère remontée relâche et une légère pression déclenche à nouveau. Incrémental - incrémenter un accumulateur via les boutons Haut/Bas. Inverser au maintien - inverser la sortie de la ligne lorsqu'un bouton modificateur est maintenu. Rampe - une enveloppe d'axe temporelle (attaque et relâchement) pilotée par les touches de direction Haut/Bas. Turbo - Répète les actions à l’intervalle ci-dessous tant que le déclencheur est maintenu. Sur appui long - Se déclenche une fois lorsque le déclencheur a été maintenu en continu pendant la durée de maintien. Un appui plus court ne fait rien. Sur appui bref - Se déclenche une fois quand le déclencheur est relâché avant la fin du temps de maintien. Maintenir au-delà du seuil ne déclenche rien ; associé à « Sur appui long » sur le même bouton, cela donne tape-ou-maintien. Sur double appui - Se déclenche quand la commande est appuyée deux fois dans la fenêtre d&apos;appui. Si le second appui est maintenu, elle reste active jusqu&apos;au relâchement.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Bouton qui incrémente l'accumulateur vers le haut lorsqu'il est maintenu</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Haut : bouton qui incrémente l'accumulateur vers le haut lorsqu'il est maintenu.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Bouton qui décrémente l'accumulateur vers le bas lorsqu'il est maintenu</value></data>
@@ -1588,6 +1597,8 @@ Une copie de la version précédente se trouve dans ce dossier : {1}</value></da
   <data name="Macro_NewMacro" xml:space="preserve"><value>Nouvelle macro</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Macro {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Enregistrer le déclencheur</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Effectuez-les une fois sur la manette ou le clavier. Échap ou Arrêter termine l’enregistrement.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Enregistrer des actions</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Non défini. Cliquez sur Enregistrer.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Bouton {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(aucun)</value></data>
@@ -4056,7 +4067,7 @@ PadMorph n'a pas pu écrire les détails dans crash.log à côté de PadMorph.ex
   <data name="About_JoyconSinger" xml:space="preserve"><value>joycon-singer</value></data>
   <data name="About_JoyconSingerDesc" xml:space="preserve"><value>Documentation du format de transmission du retour haptique HD des Joy-Con, par Sergey004. Lue uniquement pour les détails du protocole.</value></data>
   <data name="Dashboard_Slot" xml:space="preserve"><value>Emplacement</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Froid</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Inactif</value></data>
   <data name="Devices_EmptyHint" xml:space="preserve"><value>Sélectionnez un appareil pour voir ses paramètres et tester ses entrées.</value></data>
   <data name="Ds3Pair_NoRadio" xml:space="preserve"><value>Aucun adaptateur Bluetooth disponible. Activez le Bluetooth et réessayez. L'association ne sert qu'au sans-fil. Une manette branchée en USB fonctionne sans cela.</value></data>
   <data name="Ds3Pair_Failed" xml:space="preserve"><value>L'association ne s'est pas terminée. L'étape qui a échoué est indiquée ci-dessus.</value></data>
@@ -4069,7 +4080,7 @@ PadMorph n'a pas pu écrire les détails dans crash.log à côté de PadMorph.ex
   <data name="Ds3Pair_PackageRefused" xml:space="preserve"><value>Windows a refusé le pilote USB de PadMorph sur ce PC, et le pilote WinUSB propre à Windows n'a pas pris la manette en charge non plus.</value></data>
   <data name="Ds3Pair_Success" xml:space="preserve"><value>Prêt. Débranchez la manette et appuyez sur le bouton PS. Elle apparaîtra dans votre liste d'appareils.</value></data>
   <data name="Ds3Pair_Working" xml:space="preserve"><value>Configuration de la manette en cours. Gardez-la connectée en USB.</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>En forge</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>En cours</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>En marche : {0} sur {1}</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>Sortie</value></data>
   <data name="Pad_Chip_Curve" xml:space="preserve"><value>Courbe</value></data>
@@ -4119,6 +4130,22 @@ PadMorph n'a pas pu écrire les détails dans crash.log à côté de PadMorph.ex
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Quel appui le jeu voit quand les deux touches d'une paire sont maintenues</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Maintient une petite déviation du stick pour que les jeux gardent les icônes de manette</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Aperçu</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Test de manette</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Appuyez sur chaque bouton, faites un cercle complet avec les deux sticks et pressez les deux gâchettes.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Branchez une manette ou un clavier pour le tester.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Le moteur est arrêté, rien n’est lu.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Tout ce qui a été testé fonctionne.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} s’est réenclenché tout seul. Le bouton est peut-être usé.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} est enfoncé depuis le début du test.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Faites un cercle complet, puis relâchez.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Revient bien au centre et atteint le bord partout.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>Au repos, à {0} % du centre. Une zone morte de {1} % le masque.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>N’atteint que {0} % dans sa direction la plus faible.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Pressez à fond, puis relâchez.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Va à fond et revient à zéro.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>N’atteint que {0} %.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>Au repos à {0} % au lieu de zéro.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Extras</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Fonctions facultatives. Chacune reste discrète tant que vous ne l'activez pas.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} sur {1} activés</value></data>
@@ -4741,7 +4768,7 @@ PadMorph n'a pas pu écrire les détails dans crash.log à côté de PadMorph.ex
   <data name="GetProfiles_Community" xml:space="preserve"><value>Communauté</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Importer un fichier</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>L'enregistrement ajoute un profil ordinaire que vous pouvez modifier.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>La forge est froide</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Configurations de la communauté</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Parcourir les configurations de la communauté connecte PadMorph directement à Steam, uniquement lors d'une recherche, jamais au démarrage.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Activer les configurations de la communauté</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Rechercher des jeux</value></data>
@@ -6484,7 +6511,7 @@ Voulez-vous que PadMorph les désinstalle maintenant ? Cette opération nécessi
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Il lance ce programme au chargement : {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD masquait cette manette aux jeux. Activez Masquer des jeux pour elle dans la page Appareils.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph n'a pas de réglage de ce nom : {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD empêchait les mouvements de la souris d'atteindre Windows. PadMorph bloque les touches et les boutons de la souris, mais pas les mouvements : le pointeur bouge donc toujours.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD empêchait les mouvements de la souris d’atteindre Windows. Pour faire de même, activez « Bloquer les mouvements de la souris » pour la souris sur la page des appareils.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Une manette virtuelle Xbox n'a pas de mouvement. Choisissez un type de manette PlayStation ou Nintendo pour envoyer le mouvement.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows revenait à ce profil depuis {0} via un bouton. Pour reproduire cela dans PadMorph, ajoutez un raccourci de profil pour ce profil dans la page Profils.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

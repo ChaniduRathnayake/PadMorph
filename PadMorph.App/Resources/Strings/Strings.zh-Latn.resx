@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Yǐnqíng yǐ tíngzhǐ</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Děngdài shèbèi</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Xūnǐ kòngzhìqì chuàngjiàn shībài</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Duànzào zhōng</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Yùnxíng zhōng</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Zhèngzài chūshǐhuà</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Xūnǐ kòngzhìqì yǐ qǐyòng</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Xūnǐ kòngzhìqì yǐ jìnyòng</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Yī duì jiàn tóngshí ànzhù shí yóuxì kàndào nǎ yī cì ànxià</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Bǎochí yáogǎn qīngwēi piānyí, ràng yóuxì jìxù xiǎnshì kòngzhìqì tíshì</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Duànzào zhōng</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Yùnxíng zhōng</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Yùnxíng: {0} / {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Zài lièbiǎo zhōng xuǎnzé yí gè hóng, huò diǎnjī “Hóng” pángbiān de + xīnjiàn yí gè.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Yuánshǐ</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Qiēhuàn céng</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Fǎnxiàng</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Fēngzhí</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Lěngquè</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Kòngxián</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Yùlǎn</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Kuòzhǎn gōngnéng</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Kěxuǎn gōngnéng. Měi xiàng gōngnéng zài nín qǐyòng zhīqián dōu bú huì dǎrǎo nín.</value></data>
@@ -2295,7 +2295,7 @@ Zhī qián bǎnběn de fùběn wèiyú cǐ wénjiànjiā: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Shūrù huídàn duōshǎo jí shìfàng, zàicì ànxià duōshǎo jí chóngxīn chùfā, yǐ quán xíngchéng de bǎifēnbǐ biǎoshì. Jǐn zài shūrù yuèguò sǐqū shí shēngxiào.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Dìzēng</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Ànzhù fǎnxiàng</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Zhíjiē - dúqǔ láiyuán miáoshùfú. Qiēhuàn - àn yī cì bǎochí shūchū, zài àn yī cì shìfàng. Kuàisù chùfā - yuèguò sǐqū hòu, shāowēi táiqǐ jí shìfàng, shāowēi ànxià jí zàicì chùfā. Dìzēng - tōngguò shàng/xià ànniǔ lěijiā. Ànzhù fǎnxiàng - ànzhù xiūshì jiàn shí fānzhuǎn gāi háng shūchū. Jiànbiàn - yóu shàng/xià fāngxiàng jiàn qūdòng de jīyú shíjiān de zhóu bāoluò (qǐyīn yǔ shìyīn).</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Zhíjiē - dúqǔ láiyuán miáoshùfú. Qiēhuàn - àn yī cì bǎochí shūchū, zài àn yī cì shìfàng. Kuàisù chùfā - yuèguò sǐqū hòu, shāowēi táiqǐ jí shìfàng, shāowēi ànxià jí zàicì chùfā. Dìzēng - tōngguò shàng/xià ànniǔ lěijiā. Ànzhù fǎnxiàng - ànzhù xiūshì jiàn shí fānzhuǎn gāi háng shūchū. Jiànbiàn - yóu shàng/xià fāngxiàng jiàn qūdòng de jīyú shíjiān de zhóu bāoluò (qǐyīn yǔ shìyīn). Liánfā - Àn zhù chùfāqì shí, àn xiàfāng jiàngé chóngfù zhíxíng dòngzuò. Chángàn shí - Chùfāqì bèi liánxù àn zhù dádào bǎochí shíjiān hòu chùfā yí cì. Gèng duǎn de diǎn àn bù qǐ zuòyòng. Duǎn àn shí - Zài bǎochí shíjiān dào qī qián sōngkāi chùfāqì shí chùfā yí cì. Àn zhù chāoguò yùzhí zé bù chùfā, yīncǐ yǔ tóng yí ànniǔ de “Chángàn shí” dāpèi jí kě qūfēn qīngdiǎn yǔ chángàn. Shuāngjī shí - Zài lián àn shíjiān nèi ànxià liǎng cì shí chùfā. Ruò dì-èr cì àn zhù bú fàng, jiāng bǎochí jīhuó zhídào sōngkāi.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Ànzhù shí xiàng shàng lěijiā de ànniǔ</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Xiàng shàng: ànzhù shí xiàng shàng lěijiā de ànniǔ.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Ànzhù shí xiàng xià lěijiā de ànniǔ</value></data>
@@ -4811,7 +4811,7 @@ PadMorph wúfǎ jiāng xiángxì xìnxī xiěrù PadMorph.exe pángbiān de cras
   <data name="GetProfiles_Community" xml:space="preserve"><value>Shèqū</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Dǎorù wénjiàn</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Bǎocún hòu huì tiānjiā yí gè kě biānjí de pǔtōng pèizhì wénjiàn.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Duànlú shàng lěng</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Shèqū pèizhì</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Liúlǎn shèqū pèizhì shí PadMorph cái zhíjiē liánjiē Steam, jǐn zài nín sōusuǒ shí liánjiē, qǐdòng shí juébù liánjiē.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Qǐyòng shèqū pèizhì</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Sōusuǒ yóuxì</value></data>

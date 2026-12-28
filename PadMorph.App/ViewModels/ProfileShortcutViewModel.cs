@@ -68,6 +68,8 @@ namespace PadMorph.ViewModels
                     SwitchProfileMode.Specific => Strings.Instance.Profiles_ShortcutMode_Specific,
                     SwitchProfileMode.ToggleWindow => Strings.Instance.Profiles_ShortcutMode_ToggleWindow,
                     SwitchProfileMode.ToggleVCsDisabled => Strings.Instance.Profiles_ShortcutMode_ToggleVCsDisabled,
+                    SwitchProfileMode.StopAllMacros => Strings.Instance.Profiles_ShortcutMode_StopAllMacros,
+                    SwitchProfileMode.ShowMappings => Strings.Instance.Profiles_ShortcutMode_ShowMappings,
                     _ => item.DisplayName,
                 };
             }
@@ -114,6 +116,8 @@ namespace PadMorph.ViewModels
             _switchModes.Add(new SwitchProfileModeItem(SwitchProfileMode.Specific, Strings.Instance.Profiles_ShortcutMode_Specific));
             _switchModes.Add(new SwitchProfileModeItem(SwitchProfileMode.ToggleWindow, Strings.Instance.Profiles_ShortcutMode_ToggleWindow));
             _switchModes.Add(new SwitchProfileModeItem(SwitchProfileMode.ToggleVCsDisabled, Strings.Instance.Profiles_ShortcutMode_ToggleVCsDisabled));
+            _switchModes.Add(new SwitchProfileModeItem(SwitchProfileMode.StopAllMacros, Strings.Instance.Profiles_ShortcutMode_StopAllMacros));
+            _switchModes.Add(new SwitchProfileModeItem(SwitchProfileMode.ShowMappings, Strings.Instance.Profiles_ShortcutMode_ShowMappings));
         }
 
         // ─────────────────────────────────────────────

@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>موتور متوقف است</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>در انتظار دستگاه‌ها</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>کنترلر مجازی با خطا روبه‌رو شد</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>در حال آهنگری</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>در حال اجرا</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>در حال آماده‌سازی</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>کنترلرهای مجازی فعال‌اند</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>کنترلرهای مجازی غیرفعال‌اند</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>پروفایل مشخص</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>نمایش یا پنهان کردن PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>روشن یا خاموش کردن کنترلرهای مجازی</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>توقف یا ازسرگیری همه ماکروها</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>نمایش یا پنهان کردن نگاشت‌ها</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>ماکروها متوقف شدند</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>ماکروها از سر گرفته شدند</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>توقف بازنگاشت با Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del همه ماکروها را متوقف و کنترلرهای مجازی را خاموش می‌کند.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del بازنگاشت را متوقف کرد. برای ادامه، کنترلرهای مجازی را دوباره روشن کنید.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>مسدود کردن حرکت ماوس</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>تا وقتی نگاشتی حرکت این ماوس را می‌خواند، اشاره‌گر را ثابت نگه می‌دارد. همه ماوس‌ها مسدود می‌شوند و برخی بازی‌ها همچنان حرکت را می‌بینند.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>هر دستگاه متصل</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (متصل نیست)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>دستگاهی که در صفحه «دستگاه‌ها» نیست</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>بازی‌ها هنگام نگه داشتن هر دو کلید یک جفت کدام فشار را می‌بینند</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>انحراف کوچک چوب آنالوگ را نگه می‌دارد تا بازی‌ها راهنمای کنترلر را نشان دهند</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>در حال آهنگری</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>در حال اجرا</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>زنده: {0} از {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>یک ماکرو را از فهرست انتخاب کنید یا برای ساختن ماکرو، + کنار «ماکروها» را فشار دهید.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>خام</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>لایه‌های شیفت</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>معکوس</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>اوج</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>سرد</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>بیکار</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>پیش‌نمایش</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>آزمایش دسته</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>همهٔ دکمه‌ها را فشار دهید، هر دو استیک را یک دور کامل بچرخانید و هر دو ماشه را بکشید.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>برای آزمایش، یک دسته یا صفحه‌کلید وصل کنید.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>موتور خاموش است، پس چیزی خوانده نمی‌شود.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>هر چه آزمایش شد کار می‌کند.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} خودبه‌خود دوباره فشرده شد. شاید دکمه فرسوده باشد.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} از آغاز آزمایش فشرده مانده است.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>یک دور کامل بچرخانید و رها کنید.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>خوب به مرکز برمی‌گردد و در همهٔ جهت‌ها به لبه می‌رسد.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>در حالت آزاد {0}٪ از مرکز دور است. ناحیهٔ مردهٔ {1}٪ آن را می‌پوشاند.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>در ضعیف‌ترین جهت فقط به {0}٪ می‌رسد.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>تا آخر بکشید و رها کنید.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>تا آخر کشیده می‌شود و به صفر برمی‌گردد.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>فقط به {0}٪ می‌رسد.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>در حالت آزاد به جای صفر روی {0}٪ است.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>افزونه‌ها</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>ویژگی‌های اختیاری. هر کدام تا وقتی روشنش نکنید کاری به کارتان ندارد.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} از {1} روشن</value></data>
@@ -2425,7 +2450,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>ورودی باید چقدر بالا بیاید تا رها شود، یا چقدر دوباره پایین برود تا باز فشرده شود، به‌صورت درصدی از کل مسیر حرکتش. تا وقتی ورودی فراتر از ناحیه مرده بماند اعمال می‌شود.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>افزایشی</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>معکوس هنگام نگه داشتن</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>مستقیم - توصیفگر منبع را می‌خواند. تغییر وضعیت - یک فشار خروجی را روشن نگه می‌دارد و فشار بعدی آن را رها می‌کند. رپید تریگر - فراتر از ناحیه مرده، کمی بالا آمدن رها می‌کند و کمی فشار دوباره فشرده می‌کند. افزایشی - یک انباشتگر را با دکمه‌های بالا/پایین به‌تدریج تغییر می‌دهد. معکوس هنگام نگه داشتن - تا وقتی دکمه تغییردهنده نگه داشته شده، خروجی ردیف را وارونه می‌کند. شیب - پوش زمانی محور (اوج‌گیری و رهاسازی) که با کلیدهای جهت بالا/پایین هدایت می‌شود.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>مستقیم - توصیفگر منبع را می‌خواند. تغییر وضعیت - یک فشار خروجی را روشن نگه می‌دارد و فشار بعدی آن را رها می‌کند. رپید تریگر - فراتر از ناحیه مرده، کمی بالا آمدن رها می‌کند و کمی فشار دوباره فشرده می‌کند. افزایشی - یک انباشتگر را با دکمه‌های بالا/پایین به‌تدریج تغییر می‌دهد. معکوس هنگام نگه داشتن - تا وقتی دکمه تغییردهنده نگه داشته شده، خروجی ردیف را وارونه می‌کند. شیب - پوش زمانی محور (اوج‌گیری و رهاسازی) که با کلیدهای جهت بالا/پایین هدایت می‌شود. توربو - تا وقتی راه‌انداز نگه داشته شده، کنش‌ها را با بازه زیر تکرار می‌کند. هنگام فشار طولانی - پس از آنکه راه‌انداز به اندازه زمان نگه داشتن پیوسته نگه داشته شد، یک بار اجرا می‌شود. ضربه کوتاه‌تر کاری نمی‌کند. هنگام فشار کوتاه - وقتی راه‌انداز پیش از سپری شدن زمان نگه داشتن رها شود، یک بار اجرا می‌شود. نگه داشتن بیش از آستانه چیزی را اجرا نمی‌کند، پس ترکیب آن با «هنگام فشار طولانی» روی همان دکمه، ضربه را از نگه داشتن جدا می‌کند. هنگام دو بار فشار - وقتی راه‌انداز در پنجره زمانی فشار دو بار فشرده شود اجرا می‌شود. اگر در فشار دوم نگه داشته شود، تا رها کردن فعال می‌ماند.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>دکمه‌ای که تا وقتی نگه داشته شده انباشتگر را به‌تدریج بالا می‌برد</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>بالا: دکمه‌ای که تا وقتی نگه داشته شده انباشتگر را به‌تدریج بالا می‌برد.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>دکمه‌ای که تا وقتی نگه داشته شده انباشتگر را به‌تدریج پایین می‌آورد</value></data>
@@ -2693,6 +2718,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>ماکروی جدید</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>ماکرو {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>ضبط راه‌انداز</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>یک بار آن‌ها را با دسته یا صفحه‌کلید انجام دهید. Esc یا توقف ضبط را پایان می‌دهد.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>ضبط کنش‌ها</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>تنظیم نشده. روی «ضبط» کلیک کنید.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>دکمه {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(هیچ)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph نتوانست جزئیات را در crash.log کنار PadMorph.exe �
   <data name="GetProfiles_Community" xml:space="preserve"><value>جامعه</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>وارد کردن فایل</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>ذخیره کردن یک پروفایل معمولی اضافه می‌کند که می‌توانید ویرایش کنید.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>کوره سرد است</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>پیکربندی‌های جامعه کاربران</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>مرور پیکربندی‌های جامعه کاربران، PadMorph را مستقیماً به Steam وصل می‌کند، فقط هنگام جستجو و هرگز هنگام راه‌اندازی.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>فعال کردن پیکربندی‌های جامعه کاربران</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>جستجوی بازی‌ها</value></data>
@@ -6529,7 +6556,7 @@ PadMorph نتوانست جزئیات را در crash.log کنار PadMorph.exe �
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>هنگام بارگذاری، این برنامه را اجرا می‌کند: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD این کنترلر را از بازی‌ها پنهان کرده بود. پنهان کردن از بازی‌ها را برای آن در صفحه دستگاه‌ها روشن کنید.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph چنین تنظیمی ندارد: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD جلوی رسیدن حرکت ماوس به Windows را می‌گرفت. PadMorph کلیدها و دکمه‌های ماوس را مسدود می‌کند اما حرکت را نه، بنابراین اشاره‌گر همچنان حرکت می‌کند.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD جلوی رسیدن حرکت ماوس به Windows را می‌گرفت. برای همین کار، «مسدود کردن حرکت ماوس» را برای ماوس در صفحه دستگاه‌ها روشن کنید.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>کنترلر مجازی Xbox حرکت ندارد. برای ارسال حرکت، نوع کنترلر PlayStation یا Nintendo را انتخاب کنید.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows با یک دکمه از {0} به این پروفایل برمی‌گشت. برای انجام همین کار در PadMorph، یک میانبر پروفایل برای این پروفایل در صفحه پروفایل‌ها اضافه کنید.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

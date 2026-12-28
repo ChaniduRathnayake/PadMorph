@@ -306,6 +306,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Specifiek profiel</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>PadMorph tonen of verbergen</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Virtuele controllers aan- of uitzetten</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Alle macro’s stoppen of hervatten</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Toewijzingen tonen of verbergen</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Macro’s gestopt</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Macro’s hervat</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Hertoewijzing stoppen met Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del stopt alle macro’s en zet de virtuele controllers uit.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del heeft de hertoewijzing gestopt. Zet de virtuele controllers weer aan om door te gaan.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Muisbeweging blokkeren</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Houdt de aanwijzer stil zolang een toewijzing de beweging van deze muis leest. Alle muizen worden geblokkeerd, en sommige games zien de beweging toch.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Elk verbonden apparaat</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (niet verbonden)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Een apparaat dat niet op de pagina Apparaten staat</value></data>
@@ -1320,7 +1329,7 @@ Een kopie van de vorige versie staat in deze map: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Hoe ver de invoer moet terugkomen om los te laten, of weer omlaag moet om opnieuw in te drukken, als percentage van de volledige slag. Geldt zolang de invoer voorbij de deadzone blijft.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Incrementeel</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Inverteren bij vasthouden</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct - lees de brondescriptor. Schakelen - één druk houdt de uitvoer actief en de volgende druk laat hem los. Rapid Trigger - voorbij de deadzone laat een kleine beweging omhoog los en drukt een kleine druk opnieuw in. Incrementeel - verhoog een accumulator via Omhoog/Omlaag-knoppen. Inverteren bij vasthouden - draai de uitvoer van de rij om terwijl een aanpassingsknop ingedrukt is. Verloop - een tijdgebaseerde as-envelop (attack en release), aangestuurd door de Omhoog/Omlaag-richtingstoetsen.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct - lees de brondescriptor. Schakelen - één druk houdt de uitvoer actief en de volgende druk laat hem los. Rapid Trigger - voorbij de deadzone laat een kleine beweging omhoog los en drukt een kleine druk opnieuw in. Incrementeel - verhoog een accumulator via Omhoog/Omlaag-knoppen. Inverteren bij vasthouden - draai de uitvoer van de rij om terwijl een aanpassingsknop ingedrukt is. Verloop - een tijdgebaseerde as-envelop (attack en release), aangestuurd door de Omhoog/Omlaag-richtingstoetsen. Turbo - Herhaalt de acties met het onderstaande interval zolang de trigger ingedrukt blijft. Bij lang indrukken - Vuurt één keer nadat de trigger onafgebroken de vasthoudtijd ingedrukt is gehouden. Een kortere tik doet niets. Bij kort indrukken - Vuurt één keer wanneer de trigger wordt losgelaten voordat de vasthoudtijd verstrijkt. Langer vasthouden vuurt niets af; samen met ‘Bij lang indrukken’ op dezelfde knop geeft dat tik-of-vasthouden. Bij dubbel indrukken - Vuurt wanneer de trigger twee keer binnen het tijdvenster wordt ingedrukt. Blijft actief tot loslaten als de tweede druk wordt vastgehouden.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Knop die de accumulator omhoog stuurt zolang ingedrukt</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Omhoog: knop die de accumulator omhoog stuurt zolang ingedrukt.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Knop die de accumulator omlaag stuurt zolang ingedrukt</value></data>
@@ -1588,6 +1597,8 @@ Een kopie van de vorige versie staat in deze map: {1}</value></data>
   <data name="Macro_NewMacro" xml:space="preserve"><value>Nieuwe macro</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Macro {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Trigger opnemen</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Voer ze één keer uit op de controller of het toetsenbord. Esc of Stoppen beëindigt de opname.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Acties opnemen</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Niet ingesteld. Klik op Opnemen.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Knop {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(geen)</value></data>
@@ -4076,7 +4087,7 @@ PadMorph kon de details niet naar crash.log naast PadMorph.exe schrijven. Start 
   <data name="About_JoyconSinger" xml:space="preserve"><value>joycon-singer</value></data>
   <data name="About_JoyconSingerDesc" xml:space="preserve"><value>Documentatie van het wire-formaat van de Joy-Con HD-rumble, door Sergey004. Alleen gelezen voor protocolfeiten.</value></data>
   <data name="Dashboard_Slot" xml:space="preserve"><value>Slot</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Koud</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Inactief</value></data>
   <data name="Devices_EmptyHint" xml:space="preserve"><value>Selecteer een apparaat om de instellingen te zien en de invoer te testen.</value></data>
   <data name="Ds3Pair_NoRadio" xml:space="preserve"><value>Geen Bluetooth-adapter beschikbaar. Schakel Bluetooth in en probeer het opnieuw. Koppelen is alleen nodig voor draadloos spelen, met een kabel werkt de controller ook zo.</value></data>
   <data name="Ds3Pair_Failed" xml:space="preserve"><value>Koppelen is niet voltooid. De mislukte stap staat hierboven.</value></data>
@@ -4089,7 +4100,7 @@ PadMorph kon de details niet naar crash.log naast PadMorph.exe schrijven. Start 
   <data name="Ds3Pair_PackageRefused" xml:space="preserve"><value>Windows heeft het USB-stuurprogramma van PadMorph op deze pc geweigerd, en ook het eigen WinUSB-stuurprogramma van Windows heeft de controller niet overgenomen.</value></data>
   <data name="Ds3Pair_Success" xml:space="preserve"><value>Klaar. Koppel de controller los en druk op de PS-knop. Hij verschijnt dan in je apparatenlijst.</value></data>
   <data name="Ds3Pair_Working" xml:space="preserve"><value>De controller wordt ingesteld. Houd hem via USB aangesloten.</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Smeden</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Actief</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Live: {0} van {1}</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>Uitvoer</value></data>
   <data name="Pad_Chip_Curve" xml:space="preserve"><value>Curve</value></data>
@@ -4139,6 +4150,22 @@ PadMorph kon de details niet naar crash.log naast PadMorph.exe schrijven. Start 
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Welke druk games zien wanneer beide toetsen van een paar zijn ingedrukt</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Houdt een kleine stickuitslag vast zodat games controllerprompts blijven tonen</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Voorbeeld</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Controllertest</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Druk op elke knop, draai beide sticks een volledige cirkel en haal beide triggers over.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Sluit een controller of toetsenbord aan om te testen.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>De engine staat uit, dus er wordt niets gelezen.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Alles wat getest is werkt.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} drukte zichzelf opnieuw in. De knop is mogelijk versleten.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} is ingedrukt sinds het begin van de test.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Draai hem een volledige cirkel en laat los.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Centreert goed en bereikt rondom de rand.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>Rust {0}% naast het midden. Een dode zone van {1}% verbergt dat.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Bereikt in zijn zwakste richting maar {0}%.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Haal hem helemaal over en laat los.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Gaat helemaal in en keert terug naar nul.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Bereikt maar {0}%.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>Rust op {0}% in plaats van nul.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Extra's</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Optionele functies. Elke functie blijft op de achtergrond tot je hem inschakelt.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} van {1} aan</value></data>
@@ -4761,7 +4788,7 @@ PadMorph kon de details niet naar crash.log naast PadMorph.exe schrijven. Start 
   <data name="GetProfiles_Community" xml:space="preserve"><value>Community</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Een bestand importeren</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Opslaan voegt een gewoon profiel toe dat je kunt bewerken.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>De smidse is koud</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Communityconfiguraties</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Bij het verkennen van communityconfiguraties maakt PadMorph rechtstreeks verbinding met Steam, alleen wanneer u zoekt, nooit bij het opstarten.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Communityconfiguraties inschakelen</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Spellen zoeken</value></data>
@@ -6488,7 +6515,7 @@ Wil je dat PadMorph ze nu verwijdert? Hiervoor zijn verhoogde rechten nodig en h
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Het start dit programma zodra het wordt geladen: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD verborg deze controller voor games. Zet Verbergen voor games aan voor deze controller op de pagina Apparaten.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph kent deze instelling niet: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD hield muisbeweging tegen voordat die Windows bereikte. PadMorph houdt toetsen en muisknoppen tegen, maar geen beweging, dus de aanwijzer beweegt nog steeds.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD hield muisbeweging tegen voordat die Windows bereikte. Zet hiervoor “Muisbeweging blokkeren” aan voor de muis op de apparatenpagina.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Een virtuele Xbox-controller heeft geen beweging. Kies een PlayStation- of Nintendo-controllertype om beweging te sturen.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows schakelde met een knop vanuit {0} terug naar dit profiel. Om dat in PadMorph te doen, voeg je op de pagina Profielen een Profiel-snelkoppeling voor dit profiel toe.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

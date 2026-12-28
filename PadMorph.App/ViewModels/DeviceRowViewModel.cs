@@ -483,6 +483,7 @@ namespace PadMorph.ViewModels
                     // while its only path-side refresh happened to run after
                     // the key was set.
                     OnPropertyChanged(nameof(ShowConsumeToggle));
+                    OnPropertyChanged(nameof(ShowMuteMouseMovement));
                     OnPropertyChanged(nameof(ShowInputHidingSection));
                     OnPropertyChanged(nameof(ShowRawInputState));
                     OnPropertyChanged(nameof(IsMidiDevice));
@@ -662,6 +663,20 @@ namespace PadMorph.ViewModels
             get => _consumeInputEnabled;
             set => SetProperty(ref _consumeInputEnabled, value);
         }
+
+        private bool _muteMouseMovement;
+
+        /// <summary>Whether the pointer stays still while a mapping reads this
+        /// mouse's movement.</summary>
+        public bool MuteMouseMovement
+        {
+            get => _muteMouseMovement;
+            set => SetProperty(ref _muteMouseMovement, value);
+        }
+
+        /// <summary>Whether the row offers Mute Mouse Movement: a mouse, where
+        /// Consume Mapped Inputs shows.</summary>
+        public bool ShowMuteMouseMovement => ShowConsumeToggle && DeviceTypeKey == "Mouse";
 
         private bool _isHiddenFromList;
 
@@ -1155,6 +1170,7 @@ namespace PadMorph.ViewModels
             OnPropertyChanged(nameof(IsPadMorphDriverRow));
             OnPropertyChanged(nameof(ShowHidHideToggle));
             OnPropertyChanged(nameof(ShowConsumeToggle));
+            OnPropertyChanged(nameof(ShowMuteMouseMovement));
             OnPropertyChanged(nameof(ShowInputHidingSection));
         }
 
@@ -1512,6 +1528,7 @@ namespace PadMorph.ViewModels
                     // is path-derived, so it belongs in this refresh group
                     // with the other path-derived siblings.
                     OnPropertyChanged(nameof(ShowConsumeToggle));
+                    OnPropertyChanged(nameof(ShowMuteMouseMovement));
                     OnPropertyChanged(nameof(IsBluetoothLink));
                     RaiseRowFacts();
                     // ShowRegisterNfcTag's controller branch now gates on

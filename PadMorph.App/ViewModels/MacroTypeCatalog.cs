@@ -19,6 +19,10 @@ namespace PadMorph.ViewModels
         // by Equals, and an item equal only to itself made the box write null and drop the pick.
         public override bool Equals(object obj) => obj is MacroTypeChoice o && o.Type.Equals(Type);
         public override int GetHashCode() => Type.GetHashCode();
+
+        /// <summary>What a screen reader and an assistant read of a box's
+        /// choice that a template draws.</summary>
+        public override string ToString() => Label ?? string.Empty;
     }
 
     /// <summary>

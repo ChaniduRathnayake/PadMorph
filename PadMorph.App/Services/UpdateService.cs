@@ -295,6 +295,13 @@ namespace PadMorph.Services
     {
         internal const string Repo = "hifihedgehog/PadForge";
 
+        /// <summary>Whether PadMorph looks for, downloads and installs
+        /// updates. Off, because <see cref="Repo"/> is the project PadMorph
+        /// was forked from: an update from there would replace PadMorph with
+        /// PadForge. Point Repo at PadMorph's own releases before turning it
+        /// on.</summary>
+        internal static bool UpdatesAvailable = false;
+
         /// <summary>The page where a report goes: a new Q&amp;A discussion,
         /// the first stop the issue chooser and the bug form name
         /// (.github/ISSUE_TEMPLATE/config.yml, bug_report.yml). GitHub
@@ -735,14 +742,21 @@ namespace PadMorph.Services
             {
                 if (a?.Name == null) continue;
                 bool match = arm64Machine
-                    ? a.Name.EndsWith("-win-arm64.zip", StringComparison.OrdinalIgnoreCase)
+                    ? IsReleaseZip(a.Name, "-win-arm64.zip")
                         || a.Name.Equals("PadMorph-arm64.zip", StringComparison.OrdinalIgnoreCase)
-                    : a.Name.EndsWith("-win-x64.zip", StringComparison.OrdinalIgnoreCase)
+                    : IsReleaseZip(a.Name, "-win-x64.zip")
                         || a.Name.Equals("PadMorph.zip", StringComparison.OrdinalIgnoreCase);
                 if (match) return a;
             }
             return null;
         }
+
+        /// <summary>A release zip under this app's own name. PadForge, which
+        /// PadMorph is built from, ends its zips the same way, and one of
+        /// those must never be installed over PadMorph.</summary>
+        private static bool IsReleaseZip(string name, string ending) =>
+            name.StartsWith("PadMorph-", StringComparison.OrdinalIgnoreCase)
+            && name.EndsWith(ending, StringComparison.OrdinalIgnoreCase);
 
         /// <summary>Lowercase hex from "sha256:&lt;64 hex&gt;", else null.</summary>
         internal static string ParseSha256Digest(string digest)
@@ -1075,6 +1089,13 @@ namespace PadMorph.Services
         /// </summary>
         internal static bool TryStartPendingInstall(string[] args)
         {
+            if (!UpdatesAvailable)
+            {
+                // A PadForge build downloaded before updates were turned off
+                // is never installed.
+                try { TryDeleteFile(PendingPathFor(ThisExe)); } catch { }
+                return false;
+            }
             // The first release of this feature kept one record for every copy
             // and said nothing of whose it was, so no copy can claim it.
             TryDeleteFile(LegacyPendingPath);

@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Injan wedi stopio</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Yn aros am ddyfeisiau</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Methodd y rheolydd rhithwir</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Gofannu</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Yn rhedeg</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Yn cychwyn</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Rheolyddion Rhithwir wedi'u Galluogi</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Rheolyddion Rhithwir wedi'u Hanalluogi</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Pa wasgiad y mae gemau'n ei weld pan ddelir dwy fysell pâr</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Yn dal gwyriad bach ar ffon fel bod gemau'n dal i ddangos anogaethau rheolydd</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Gofannu</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Yn rhedeg</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Yn fyw: {0} o {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Dewiswch facro yn y rhestr, neu pwyswch + wrth ymyl Macros i greu un.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Crai</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Haenau symud</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Gwrthdro</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Uchafbwynt</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Oer</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Segur</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Rhagolwg</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Ychwanegion</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Nodweddion dewisol. Mae pob un yn cadw o'r ffordd nes i chi ei droi ymlaen.</value></data>
@@ -2294,7 +2294,7 @@ Mae copi o'r fersiwn flaenorol yn y ffolder hon: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Pa mor bell y mae'n rhaid i'r mewnbwn godi i ryddhau, neu wthio'n ôl i lawr i wasgu eto, fel canran o'i deithio llawn. Mae'n berthnasol tra bo'r mewnbwn y tu hwnt i'r parth marw.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Cynyddol</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Gwrthdroi wrth Ddal</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Uniongyrchol - darllen disgrifydd y ffynhonnell. Toglo - mae un gwasgiad yn dal yr allbwn ymlaen a'r gwasgiad nesaf yn ei ryddhau. Sbardun Cyflym - y tu hwnt i'r parth marw, mae codiad bach yn rhyddhau a gwthiad bach yn gwasgu eto. Cynyddol - rampio cronadur drwy'r botymau I Fyny/I Lawr. Gwrthdroi wrth Ddal - troi allbwn y rhes tra bo botwm addasu yn cael ei ddal. Ramp - amlen echelin sy'n seiliedig ar amser (ymosod a rhyddhau) a yrrir gan fysellau cyfeiriad I Fyny/I Lawr.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Uniongyrchol - darllen disgrifydd y ffynhonnell. Toglo - mae un gwasgiad yn dal yr allbwn ymlaen a'r gwasgiad nesaf yn ei ryddhau. Sbardun Cyflym - y tu hwnt i'r parth marw, mae codiad bach yn rhyddhau a gwthiad bach yn gwasgu eto. Cynyddol - rampio cronadur drwy'r botymau I Fyny/I Lawr. Gwrthdroi wrth Ddal - troi allbwn y rhes tra bo botwm addasu yn cael ei ddal. Ramp - amlen echelin sy'n seiliedig ar amser (ymosod a rhyddhau) a yrrir gan fysellau cyfeiriad I Fyny/I Lawr. Tyrbo - Yn ailadrodd y gweithredoedd ar y cyfwng isod cyhyd ag y caiff y sbardun ei ddal. Ar wasgiad hir - Yn tanio unwaith ar ôl i'r sbardun gael ei ddal yn barhaus am yr amser dal. Nid yw tap byrrach yn gwneud dim. Ar wasgiad byr - Yn tanio unwaith pan fydd y sbardun yn cael ei ryddhau cyn i'r amser dal fynd heibio. Nid yw dal y tu hwnt i'r trothwy yn tanio dim, felly mae ei baru ag Ar wasgiad hir ar yr un botwm yn rhoi tap yn erbyn dal. Ar wasgiad dwbl - Yn tanio pan fydd y sbardun yn cael ei wasgu ddwywaith o fewn ffenestr y wasg. Os caiff ei ddal ar yr ail wasgiad, mae'n aros yn weithredol nes rhyddhau.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Botwm sy'n rampio'r cronadur i fyny tra bo'n cael ei ddal</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>I Fyny: botwm sy'n rampio'r cronadur i fyny tra bo'n cael ei ddal.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Botwm sy'n rampio'r cronadur i lawr tra bo'n cael ei ddal</value></data>
@@ -4816,7 +4816,7 @@ Nid oedd PadMorph yn gallu ysgrifennu'r manylion i crash.log wrth ymyl PadMorph.
   <data name="GetProfiles_Community" xml:space="preserve"><value>Cymuned</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Mewnforio Ffeil</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Mae cadw yn ychwanegu proffil cyffredin y gallwch ei olygu.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Mae'r Efail yn Oer</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Ffurfweddiadau cymunedol</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Mae pori ffurfweddiadau cymunedol yn cysylltu PadMorph yn uniongyrchol â Steam, dim ond pan fyddwch yn chwilio, byth wrth gychwyn.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Galluogi ffurfweddiadau cymunedol</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Chwilio gemau</value></data>

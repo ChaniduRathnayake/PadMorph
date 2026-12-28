@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Рухавік спынены</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Чаканне прылад</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Збой віртуальнага кантролера</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Каванне</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Працуе</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Ініцыялізацыя</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Віртуальныя кантролеры ўключаны</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Віртуальныя кантролеры выключаны</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Пэўны профіль</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Паказаць або схаваць PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Уключыць або выключыць віртуальныя кантролеры</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Спыніць або аднавіць усе макрасы</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Паказаць або схаваць прызначэнні</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Макрасы спынены</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Макрасы адноўлены</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Спыняць перапрызначэнне па Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del спыняе ўсе макрасы і выключае віртуальныя кантролеры.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del спыніў перапрызначэнне. Каб працягнуць, зноў уключыце віртуальныя кантролеры.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Блакіраваць рух мышы</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Указальнік стаіць на месцы, пакуль прызначэнне чытае рух гэтай мышы. Блакіруецца рух усіх мышэй, а некаторыя гульні ўсё роўна яго бачаць.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Любая падключаная прылада</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (не падключана)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>Прылада, якой няма на старонцы «Прылады»</value></data>
@@ -424,7 +433,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Які націск бачаць гульні, калі ўтрымліваюцца абедзве клавішы пары</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Утрымлівае невялікае адхіленне стыка, каб гульні паказвалі падказкі кантролера</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Каванне</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Працуе</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Працуе: {0} з {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Выберыце макрас у спісе або націсніце + побач з загалоўкам «Макрасы», каб стварыць новы.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Сырыя</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Слаі зруху</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Інвертавана</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Пік</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Халодны</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Чаканне</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Прагляд</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Праверка кантролера</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Націсніце кожную кнопку, зрабіце поўны круг абодвума сцікамі і націсніце абодва трыгеры.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Падключыце кантролер або клавіятуру, каб праверыць.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>Рухавік выключаны, таму нічога не чытаецца.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Усё праверанае працуе.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0}: паўторнае націсканне само па сабе. Магчыма, кнопка зношана.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0}: націснута з пачатку праверкі.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Зрабіце поўны круг і адпусціце.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Добра вяртаецца ў цэнтр і дастае да краю з усіх бакоў.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>У спакоі адхілены на {0}% ад цэнтра. Мёртвая зона {1}% схавае гэта.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>У самым слабым напрамку дасягае толькі {0}%.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Націсніце да канца і адпусціце.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Націскаецца да канца і вяртаецца да нуля.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Дасягае толькі {0}%.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>У спакоі {0}% замест нуля.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Дадаткова</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Неабавязковыя функцыі. Кожная не перашкаджае, пакуль вы яе не ўключыце.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} з {1} уключана</value></data>
@@ -2425,7 +2450,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Наколькі ўвод павінен падняцца, каб адпусціцца, або апусціцца назад, каб зноў націснуцца, у працэнтах ад поўнага ходу. Дзейнічае, пакуль увод застаецца за мёртвай зонай.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Нарастальны</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Інверсія пры ўтрыманні</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Прамы: чытае крыніцу як ёсць. Пераключэнне: адзін націск утрымлівае выхад уключаным, наступны адпускае яго. Rapid Trigger: за мёртвай зонай невялікі пад'ём адпускае, а невялікі націск зноў націскае. Нарастальны: змяняе акумулятар кнопкамі «Уверх»/«Уніз». Інверсія пры ўтрыманні: змяняе знак выхаду радка, пакуль утрымліваецца кнопка-мадыфікатар. Нарастанне: залежная ад часу крывая восі (атака і адпусканне), якой кіруюць клавішы напрамкаў «Уверх»/«Уніз».</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Прамы: чытае крыніцу як ёсць. Пераключэнне: адзін націск утрымлівае выхад уключаным, наступны адпускае яго. Rapid Trigger: за мёртвай зонай невялікі пад'ём адпускае, а невялікі націск зноў націскае. Нарастальны: змяняе акумулятар кнопкамі «Уверх»/«Уніз». Інверсія пры ўтрыманні: змяняе знак выхаду радка, пакуль утрымліваецца кнопка-мадыфікатар. Нарастанне: залежная ад часу крывая восі (атака і адпусканне), якой кіруюць клавішы напрамкаў «Уверх»/«Уніз». Турба - Паўтарае дзеянні з указаным ніжэй інтэрвалам, пакуль курок утрымліваецца. Пры доўгім націску - Спрацоўвае адзін раз, калі курок утрымліваецца бесперапынна на працягу часу ўтрымання. Кароткі націск нічога не робіць. Пры кароткім націску - Спрацоўвае адзін раз, калі курок адпушчаны да заканчэння часу ўтрымання. Утрыманне даўжэй за парог нічога не запускае, таму пара з «Пры доўгім націску» на той жа кнопцы дае розніцу паміж крананнем і ўтрыманнем. Пры двайным націску - Спрацоўвае, калі курок націснуты двойчы ў межах акна націску. Калі ўтрымліваць пры другім націску, застаецца актыўным да адпускання.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Кнопка, якая павялічвае акумулятар, пакуль утрымліваецца</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Уверх: кнопка, якая павялічвае акумулятар, пакуль утрымліваецца.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Кнопка, якая памяншае акумулятар, пакуль утрымліваецца</value></data>
@@ -2693,6 +2718,8 @@
   <data name="Macro_NewMacro" xml:space="preserve"><value>Новы макрас</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Макрас {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Запісаць запуск</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Выканайце іх адзін раз на кантролеры або клавіятуры. Esc або «Спыніць» завяршае запіс.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Запісаць дзеянні</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Не зададзена. Націсніце «Запісаць».</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Кн. {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(няма)</value></data>
@@ -4937,7 +4964,7 @@ PadMorph не змог запісаць падрабязнасці ў crash.log 
   <data name="GetProfiles_Community" xml:space="preserve"><value>Супольнасць</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Імпарт файла</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Пры захаванні дадаецца звычайны профіль, які можна рэдагаваць.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Кузня астыла</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Канфігурацыі супольнасці</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Прагляд канфігурацый супольнасці злучае PadMorph наўпрост са Steam, толькі калі вы шукаеце, ніколі пры запуску.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Уключыць канфігурацыі супольнасці</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Пошук гульняў</value></data>
@@ -6529,7 +6556,7 @@ PadMorph не змог запісаць падрабязнасці ў crash.log 
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>Пры загрузцы ён запускае гэтую праграму: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD схаваў гэты кантролер ад гульняў. Уключыце Хаваць ад гульняў для яго на старонцы Прылады.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>У PadMorph няма такой налады: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD не пускаў рух мышы ў Windows. PadMorph стрымлівае клавішы і кнопкі мышы, але не рух, таму ўказальнік усё роўна рухаецца.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD не пускаў рух мышы ў Windows. Каб зрабіць тое ж, уключыце «Блакіраваць рух мышы» для мышы на старонцы прылад.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>Віртуальны кантролер Xbox не мае руху. Абярыце тып кантролера PlayStation або Nintendo, каб адпраўляць рух.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows вяртаўся ў гэты профіль з {0} па кнопцы. Каб зрабіць так у PadMorph, дадайце для гэтага профілю Спалучэнне для профіляў на старонцы Профілі.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

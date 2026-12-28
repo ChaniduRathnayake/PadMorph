@@ -132,7 +132,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Ua kū ka ʻenekini</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Ke kali nei i nā hāmeʻa</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Ua hāʻule ka controller virtual</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Ke kuʻi nei</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Ke holo nei</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Ke hoʻomākaukau nei</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Ua hoʻā ʻia nā controller virtual</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Ua pio nā controller virtual</value></data>
@@ -279,7 +279,7 @@
   <data name="Pad_Kind_LeftHand_Format" xml:space="preserve"><value>{0}, lima hema</value></data>
   <data name="Pad_Kind_RightHand_Format" xml:space="preserve"><value>{0}, lima ʻākau</value></data>
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Ke kuʻi nei</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Ke holo nei</value></data>
   <data name="GameMods_PortInUse_Format" xml:space="preserve"><value>Ke hoʻohana ʻia nei ka port {0} e kekahi polokalamu ʻē aʻe, e like me DSX. E pani iā ia a i ʻole e koho i kekahi port ʻē aʻe.</value></data>
   <data name="GameMods_UnknownSender" xml:space="preserve"><value>He mod pāʻani</value></data>
   <data name="RemoteLink_Reject" xml:space="preserve"><value>Hōʻole</value></data>
@@ -2317,7 +2317,7 @@ Ua kākau ʻo PadMorph i nā kikoʻī ma crash.log ma ka ʻaoʻao o PadMorph.exe
   <data name="Macro_EmptyHint" xml:space="preserve"><value>E koho i kekahi macro ma ka papa inoa, a i ʻole e kaomi i ka + ma ka ʻaoʻao o Macros e hana i hoʻokahi.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Maka</value></data>
   <data name="Instr_Out" xml:space="preserve"><value>Hoʻopuka</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Anu</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Ke kali nei</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Nānā mua</value></data>
   <data name="Profiles_Starters" xml:space="preserve"><value>Nā profile hoʻomaka</value></data>
   <data name="Profiles_StartersHint" xml:space="preserve"><value>Nā profile mākaukau no kekahi ʻano pāʻani holoʻokoʻa. E koho i hoʻokahi, hāʻawi i kekahi controller, a pāʻani.</value></data>

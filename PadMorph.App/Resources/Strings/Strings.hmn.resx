@@ -4008,7 +4008,7 @@ Koj puas xav kom PadMorph tshem lawv tawm tam sim no? Qhov no yuav tsum tau kev 
   <data name="GetProfiles_Community" xml:space="preserve"><value>Zej zog</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Import ib daim file</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Kev khaws cia yuav ntxiv ib lub profile ib txwm uas koj kho tau.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Lub cub hlau txias lawm</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Config ntawm zej zog</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Kev saib config ntawm zej zog txuas PadMorph ncaj qha rau Steam, tsuas thaum koj nrhiav xwb, yeej tsis txuas thaum pib.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Qhib config ntawm zej zog</value></data>
   <data name="Workshop_Becomes" xml:space="preserve"><value>Dhau los ua</value></data>

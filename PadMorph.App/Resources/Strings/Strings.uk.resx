@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Рушій зупинено</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Очікування пристроїв</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Збій віртуального контролера</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Кування</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Працює</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Ініціалізація</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Віртуальні контролери ввімкнено</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Віртуальні контролери вимкнено</value></data>
@@ -424,7 +424,7 @@
   <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Яке натискання бачать ігри, коли утримано обидві клавіші пари</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Утримує невелике відхилення стіка, щоб ігри й далі показували підказки контролера</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Кування</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Працює</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Активні: {0} з {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Виберіть макрос у списку або натисніть + біля заголовка «Макроси», щоб створити новий.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Вхід</value></data>
@@ -433,7 +433,7 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Шари зсуву</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Інвертовано</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Пік</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Холодний</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Простоює</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Перегляд</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Додатково</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Додаткові можливості. Кожна не заважає, доки ви її не ввімкнете.</value></data>
@@ -2291,7 +2291,7 @@
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>Наскільки вхід має піднятися, щоб відпуститися, або опуститися, щоб натиснутися знову, у відсотках від повного ходу. Діє, поки вхід залишається за мертвою зоною.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Інкрементний</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Інверсія під час утримання</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Прямий: зчитує дескриптор джерела. Перемикання: одне натискання вмикає й тримає вихід, наступне відпускає його. Rapid Trigger: за мертвою зоною невеликий підйом відпускає, а невелике натискання знову натискає. Інкрементний: змінює накопичувач кнопками «Вгору» та «Вниз». Інверсія під час утримання: перевертає вихід рядка, поки утримується кнопка-модифікатор. Наростання: часова огинаюча осі (атака й відпускання), керована клавішами напрямків «Вгору» та «Вниз».</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Прямий: зчитує дескриптор джерела. Перемикання: одне натискання вмикає й тримає вихід, наступне відпускає його. Rapid Trigger: за мертвою зоною невеликий підйом відпускає, а невелике натискання знову натискає. Інкрементний: змінює накопичувач кнопками «Вгору» та «Вниз». Інверсія під час утримання: перевертає вихід рядка, поки утримується кнопка-модифікатор. Наростання: часова огинаюча осі (атака й відпускання), керована клавішами напрямків «Вгору» та «Вниз». Турбо - Повторює дії з інтервалом, заданим нижче, поки утримується запуск. Після довгого натискання - Спрацьовує один раз після того, як запуск безперервно утримували протягом часу утримання. Коротше натискання нічого не робить. Після короткого натискання - Спрацьовує один раз, коли запуск відпущено до спливання часу утримання. Утримання довше за поріг нічого не запускає, тож у парі з «Після довгого натискання» на тій самій кнопці це дає розрізнення короткого натискання й утримання. Після подвійного натискання - Спрацьовує, коли запуск натиснуто двічі в межах вікна натискання. Якщо на другому натисканні утримувати, залишається активним до відпускання.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Кнопка, що збільшує накопичувач, поки її утримують</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Вгору: кнопка, що збільшує накопичувач, поки її утримують.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Кнопка, що зменшує накопичувач, поки її утримують</value></data>
@@ -4812,7 +4812,7 @@ PadMorph не зміг записати подробиці в crash.log пору
   <data name="GetProfiles_Community" xml:space="preserve"><value>Спільнота</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Імпорт файлу</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Збереження додає звичайний профіль, який можна редагувати.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Горно холодне</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Конфігурації спільноти</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Під час перегляду конфігурацій спільноти PadMorph підключається безпосередньо до Steam, і лише тоді, коли ви шукаєте, а не під час запуску.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Увімкнути конфігурації спільноти</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Пошук ігор</value></data>

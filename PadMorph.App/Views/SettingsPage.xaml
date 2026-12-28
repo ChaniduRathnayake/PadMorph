@@ -582,6 +582,7 @@
                                              the row's end. A line that wraps keeps its buttons
                                              at the end, as the driver rows do. -->
                                         <controls:FlexLinePanel controls:SettingRow.Fills="True" VerticalAlignment="Center"
+                                                                Visibility="{Binding UpdatesAvailable, Converter={StaticResource BoolToVisibilityConverter}}"
                                                                 Gap="12" LineGap="8" EndsApart="True" Margin="12,0,0,0">
                                             <Button controls:FlexLinePanel.AtEnd="True" Content="{Binding Settings_CheckNow, Source={x:Static strings:Strings.Instance}}"
                                                     Command="{Binding CheckForUpdatesNowCommand}" Margin="0,4,0,4"/>
@@ -599,7 +600,7 @@
                                                  Margin="20,0,20,12"
                                                  Visibility="{Binding IsUpdateDownloading, Converter={StaticResource BoolToVisibilityConverter}}"/>
                                 </controls:SettingItem>
-                                <controls:SettingItem common:Reach.Class="Asks" common:Reach.Why="RunsProgram">
+                                <controls:SettingItem common:Reach.Class="Asks" common:Reach.Why="RunsProgram" Visibility="{Binding UpdatesAvailable, Converter={StaticResource BoolToVisibilityConverter}}">
                                     <controls:SettingRow MinHeight="44">
                                         <TextBlock Style="{StaticResource DzLabel}" Text="{Binding Settings_CheckForUpdates, Source={x:Static strings:Strings.Instance}}"/>
                                         <CheckBox Style="{StaticResource SwitchCheckBox}" Content="{Binding Settings_CheckForUpdates, Source={x:Static strings:Strings.Instance}}"
@@ -612,7 +613,7 @@
                                 </controls:SettingItem>
                                 <!-- Installing automatically needs the automatic check, so it
                                      shows only while that is on. -->
-                                <controls:SettingItem common:Reach.Class="Asks" common:Reach.Why="RunsProgram" Visibility="{Binding CheckForUpdatesAutomatically, Converter={StaticResource BoolToVisibilityConverter}}">
+                                <controls:SettingItem common:Reach.Class="Asks" common:Reach.Why="RunsProgram" Visibility="{Binding ShowInstallUpdatesAutomatically, Converter={StaticResource BoolToVisibilityConverter}}">
                                     <controls:SettingRow MinHeight="44">
                                         <TextBlock Style="{StaticResource DzLabel}" Text="{Binding Settings_InstallUpdatesAutomatically, Source={x:Static strings:Strings.Instance}}"/>
                                         <CheckBox Style="{StaticResource SwitchCheckBox}" Content="{Binding Settings_InstallUpdatesAutomatically, Source={x:Static strings:Strings.Instance}}"
@@ -626,7 +627,7 @@
                                 <!-- With Install Updates Automatically on, the next start
                                      installs what this switch lets in, so a program asks
                                      before it changes which versions PadMorph runs. -->
-                                <controls:SettingItem common:Reach.Class="Asks" common:Reach.Why="RunsProgram">
+                                <controls:SettingItem common:Reach.Class="Asks" common:Reach.Why="RunsProgram" Visibility="{Binding UpdatesAvailable, Converter={StaticResource BoolToVisibilityConverter}}">
                                     <controls:SettingRow MinHeight="44">
                                         <TextBlock Style="{StaticResource DzLabel}" Text="{Binding Settings_IncludePreReleases, Source={x:Static strings:Strings.Instance}}"/>
                                         <CheckBox Style="{StaticResource SwitchCheckBox}" Content="{Binding Settings_IncludePreReleases, Source={x:Static strings:Strings.Instance}}"
@@ -940,6 +941,20 @@
                                         <reset:SettingResetButton Command="{Binding ResetSettingCommand}" CommandParameter="HmInactivityDestroyTimeoutSeconds"
                                                                   SettingLabel="{Binding Settings_HmInactivityTimeout, Source={x:Static strings:Strings.Instance}}"
                                                                   AutomationProperties.AutomationId="Reset_SettingsViewModel_HmInactivityDestroyTimeoutSeconds_197"/>
+                                    </controls:SettingRow>
+                                </controls:SettingItem>
+                                <!-- The way out of a runaway macro or a held pointer:
+                                     Windows keeps Ctrl+Alt+Del from every program, so
+                                     nothing a mapping does can take it away. -->
+                                <controls:SettingItem>
+                                    <controls:SettingRow MinHeight="44">
+                                        <TextBlock Style="{StaticResource DzLabel}" Text="{Binding Settings_StopOnCtrlAltDel, Source={x:Static strings:Strings.Instance}}"/>
+                                        <CheckBox Style="{StaticResource SwitchCheckBox}" Content="{Binding Settings_StopOnCtrlAltDel, Source={x:Static strings:Strings.Instance}}"
+                                                  ToolTip="{Binding Settings_StopOnCtrlAltDelTooltip, Source={x:Static strings:Strings.Instance}}"
+                                                  IsChecked="{Binding StopRemappingOnCtrlAltDel}"/>
+                                        <reset:SettingResetButton Command="{Binding ResetSettingCommand}" CommandParameter="StopRemappingOnCtrlAltDel"
+                                                                  SettingLabel="{Binding Settings_StopOnCtrlAltDel, Source={x:Static strings:Strings.Instance}}"
+                                                                  AutomationProperties.AutomationId="Reset_SettingsViewModel_StopRemappingOnCtrlAltDel_6101"/>
                                     </controls:SettingRow>
                                 </controls:SettingItem>
                             </StackPanel>

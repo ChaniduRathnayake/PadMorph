@@ -186,7 +186,7 @@
   <data name="Main_EngineStopped" xml:space="preserve"><value>Engine stopped</value></data>
   <data name="Main_AwaitingDevices" xml:space="preserve"><value>Awaiting devices</value></data>
   <data name="Main_VcFailed" xml:space="preserve"><value>Virtual controller failed</value></data>
-  <data name="Main_Active" xml:space="preserve"><value>Forging</value></data>
+  <data name="Main_Active" xml:space="preserve"><value>Running</value></data>
   <data name="Main_Initializing" xml:space="preserve"><value>Initializing</value></data>
   <data name="Main_VCsEnabled" xml:space="preserve"><value>Virtual Controllers Enabled</value></data>
   <data name="Main_VCsDisabled" xml:space="preserve"><value>Virtual Controllers Disabled</value></data>
@@ -317,6 +317,15 @@
   <data name="Profiles_ShortcutMode_Specific" xml:space="preserve"><value>Specific Profile</value></data>
   <data name="Profiles_ShortcutMode_ToggleWindow" xml:space="preserve"><value>Show or Hide PadMorph</value></data>
   <data name="Profiles_ShortcutMode_ToggleVCsDisabled" xml:space="preserve"><value>Turn Virtual Controllers On or Off</value></data>
+  <data name="Profiles_ShortcutMode_StopAllMacros" xml:space="preserve"><value>Stop or Resume All Macros</value></data>
+  <data name="Profiles_ShortcutMode_ShowMappings" xml:space="preserve"><value>Show or Hide Mappings</value></data>
+  <data name="Main_MacrosStopped" xml:space="preserve"><value>Macros Stopped</value></data>
+  <data name="Main_MacrosResumed" xml:space="preserve"><value>Macros Resumed</value></data>
+  <data name="Settings_StopOnCtrlAltDel" xml:space="preserve"><value>Stop Remapping on Ctrl+Alt+Del</value></data>
+  <data name="Settings_StopOnCtrlAltDelTooltip" xml:space="preserve"><value>Ctrl+Alt+Del stops every macro and turns off the virtual controllers.</value></data>
+  <data name="Status_CtrlAltDelStopped" xml:space="preserve"><value>Ctrl+Alt+Del stopped remapping. Turn the virtual controllers back on to resume.</value></data>
+  <data name="Devices_MuteMouseMovement" xml:space="preserve"><value>Mute Mouse Movement</value></data>
+  <data name="Devices_MuteMouseMovementTooltip" xml:space="preserve"><value>Keeps the pointer still while a mapping reads this mouse’s movement. It holds back every mouse, and some games still see the movement.</value></data>
   <data name="Profiles_ShortcutDevice_Any" xml:space="preserve"><value>Any Connected Device</value></data>
   <data name="Profiles_ShortcutDevice_NotConnected_Format" xml:space="preserve"><value>{0} (not connected)</value></data>
   <data name="Profiles_ShortcutDevice_Removed" xml:space="preserve"><value>A device not on the Devices page</value></data>
@@ -421,10 +430,10 @@
   <data name="Pad_Kind_LeftHand_Format" xml:space="preserve"><value>{0}, left hand</value></data>
   <data name="Pad_Kind_RightHand_Format" xml:space="preserve"><value>{0}, right hand</value></data>
   <data name="Pad_Socd_FoldHint" xml:space="preserve"><value>Which press games see when both buttons of a pair are held</value></data>
-  <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>SOCD</value></data>
+  <data name="Pad_Socd_FoldTitle" xml:space="preserve"><value>Opposite Buttons (SOCD)</value></data>
   <data name="Pad_Kbm_Socd_FoldHint" xml:space="preserve"><value>Which press games see when both keys of a pair are held</value></data>
   <data name="Pad_KeepAwake_FoldHint" xml:space="preserve"><value>Holds a small stick deflection so games keep showing controller prompts</value></data>
-  <data name="Engine_Forging" xml:space="preserve"><value>Forging</value></data>
+  <data name="Engine_Forging" xml:space="preserve"><value>Running</value></data>
   <data name="Shell_Foot_Live_Format" xml:space="preserve"><value>Live: {0} of {1}</value></data>
   <data name="Macro_EmptyHint" xml:space="preserve"><value>Pick a macro in the list, or press + beside Macros to make one.</value></data>
   <data name="Instr_Raw" xml:space="preserve"><value>Raw</value></data>
@@ -433,8 +442,24 @@
   <data name="Pad_Chip_ShiftLayers" xml:space="preserve"><value>Shift Layers</value></data>
   <data name="Pad_Chip_Inverted" xml:space="preserve"><value>Inverted</value></data>
   <data name="Pad_Curve_Peak" xml:space="preserve"><value>Peak</value></data>
-  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Cold</value></data>
+  <data name="Dashboard_StatusCold" xml:space="preserve"><value>Idle</value></data>
   <data name="Pad_Tab_Preview" xml:space="preserve"><value>Preview</value></data>
+  <data name="Tester_Title" xml:space="preserve"><value>Controller Tester</value></data>
+  <data name="Tester_Line" xml:space="preserve"><value>Press every button, turn both sticks in a full circle and pull both triggers.</value></data>
+  <data name="Tester_NoDevice" xml:space="preserve"><value>Connect a controller or a keyboard to test it.</value></data>
+  <data name="Tester_EngineOff" xml:space="preserve"><value>The engine is off, so nothing is read.</value></data>
+  <data name="Tester_AllGood" xml:space="preserve"><value>Everything tested works.</value></data>
+  <data name="Tester_Progress_Format" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="Tester_Bounce_Format" xml:space="preserve"><value>{0} pressed itself again. The button may be worn.</value></data>
+  <data name="Tester_Held_Format" xml:space="preserve"><value>{0} has been down since the test began.</value></data>
+  <data name="Tester_StickToDo" xml:space="preserve"><value>Turn it in a full circle, then let go.</value></data>
+  <data name="Tester_StickGood" xml:space="preserve"><value>Centers well and reaches the edge all around.</value></data>
+  <data name="Tester_StickDrift_Format" xml:space="preserve"><value>Rests {0}% off center. A deadzone of {1}% hides it.</value></data>
+  <data name="Tester_StickReach_Format" xml:space="preserve"><value>Reaches only {0}% in its weakest direction.</value></data>
+  <data name="Tester_TriggerToDo" xml:space="preserve"><value>Pull it all the way, then let go.</value></data>
+  <data name="Tester_TriggerGood" xml:space="preserve"><value>Pulls all the way and returns to zero.</value></data>
+  <data name="Tester_TriggerReach_Format" xml:space="preserve"><value>Reaches only {0}%.</value></data>
+  <data name="Tester_TriggerRest_Format" xml:space="preserve"><value>Rests at {0}% instead of zero.</value></data>
   <data name="Extras_Title" xml:space="preserve"><value>Extras</value></data>
   <data name="Extras_Subtitle" xml:space="preserve"><value>Optional features. Each one stays out of the way until you turn it on.</value></data>
   <data name="Extras_OnCount_Format" xml:space="preserve"><value>{0} of {1} on</value></data>
@@ -2426,7 +2451,7 @@ A copy of the previous version is in this folder: {1}</value></data>
   <data name="Pad_Mapping_RapidTrigger_Distance_Tooltip" xml:space="preserve"><value>How far the input must rise to release, or push back down to press again, as a percent of its full travel. It applies while the input stays past the deadzone.</value></data>
   <data name="Pad_Mapping_Kind_Incremental" xml:space="preserve"><value>Incremental</value></data>
   <data name="Pad_Mapping_Kind_InvertOnHold" xml:space="preserve"><value>Invert On Hold</value></data>
-  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct - read the source descriptor. Toggle - one press holds the output on and the next press releases it. Rapid Trigger - past the deadzone, a small rise releases and a small push presses again. Incremental - ramp an accumulator via Up/Down buttons. Invert On Hold - flip the row’s output while a modifier button is held. Ramp - a time-based axis envelope (attack and release) driven by Up/Down direction keys.</value></data>
+  <data name="Pad_Mapping_Kind_Tooltip" xml:space="preserve"><value>Direct - read the source descriptor. Toggle - one press holds the output on and the next press releases it. Rapid Trigger - past the deadzone, a small rise releases and a small push presses again. Incremental - ramp an accumulator via Up/Down buttons. Invert On Hold - flip the row’s output while a modifier button is held. Ramp - a time-based axis envelope (attack and release) driven by Up/Down direction keys. Turbo - the output switches on and off for as long as the input is held. On Long Press - the output comes on once the input has been held for the hold time. On Short Press - the output comes on briefly when the input is let go before the hold time. On Double Press - the output comes on for the second of two quick presses.</value></data>
   <data name="Pad_Mapping_Up_IconTooltip" xml:space="preserve"><value>Button that ramps the accumulator upward while held</value></data>
   <data name="Pad_Mapping_Up_PickerTooltip" xml:space="preserve"><value>Up: button that ramps the accumulator upward while held.</value></data>
   <data name="Pad_Mapping_Down_IconTooltip" xml:space="preserve"><value>Button that ramps the accumulator downward while held</value></data>
@@ -2694,6 +2719,8 @@ A copy of the previous version is in this folder: {1}</value></data>
   <data name="Macro_NewMacro" xml:space="preserve"><value>New Macro</value></data>
   <data name="Macro_Default_Format" xml:space="preserve"><value>Macro {0}</value></data>
   <data name="Macro_RecordTrigger" xml:space="preserve"><value>Record Trigger</value></data>
+  <data name="Macro_RecordActionsHint" xml:space="preserve"><value>Play it once on the controller or keyboard. Esc or Stop ends the recording.</value></data>
+  <data name="Macro_RecordActions" xml:space="preserve"><value>Record Actions</value></data>
   <data name="Macro_NotSet" xml:space="preserve"><value>Not set. Click Record.</value></data>
   <data name="Macro_Btn_Format" xml:space="preserve"><value>Btn {0}</value></data>
   <data name="Macro_None" xml:space="preserve"><value>(None)</value></data>
@@ -4951,7 +4978,7 @@ PadMorph could not write the details to crash.log beside PadMorph.exe. To report
   <data name="GetProfiles_Community" xml:space="preserve"><value>Community</value></data>
   <data name="GetProfiles_File" xml:space="preserve"><value>Import a File</value></data>
   <data name="GetProfiles_SaveHint" xml:space="preserve"><value>Saving adds an ordinary profile you can edit.</value></data>
-  <data name="Workshop_ColdTitle" xml:space="preserve"><value>The Forge Is Cold</value></data>
+  <data name="Workshop_ColdTitle" xml:space="preserve"><value>Community Configs</value></data>
   <data name="Workshop_ColdBody" xml:space="preserve"><value>Browsing community configs connects PadMorph directly to Steam, only when you search, never on startup.</value></data>
   <data name="Workshop_EnableButton" xml:space="preserve"><value>Enable Community Configs</value></data>
   <data name="Workshop_SearchPlaceholder" xml:space="preserve"><value>Search Games</value></data>
@@ -6602,7 +6629,7 @@ Would you like PadMorph to uninstall them now? This requires elevation and may t
   <data name="Import_NoteStarts_Format" xml:space="preserve"><value>It starts this program when it loads: {0}.</value></data>
   <data name="Import_Tr_HideController" xml:space="preserve"><value>reWASD hid this controller from games. Turn on Hide from Games for it on the Devices page.</value></data>
   <data name="Import_Tr_NoSuchSetting" xml:space="preserve"><value>PadMorph has no such setting: {0}</value></data>
-  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD stopped mouse movement reaching Windows. PadMorph holds back keys and mouse buttons but not movement, so the pointer still moves.</value></data>
+  <data name="Import_Tr_MouseMovement" xml:space="preserve"><value>reWASD stopped mouse movement reaching Windows. To do the same, turn on Mute Mouse Movement for the mouse on the Devices page.</value></data>
   <data name="Import_Tr_MotionOutput" xml:space="preserve"><value>An Xbox virtual controller has no motion. Pick a PlayStation or Nintendo controller type to send motion.</value></data>
   <data name="Import_Tr_UnloadTrigger" xml:space="preserve"><value>DS4Windows came back to this profile from {0} on a button. To do that in PadMorph, add a Profile Shortcut for this profile on the Profiles page.</value></data>
   <data name="Osk_Style_Grid" xml:space="preserve">

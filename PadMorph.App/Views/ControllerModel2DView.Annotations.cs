@@ -370,6 +370,8 @@ namespace PadMorph.Views
                     primary = PadMorph.Resources.Strings.Strings.Instance.Pad_Mapping_Kind_Toggle + " " + primary;
                 else if (row.PrimaryKindSource?.IsRapidTriggerKind == true)
                     primary = PadMorph.Resources.Strings.Strings.Instance.Pad_Mapping_Kind_RapidTrigger + " " + primary;
+                else if (row.PrimaryKindSource?.IsPressModeKind == true)
+                    primary = row.PrimaryKindSource.KindLabel + " " + primary;
                 ResolveAnnotationDevice(row.PrimarySourceDeviceGuid,
                     (row.PrimarySourceDeviceLabel ?? string.Empty).Trim(),
                     out string dn, out string dg, out Geometry ds);
@@ -429,6 +431,7 @@ namespace PadMorph.Views
                 else if (src.HalfAxis) name = s.Mapping_Half + " " + name;
                 if (src.IsToggleKind) name = s.Pad_Mapping_Kind_Toggle + " " + name;
                 else if (src.IsRapidTriggerKind) name = s.Pad_Mapping_Kind_RapidTrigger + " " + name;
+                else if (src.IsPressModeKind) name = src.KindLabel + " " + name;
                 AppendAnnotationWire(rows, src.DeviceGuid,
                     src.DisplayDeviceLabel, name);
             }
