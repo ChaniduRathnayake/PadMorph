@@ -183,6 +183,7 @@ PadMorph.sln
 ## Prerequisites
 
 - .NET 10 SDK
+- No Windows SDK is needed. Where none is installed, the build reads the Windows metadata from the Microsoft.Windows.SDK.Contracts package.
 - Windows 10 or Windows 11. An x64 machine builds both the x64 and the ARM64 exe. The `10.0.26100.0` in the target framework names the Windows SDK the build compiles against, restored from NuGet, not a Windows build the machine needs.
 - A clone folder of about 125 characters or fewer. The build runs `cswinrt.exe`, which cannot write past Windows' 259-character path limit, and the project refuses a deeper clone with a message rather than let the tool crash.
 

@@ -4400,7 +4400,7 @@ try {
         function Clear-SyntheticDeviceRecord($d) {
             $set = { param($tag, $val) $n = $d.SelectSingleNode($tag); if ($n) { $n.InnerText = "$val" } }
             foreach ($tag in @("SerialNumber", "SdlGuid", "DisplayName", "GunCalibration", "FalconCalibration", "WheelCalibration")) { & $set $tag "" }
-            foreach ($tag in @("HidHideEnabled", "ConsumeInputEnabled", "ForceRawJoystickMode",
+            foreach ($tag in @("HidHideEnabled", "ConsumeInputEnabled", "MuteMouseMovement", "ForceRawJoystickMode",
                                "QuickChargeEnabled", "TouchpadOnlyInPadMorph", "TouchpadKeepPending",
                                "HomeOfferPending", "HasAccelAux", "HasGyroAux")) { & $set $tag "false" }
             foreach ($tag in @("IdleDisconnectSeconds", "PeripheralOutputs", "CapTouchpadCount", "MouseDpi")) { & $set $tag 0 }

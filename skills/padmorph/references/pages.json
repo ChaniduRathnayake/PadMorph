@@ -88,6 +88,39 @@
     "under_more": false
   },
   {
+    "id": "pad/Macro_RepeatInterval_Label#row",
+    "page": "A controller's page",
+    "place": "Buttons (Keys & Mouse, Notes & Controls or Hands by the controller's type)",
+    "card": null,
+    "words": "Interval",
+    "kind": "number",
+    "reach": "free",
+    "why": null,
+    "under_more": false
+  },
+  {
+    "id": "pad/Macro_TriggerHoldMs_Label#row",
+    "page": "A controller's page",
+    "place": "Buttons (Keys & Mouse, Notes & Controls or Hands by the controller's type)",
+    "card": null,
+    "words": "Hold Time",
+    "kind": "number",
+    "reach": "free",
+    "why": null,
+    "under_more": false
+  },
+  {
+    "id": "pad/Macro_TriggerDoublePressMs_Label#row",
+    "page": "A controller's page",
+    "place": "Buttons (Keys & Mouse, Notes & Controls or Hands by the controller's type)",
+    "card": null,
+    "words": "Press Window",
+    "kind": "number",
+    "reach": "free",
+    "why": null,
+    "under_more": false
+  },
+  {
     "id": "pad/Pad_Mapping_Rate#row",
     "page": "A controller's page",
     "place": "Buttons (Keys & Mouse, Notes & Controls or Hands by the controller's type)",
@@ -605,6 +638,17 @@
     "under_more": false
   },
   {
+    "id": "pad.action/UndoMappingButton/Extras_Automation_Undo",
+    "page": "A controller's page",
+    "place": "Buttons (Keys & Mouse, Notes & Controls or Hands by the controller's type)",
+    "card": null,
+    "words": "Undo",
+    "kind": "action",
+    "reach": "free",
+    "why": null,
+    "under_more": false
+  },
+  {
     "id": "pad.menuitem/ListMoreButton/Common_Copy#Common_More",
     "page": "A controller's page",
     "place": "Buttons (Keys & Mouse, Notes & Controls or Hands by the controller's type)",
@@ -906,7 +950,7 @@
     "page": "A controller's page",
     "place": "Buttons (Keys & Mouse, Notes & Controls or Hands by the controller's type)",
     "card": null,
-    "words": "SOCD",
+    "words": "Opposite Buttons (SOCD)",
     "kind": "card",
     "reach": "free",
     "why": null,
@@ -916,7 +960,7 @@
     "id": "pad/SocdFoldCard/Pad_Socd_Mode_Label",
     "page": "A controller's page",
     "place": "Buttons (Keys & Mouse, Notes & Controls or Hands by the controller's type)",
-    "card": "SOCD",
+    "card": "Opposite Buttons (SOCD)",
     "words": "Mode",
     "kind": "choice",
     "reach": "free",
@@ -928,7 +972,7 @@
     "page": "A controller's page",
     "place": "Buttons (Keys & Mouse, Notes & Controls or Hands by the controller's type)",
     "card": null,
-    "words": "SOCD",
+    "words": "Opposite Buttons (SOCD)",
     "kind": "card",
     "reach": "free",
     "why": null,
@@ -938,7 +982,7 @@
     "id": "pad/KbmSocdFoldCard/Pad_Socd_Mode_Label",
     "page": "A controller's page",
     "place": "Buttons (Keys & Mouse, Notes & Controls or Hands by the controller's type)",
-    "card": "SOCD",
+    "card": "Opposite Buttons (SOCD)",
     "words": "Mode",
     "kind": "choice",
     "reach": "free",
@@ -5390,6 +5434,17 @@
     "under_more": false
   },
   {
+    "id": "settings/InputGroup/Settings_StopOnCtrlAltDel",
+    "page": "Settings",
+    "place": "",
+    "card": "Input Engine",
+    "words": "Stop Remapping on Ctrl+Alt+Del",
+    "kind": "switch",
+    "reach": "free",
+    "why": null,
+    "under_more": false
+  },
+  {
     "id": "settings.card/InputGroup/Settings_AssignOffer",
     "page": "Settings",
     "place": "",
@@ -8123,6 +8178,17 @@
     "place": "",
     "card": "Settings",
     "words": "Consume Mapped Inputs (Hooks)",
+    "kind": "switch",
+    "reach": "free",
+    "why": null,
+    "under_more": false
+  },
+  {
+    "id": "devices/HidingRows/Devices_MuteMouseMovement",
+    "page": "Devices",
+    "place": "",
+    "card": "Settings",
+    "words": "Mute Mouse Movement",
     "kind": "switch",
     "reach": "free",
     "why": null,
@@ -10975,6 +11041,72 @@
     "kind": "action",
     "reach": "asks",
     "why": "OpensPlace",
+    "under_more": false
+  },
+  {
+    "id": "tester.action/Handheld_StartOver",
+    "page": "Tester",
+    "place": "",
+    "card": null,
+    "words": "Start Over",
+    "kind": "action",
+    "reach": "free",
+    "why": null,
+    "under_more": false
+  },
+  {
+    "id": "tester.action/Pad_TestRumble",
+    "page": "Tester",
+    "place": "",
+    "card": null,
+    "words": "Test Rumble",
+    "kind": "action",
+    "reach": "free",
+    "why": null,
+    "under_more": false
+  },
+  {
+    "id": "tester.action/Common_Start",
+    "page": "Tester",
+    "place": "",
+    "card": null,
+    "words": "Start",
+    "kind": "action",
+    "reach": "free",
+    "why": null,
+    "under_more": false
+  },
+  {
+    "id": "tester.card/Devices_Buttons",
+    "page": "Tester",
+    "place": "",
+    "card": null,
+    "words": "Buttons",
+    "kind": "card",
+    "reach": "free",
+    "why": null,
+    "under_more": false
+  },
+  {
+    "id": "tester.card/Pad_Sticks",
+    "page": "Tester",
+    "place": "",
+    "card": null,
+    "words": "Sticks",
+    "kind": "card",
+    "reach": "free",
+    "why": null,
+    "under_more": false
+  },
+  {
+    "id": "tester.card/Pad_Triggers",
+    "page": "Tester",
+    "place": "",
+    "card": null,
+    "words": "Triggers",
+    "kind": "card",
+    "reach": "free",
+    "why": null,
     "under_more": false
   }
 ]

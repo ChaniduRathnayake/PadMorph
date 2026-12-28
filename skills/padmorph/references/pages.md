@@ -18,6 +18,9 @@ Live places have IDs of their own: `page/Home` and the other pages, `controller/
 - Half: switch, free. `pad/Pad_Half#row`
 - Bidirectional: switch, free. `pad/Pad_Either#row`
 - Distance: number, free. `pad/Pad_Mapping_RapidTrigger_Distance#row`
+- Interval: number, free. `pad/Macro_RepeatInterval_Label#row`
+- Hold Time: number, free. `pad/Macro_TriggerHoldMs_Label#row`
+- Press Window: number, free. `pad/Macro_TriggerDoublePressMs_Label#row`
 - Rate: number, free. `pad/Pad_Mapping_Rate#row`
 - Sticky: switch, free. `pad/Pad_Mapping_Sticky#row`
 - Min: number, free. `pad/Pad_Mapping_Min#row`
@@ -65,6 +68,7 @@ Live places have IDs of their own: `page/Home` and the other pages, `controller/
 - Clear Layer Rows: menu item, asks. `pad.menuitem/ShiftLayerTabStrip/Pad_Shift_Clear`
 - Delete Layer: menu item, free. `pad.menuitem/ShiftLayerTabStrip/Pad_Shift_Delete`
 - Add Layer: action, free. `pad.action/AddShiftLayerButton/Pad_Shift_AddLayer`
+- Undo: action, free. `pad.action/UndoMappingButton/Extras_Automation_Undo`
 - Copy More: menu item, free. `pad.menuitem/ListMoreButton/Common_Copy#Common_More`
 - Paste More: menu item, asks (ImportsProfile). `pad.menuitem/ListMoreButton/Common_Paste#Common_More`
 - Copy From… More: menu item, free. `pad.menuitem/ListMoreButton/Pad_CopyFrom#Common_More`
@@ -92,10 +96,10 @@ Live places have IDs of their own: `page/Home` and the other pages, `controller/
 - Note Count (MIDI Output): setting, free, under More. `pad/MidiMore/Pad_MidiNoteCount`
 - Start Note (MIDI Output): setting, free, under More. `pad/MidiMore/Pad_MidiStartNote`
 - Velocity (MIDI Output): setting, free, under More. `pad/MidiMore/Pad_MidiVelocity`
-- SOCD: card, free. `pad.card/SocdFoldCard/Pad_Socd_FoldTitle`
-- Mode (SOCD): choice, free. `pad/SocdFoldCard/Pad_Socd_Mode_Label`
-- SOCD: card, free. `pad.card/KbmSocdFoldCard/Pad_Socd_FoldTitle`
-- Mode (SOCD): choice, free. `pad/KbmSocdFoldCard/Pad_Socd_Mode_Label`
+- Opposite Buttons (SOCD): card, free. `pad.card/SocdFoldCard/Pad_Socd_FoldTitle`
+- Mode (Opposite Buttons (SOCD)): choice, free. `pad/SocdFoldCard/Pad_Socd_Mode_Label`
+- Opposite Buttons (SOCD): card, free. `pad.card/KbmSocdFoldCard/Pad_Socd_FoldTitle`
+- Mode (Opposite Buttons (SOCD)): choice, free. `pad/KbmSocdFoldCard/Pad_Socd_Mode_Label`
 - Keep Controller Awake: card, free. `pad.card/KeepAwakeFoldCard/Pad_KeepAwake_Card_Header`
 - Add Motion (Keep Controller Awake): switch, free. `pad/KeepAwakeFoldCard/Pad_KeepAwake_Motion`
 - Held Axis (Keep Controller Awake): choice, free. `pad/KeepAwakeFoldCard/Pad_KeepAwake_Axis_Label`
@@ -519,6 +523,7 @@ Live places have IDs of their own: `page/Home` and the other pages, `controller/
 - Continue Polling When Window Loses Focus (Input Engine): switch, free. `settings/InputGroup/Settings_BackgroundPolling`
 - Polling Rate (Unless a Profile Overrides It) (Input Engine): choice, free. `settings/InputGroup/Settings_PollingRate`
 - Inactivity Timeout (Input Engine): number, free. `settings/InputGroup/Settings_HmInactivityTimeout`
+- Stop Remapping on Ctrl+Alt+Del (Input Engine): switch, free. `settings/InputGroup/Settings_StopOnCtrlAltDel`
 - Assignment Prompts: card, free. `settings.card/InputGroup/Settings_AssignOffer`
 - Offer New Devices to the Open Virtual Controller (Assignment Prompts): switch, free. `settings/InputGroup/Settings_AssignOfferNew`
 - Offer Any Connecting Device When the Open Virtual Controller Has No Devices (Assignment Prompts): switch, free. `settings/InputGroup/Settings_AssignOfferEmpty`
@@ -818,6 +823,7 @@ Live places have IDs of their own: `page/Home` and the other pages, `controller/
 - Settings: card, free. `devices.card/SettingsCard/Devices_SettingsCard`
 - Hide from Games (HidHide) (Settings): switch, asks (Drivers). `devices/HidingRows/Devices_HideFromGames`
 - Consume Mapped Inputs (Hooks) (Settings): switch, free. `devices/HidingRows/Devices_ConsumeMapped`
+- Mute Mouse Movement (Settings): switch, free. `devices/HidingRows/Devices_MuteMouseMovement`
 - Mouse DPI (Settings): setting, free. `devices/MouseDpiRows/Devices_MouseDpi`
 - min (Settings): setting, free. `devices/IdleRow/Common_Min`
 - Disconnect Bluetooth When Plugged In over USB (Settings): switch, free. `devices/PowerRows/Devices_QuickCharge`
@@ -1208,3 +1214,12 @@ Live places have IDs of their own: `page/Home` and the other pages, `controller/
 - Release Notes: action, asks (OpensPlace). `about.action/PadMorphCard/Settings_ReleaseNotes`
 - Check for Updates: action, asks (OpensPlace). `about.action/PadMorphCard/About_CheckForUpdates`
 - Show All Credits: action, asks (OpensPlace). `about.action/ShowAllCreditsButton/About_ShowAllCredits`
+
+## Tester
+
+- Start Over: action, free. `tester.action/Handheld_StartOver`
+- Test Rumble: action, free. `tester.action/Pad_TestRumble`
+- Start: action, free. `tester.action/Common_Start`
+- Buttons: card, free. `tester.card/Devices_Buttons`
+- Sticks: card, free. `tester.card/Pad_Sticks`
+- Triggers: card, free. `tester.card/Pad_Triggers`

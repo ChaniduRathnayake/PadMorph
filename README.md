@@ -12,13 +12,15 @@
 
 <p align="center">
   <a href="https://github.com/hifihedgehog/PadForge/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/hifihedgehog/PadForge/build.yml?branch=v6-dev&label=build" alt="Build status"></a>
-  <a href="https://somsubhra.github.io/github-release-stats/?username=hifihedgehog&repository=PadMorph"><img src="https://img.shields.io/github/downloads/hifihedgehog/PadForge/total" alt="Total downloads"></a>
+  <a href="https://somsubhra.github.io/github-release-stats/?username=hifihedgehog&repository=PadForge"><img src="https://img.shields.io/github/downloads/hifihedgehog/PadForge/total" alt="Total downloads"></a>
   <a href="https://discord.gg/qawTZHVhNH"><img src="https://img.shields.io/discord/1507059039844962425?label=Discord&logo=discord&logoColor=white&color=5865F2" alt="Discord"></a>
   <a href="https://padforge.org/"><img src="https://img.shields.io/badge/website-padforge.org-blue" alt="Website"></a>
   <a href="https://padforge.org/docs/"><img src="https://img.shields.io/badge/docs-padforge.org%2Fdocs-blue" alt="Documentation"></a>
   <a href="https://github.com/hifihedgehog"><img src="https://img.shields.io/github/followers/hifihedgehog?style=social&label=Follow" alt="GitHub followers"></a>
   <a href="https://x.com/hifihedgehog"><img src="https://img.shields.io/badge/X-@hifihedgehog-black?logo=x&logoColor=white" alt="Follow on X"></a>
 </p>
+
+> PadMorph is a modified version of [PadForge](https://github.com/hifihedgehog/PadForge) by hifihedgehog and the PadForge Contributors, renamed and changed from PadForge 6.1.4 under [CC BY-NC-SA 4.0](LICENSE). They do not endorse it. The badges, Discord, documentation and Softpedia review on this page are PadForge's.
 
 **PadMorph makes any input look like any controller.** Plug in a steering wheel. The game sees a PlayStation pad. Use a DualSense. The game sees an Xbox 360. Map your keyboard. The game sees a flight stick. Open a tab on your phone. That tab becomes a gamepad your PC games can use.
 
@@ -33,13 +35,13 @@ PadMorph is for sim racers running wheels in games that only understand Xbox con
 ![Home, with the engine's card and a card for each virtual controller](screenshots/dashboard.jpg)
 
 <p align="center">
-  <a href="https://www.softpedia.com/get/Gaming-Related/PadMorph.shtml">
+  <a href="https://www.softpedia.com/get/Gaming-Related/PadForge.shtml">
     <img src="screenshots/softpedia-excellent-editors-review-award.png" alt="Softpedia Editor's Pick: rated 5 out of 5, Excellent" height="120">
   </a>
 </p>
 
-<p align="center"><b>Softpedia Editor's Pick: rated 5/5, Excellent.</b><br>
-<i>"[PadMorph] shines best in its incredibly vast range of supported controller types. […] A masterclass in terms of input customization."</i> (<a href="https://www.softpedia.com/get/Gaming-Related/PadMorph.shtml">Softpedia's editor review</a>)</p>
+<p align="center"><b>PadForge, which PadMorph is built from, is a Softpedia Editor's Pick: rated 5/5, Excellent.</b><br>
+<i>"[PadForge] shines best in its incredibly vast range of supported controller types. […] A masterclass in terms of input customization."</i> (<a href="https://www.softpedia.com/get/Gaming-Related/PadForge.shtml">Softpedia's editor review</a>)</p>
 
 <p align="center">
   <a href="https://github.com/hifihedgehog/HIDMaestro">
@@ -376,7 +378,7 @@ Full documentation at [padforge.org/docs](https://padforge.org/docs/). Every dev
 
 Most games "just work" after step 5. If a game sees both your physical and virtual controller at once, install HidHide from the **Drivers** group in Settings to hide the physical one.
 
-From 4.5.3 on, the **Updates** card in Settings keeps PadMorph current. It checks GitHub on its own and installs a new version in place, settings untouched.
+Update checks are off in PadMorph for now, because the updater it was built with follows PadForge's releases. To move to a newer PadMorph, replace PadMorph.exe. Your settings stay in PadMorph.xml beside it.
 
 Everything has a place in the sidebar: **Home**, **Devices**, **Profiles**, **Extras**, then one entry for each virtual controller, with **Settings** and **About** at its foot. Press Ctrl+K anywhere, or click the box in the title bar, to find a page, a controller, a device, a profile, a setting or an action. A result opens its page and shows the control.
 
@@ -413,6 +415,18 @@ Stick Trim is a combine mode on the mapping row. Hold a digital trigger to arm i
 Turn on Read Analog Keyboards in Settings and a Hall effect or analog keyboard gets its own row on the Devices page, with a bar for how far each key is down: more than 370 models from 101 brands, Wooting, Razer, Keychron and NuPhy among them. A key maps to a button, a trigger or a stick axis, at whatever depth it is pressed, and Windows keeps receiving your typing as usual.
 
 ![An analog keyboard on the Devices page](screenshots/devices-analog-keyboard.jpg)
+
+### Added in PadMorph.
+
+- **Turbo, Long Press, Short Press and Double Press on any mapping.** Pick one in a source's **Mode** list and set its time beside it. No macro needed. Map one button twice, once with On Short Press and once with On Long Press, and a tap and a hold do different things.
+- **Undo for mappings.** The Undo button beside Map All, or Ctrl+Z, takes back the last change to the layer you are on, Clear All included. It goes back 50 changes, until PadMorph closes or the profile changes.
+- **Controller Tester.** Its own page, for any connected controller or keyboard. It marks each button that works, says when one presses itself twice or stays down, and measures how well the sticks center and reach the edge and whether the triggers pull all the way.
+- **Record Actions.** In a macro, play the sequence once on the controller or keyboard, and it becomes steps with your timing. A stick or trigger is recorded as fully pushed or not at all. Esc or Stop ends the recording, and it ends by itself after a minute.
+- **Mappings on screen.** Show or Hide Mappings, a shortcut on the Profiles page or a macro step, lists what every button does over the game. It does not show over a game in exclusive fullscreen.
+- **Stop All Macros.** A shortcut on the Profiles page, or a macro step. It ends every macro and lets go of every key and button they hold. Use it again to resume.
+- **Ctrl+Alt+Del stops remapping.** It ends macros and turns the virtual controllers off. Turn them back on from Home or the tray, and the ones that were on return. Settings > Input Engine has the switch.
+- **Mute Mouse Movement.** A mouse's page on Devices has a switch that keeps the pointer still while a mapping reads that mouse. It mutes every mouse, since Windows does not say which one moved. A game that reads the mouse directly still sees it: use Use Only in PadMorph for that.
+- **A shared profile that runs programs asks first.** Importing one lists each program its macros run.
 
 ### Rapid Trigger, and a Toggle that latches.
 
@@ -1260,7 +1274,7 @@ Drive Novint Falcon, the line that says which Force Dimension library loaded, an
 
 ### Updates
 ![Updates](screenshots/settings-updates.jpg)
-Checks GitHub 20 seconds after launch and every 12 hours. Install and Restart replaces PadMorph.exe in place, or Install Updates Automatically installs at the next launch. Include Pre-Releases adds the latest dev build.
+PadMorph's own update check is off in this version. The updater still points at PadForge's releases, and an update from there would replace PadMorph with PadForge. It comes back when PadMorph has its own releases page.
 
 </details>
 
