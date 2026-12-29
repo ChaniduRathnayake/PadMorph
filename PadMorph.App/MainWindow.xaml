@@ -11,6 +11,7 @@
         xmlns:strings="clr-namespace:PadMorph.Resources.Strings"
         ExtendsContentIntoTitleBar="True"
         WindowBackdropType="Mica"
+        Icon="/Resources/PadMorph.ico"
         Title="{Binding Title}"
         Height="780" Width="1240"
         MinHeight="600" MinWidth="900"
