@@ -245,7 +245,7 @@ namespace PadMorph.Tests
             int release = manager.IndexOf("ReleaseAllLatchedMacroKeys();", idle, StringComparison.Ordinal);
             Assert.True(idle > 0 && global > idle && connection > global && release > connection);
             string service = ExtrasPageTests.RepoText("PadMorph.App", "Services", "InputService.cs");
-            Assert.Contains("bool idle = !s_benchStayAwake && !_inputManager.RatePickHolds && !anyActive && !remoteSharing && !teardownPending;", service, StringComparison.Ordinal);
+            Assert.Contains("bool idle = !s_benchStayAwake && !_inputManager.RatePickHolds && !_recorderNeedsKeys && !anyActive && !remoteSharing && !teardownPending;", service, StringComparison.Ordinal);
             Assert.Contains("if (_inputManager.IsIdle != idle) _inputManager.IsIdle = idle;", service, StringComparison.Ordinal);
         }
 
