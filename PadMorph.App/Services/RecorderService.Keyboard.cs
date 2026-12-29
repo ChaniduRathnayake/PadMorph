@@ -5,6 +5,7 @@ using System.Windows.Threading;
 using PadMorph.Common.Input;
 using PadMorph.Engine;
 using PadMorph.Engine.Data;
+using PadMorph.ViewModels;
 
 namespace PadMorph.Services
 {
