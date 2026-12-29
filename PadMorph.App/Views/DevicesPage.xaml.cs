@@ -76,9 +76,9 @@ namespace PadMorph.Views
 
         // ── Layout ──
 
-        internal const double PageSide = 36, PageFoot = 36, ListMin = 520, BodyGap = 16, PanelWidth = 372;
+        internal const double PageSide = 36, PageFoot = 36, ListMin = 400, BodyGap = 16, PanelWidth = 372;
 
-        /// <summary>The board's wrap: the list (basis 520) and the panel (372)
+        /// <summary>The board's wrap: the list (basis 400) and the panel (372)
         /// share a line while the content, the page less 36 a side, holds both
         /// and the 16 between.</summary>
         internal static bool IsStacked(double pageWidth) => pageWidth - 2 * PageSide < ListMin + BodyGap + PanelWidth;
@@ -197,8 +197,8 @@ namespace PadMorph.Views
         /// click or arrow picks in that list alone, and the other lists let
         /// go. Ctrl or Shift adds to what the other lists hold, so a pick
         /// can take rows from the main list and a fold at once. The pick
-        /// keeps the lists' order. In the stacked layout the panel's first
-        /// card comes into view.</summary>
+        /// keeps the lists' order. The page never scrolls for a pick: the row
+        /// clicked stays under the pointer.</summary>
         private void DeviceList_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
             if (_syncingSelection || DataContext is not ViewModels.DevicesViewModel vm || sender is not ListBox changed) return;
@@ -226,11 +226,6 @@ namespace PadMorph.Views
             }
             vm.SetPicked(picked);
             if (!adding) SyncListSelection();
-            if (_stacked == true && e.AddedItems.Count > 0)
-            {
-                if (vm.IsBatch) BatchCard.BringIntoView();
-                else IdentityCard.BringIntoView();
-            }
         }
 
         /// <summary>Whether every row a list let go of has left the list,

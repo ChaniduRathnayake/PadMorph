@@ -967,13 +967,23 @@ namespace PadMorph.Tests
         [Fact]
         public void TheLayoutStacksWhereTheBoardWraps()
         {
-            // The list's 520, the 16 between, the panel's 372 and 36 a side.
-            Assert.True(DevicesPage.IsStacked(979));
-            Assert.False(DevicesPage.IsStacked(980));
+            // The list's 400, the 16 between, the panel's 372 and 36 a side.
+            Assert.True(DevicesPage.IsStacked(859));
+            Assert.False(DevicesPage.IsStacked(860));
             Assert.Equal(320, DevicesPage.SearchWidth(968, 336));
             Assert.Equal(236, DevicesPage.SearchWidth(588, 336));
             Assert.Equal(320, DevicesPage.SearchWidth(500, 336));
             Assert.Equal(180, DevicesPage.SearchWidth(180, 336));
+        }
+
+        /// <summary>A click on a device picks it and leaves the page where it
+        /// is. The panel under a narrow list used to be scrolled to, which
+        /// took the row clicked out of sight.</summary>
+        [Fact]
+        public void APickScrollsNothing()
+        {
+            string code = RepoText("PadMorph.App", "Views", "DevicesPage.xaml.cs");
+            Assert.DoesNotContain("BringIntoView()", code);
         }
 
         // ── 16, 17, 18: the page's parts ──
