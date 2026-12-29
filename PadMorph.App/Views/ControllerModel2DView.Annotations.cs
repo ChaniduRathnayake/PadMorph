@@ -584,14 +584,10 @@ namespace PadMorph.Views
             return grid;
         }
 
-        /// <summary>Compact chip face: the OUTPUT name, nothing else
-        /// (user report 2026-07-05: the +N badge read as part of the
-        /// name and confused the chip; the fan-in readouts in the
-        /// tooltip and detail strip own the source detail).</summary>
-        private static string CompactChipLabel(MappingItem row)
-        {
-            return (row.TargetLabel ?? string.Empty).Trim();
-        }
+        /// <summary>Compact chip face: the OUTPUT name and the keyboard
+        /// keys that press it. The fan-in readouts in the tooltip and detail
+        /// strip own the rest of the source detail.</summary>
+        private static string CompactChipLabel(MappingItem row) => ChipKeys.LabelOf(row);
 
         private Border _annotationDetailStrip;
 

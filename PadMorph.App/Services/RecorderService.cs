@@ -22,7 +22,7 @@ namespace PadMorph.Services
     /// Thread model: all operations run on the UI thread via DispatcherTimer.
     /// Reads from UserDevice.InputState which is atomically swapped by the engine.
     /// </summary>
-    public class RecorderService : IDisposable
+    public partial class RecorderService : IDisposable
     {
         // ─────────────────────────────────────────────
         //  Constants
@@ -668,6 +668,8 @@ namespace PadMorph.Services
                 }
             }
 
+            BorrowKeyboard(mapping, padIndex, only, paramTarget);
+
             if (_baselines.Count == 0)
             {
                 _activeMapping = null;
@@ -934,6 +936,16 @@ namespace PadMorph.Services
                 if (!_baselines.TryGetValue(dg, out var baseline)) continue;
                 var current = ud.InputState.Clone();
                 if (current == null) continue;
+
+                if (_waitForRelease && dg == _borrowedKeyboard)
+                {
+                    // The release-wait below covers it as any device.
+                }
+                else if (dg == _borrowedKeyboard)
+                {
+                    if (PollBorrowedKeyboard(current, baseline)) return;
+                    continue;
+                }
 
                 // A Motion row (#475) records the controller that turns or
                 // shakes, and nothing else.
@@ -1905,6 +1917,7 @@ namespace PadMorph.Services
                 _timer.Tick -= PollTick;
                 _timer = null;
             }
+            ReturnKeyboard();
         }
 
         public void Dispose()

@@ -354,8 +354,8 @@ namespace PadMorph.Tests
             vm.MapAllPromptText = null;
             Assert.False(vm.IsListening);
 
-            Assert.Equal("Click a control, then press the input that should drive it.", strings.Pad_PictureHint);
-            Assert.Equal("Listening for {0}. Press the input on your device.", strings.Pad_Listening_Format);
+            Assert.Equal("Click a button on the controller, then press the key you want for it.", strings.Pad_PictureHint);
+            Assert.Equal("Listening for {0}. Press a key now.", strings.Pad_Listening_Format);
         }
 
         /// <summary>A slot's first section and the hint over its picture
@@ -1119,8 +1119,8 @@ namespace PadMorph.Tests
                 d => (string)d.Attribute("name") == key).Element("value");
             Assert.Equal("Picture", English("Pad_View_Picture"));
             Assert.Equal("List", English("Pad_View_List"));
-            Assert.Equal("Click a control, then press the input that should drive it.", English("Pad_PictureHint"));
-            Assert.Equal("Listening for {0}. Press the input on your device.", English("Pad_Listening_Format"));
+            Assert.Equal("Click a button on the controller, then press the key you want for it.", English("Pad_PictureHint"));
+            Assert.Equal("Listening for {0}. Press a key now.", English("Pad_Listening_Format"));
             Assert.Equal("Which press games see when both buttons of a pair are held", English("Pad_Socd_FoldHint"));
             Assert.Equal("Which press games see when both keys of a pair are held", English("Pad_Kbm_Socd_FoldHint"));
             Assert.Equal("Holds a small stick deflection so games keep showing controller prompts", English("Pad_KeepAwake_FoldHint"));

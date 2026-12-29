@@ -87,6 +87,25 @@ namespace PadMorph
         /// chain is already complete; consumed by the next completion.</summary>
         private MappingItem _negChainCompletedMapping;
 
+        /// <summary>The input being recorded for one direction of a stick
+        /// clicked on the picture, and whether that is the negative one (left
+        /// or up).</summary>
+        private MappingSourceItem _pictureDirection;
+        private bool _pictureDirectionNegative;
+
+        /// <summary>Drops what a recording that never finished left behind.
+        /// Every new recording starts here: a direction still waiting took
+        /// the next key pressed, whichever control that key was for.</summary>
+        private void ForgetUnfinishedRecording()
+        {
+            _negChainCompletedMapping = null;
+            _pendingNegMapping = null;
+            _savedPosDescriptor = null;
+            _savedPosDeviceGuid = null;
+            _savedPosDeviceLabel = null;
+            _pictureDirection = null;
+        }
+
         // #111 single-button recording for a non-Direct primary kind. The one
         // row Record button records the kind's own inputs. Ramp / Incremental
         // capture Up then Down in sequence. Invert On Hold captures the modifier.
@@ -385,6 +404,17 @@ namespace PadMorph
             // abnormal exit can't leave a pad rumbling (discussion #179).
             App.PanicQuiesce = () => _inputService.PanicQuiesceOutputs();
             _recorderService = new RecorderService(_viewModel);
+            _recorderService.KeyboardWanted += wanted => _inputService.SetRecorderNeedsKeys(wanted);
+            _recorderService.HoldAssignments = () => _viewModel.Pads.Any(p => p.IsMapAllActive);
+            _recorderService.AssignKeyboard = (pad, keyboard) =>
+            {
+                // The assignment loads the rows again, so what was just
+                // recorded goes into the mapping set first.
+                _settingsService.PushUiExtraSourcesIntoSlotMappingSets();
+                string said = _viewModel.StatusText;
+                _deviceService.AssignDeviceToSlot(keyboard, pad);
+                _viewModel.StatusText = said;
+            };
             // Expose the recorder to PadPage so the shift activator dialog
             // can use freeform recording for its Record buttons.
             Views.PadPage.Recorder = _recorderService;
@@ -1853,11 +1883,22 @@ namespace PadMorph
                 if (result.ExtraSource != null)
                 {
                     var parent = result.Mapping;
+                    // A direction clicked on the picture fills that direction.
+                    bool placed = ReferenceEquals(result.ExtraSource, _pictureDirection);
+                    if (placed)
+                    {
+                        _pictureDirection = null;
+                        PictureDirection.Place(parent, result.ExtraSource, result.Type, _pictureDirectionNegative);
+                        var placedOn = ResolveGuidFor(parent);
+                        if (parent.IsMapped && placedOn != Guid.Empty)
+                            InputService.ResolveDisplayText(parent, placedOn);
+                        parent.SyncSelectedInputFromDescriptor();
+                    }
                     // A Param recording (Up / Down / Modifier) only updated a field on
                     // an existing source. That source is an extra, or the row's primary
                     // kind holder which is NOT in ExtraSources. Adding it here would
                     // spawn a stray secondary row (#111). Only new-source paths append.
-                    if (!result.IsParamRecording
+                    if (!placed && !result.IsParamRecording
                         && parent != null && !parent.ExtraSources.Contains(result.ExtraSource))
                         parent.ExtraSources.Add(result.ExtraSource);  // fires EnsureCombineModeDefault + WireExtraSource via CollectionChanged
                     CommitRecordedMappingSet();
@@ -2173,18 +2214,20 @@ namespace PadMorph
                 var padVm = _viewModel.SelectedPad;
                 if (padVm == null) return;
 
-                // Any new click abandons a half-finished quadrant chain.
-                _negChainCompletedMapping = null;
+                // Any new click abandons a half-finished recording.
+                ForgetUnfinishedRecording();
 
                 // Toggle: if already recording this element, cancel.
                 if (padVm.CurrentRecordingTarget == targetName)
                 {
                     _recorderService.CancelRecording();
                     padVm.CurrentRecordingTarget = null;
-                    _pendingNegMapping = null;
-                    _savedPosDescriptor = null;
                     return;
                 }
+
+                // A slot that never had a device has not loaded its rows, and
+                // rows not loaded are not saved.
+                if (!padVm.MappingsViewLoaded) InputService.RefreshMappingsToViewModel(padVm);
 
                 // Check if this is a neg target (e.g., "LeftThumbAxisXNeg").
                 bool isNegTarget = targetName.EndsWith("Neg", StringComparison.Ordinal);
@@ -2199,59 +2242,25 @@ namespace PadMorph
                 // on what gets recorded; see the big REGRESSION GUARD comment
                 // in the RecordingCompleted handler above.
 
-                // ─────────────────────────────────────────────────────────
-                //  Don't let a quadrant click clobber an already-mapped axis.
-                //
-                //  If a bipolar stick-axis row (HasNegDirection) already has a
-                //  full analog axis / slider as its primary, the user clicking
-                //  one of the directional quadrants and recording a button is
-                //  asking to ADD a button-direction ON TOP of the axis — not
-                //  to replace the axis. The default primary-recording path
-                //  would overwrite SourceDescriptor with the button (and, for
-                //  the neg quadrant, also clear the primary), destroying the
-                //  axis mapping. Instead, route the recording into a NEW extra
-                //  source:
-                //    • Pass a DETACHED MappingSourceItem (not yet in
-                //      mapping.ExtraSources). RecorderService.CompleteRecording
-                //      writes the descriptor/device/Invert onto it, then the
-                //      RecordingCompleted handler appends it to the row (which
-                //      is also what triggers EnsureCombineModeDefault so the
-                //      row picks MaxAbs and the axis + button coexist). If the
-                //      user cancels / times out, the detached item is simply
-                //      discarded — nothing to clean up.
-                //    • negRecording: isNegTarget so a button recorded for the
-                //      negative quadrant is stored with Invert=true → the
-                //      engine reads a press as the −1 (negative) direction.
-                //
-                //  Empty primaries, or button-class primaries, keep the classic
-                //  "first mapping fills the primary; neg quadrant fills
-                //  NegSourceDescriptor (then auto-prompts for the positive)"
-                //  flow untouched — see the neg-recording branch in
-                //  RecordingCompleted. We deliberately scope this to ANALOG
-                //  primaries only: that is the precise case where the old
-                //  behavior silently destroyed an existing mapping.
-                // ─────────────────────────────────────────────────────────
-                if (mapping.HasNegDirection && DescriptorIsAnalogAxis(mapping.SourceDescriptor))
+                // A stick is clicked one direction at a time, and one press
+                // fills the direction clicked, no more: the app used to go on
+                // and listen for the opposite direction, and a click on that
+                // direction then canceled the recording it meant to start.
+                // The input is recorded into a source not yet on the row, so
+                // an axis or the other direction's key stays as it is, and a
+                // recording that is canceled or runs out leaves nothing
+                // behind. PictureDirection.Place puts it on the row.
+                if (mapping.HasNegDirection)
                 {
-                    var extra = new MappingSourceItem
-                    {
-                        Kind = "Direct",
-                        DeadZone = mapping.MappingDeadZone,
-                        // Descriptor / DeviceGuid / Invert are filled in by
-                        // RecorderService.CompleteRecording once an input fires.
-                    };
-                    _recorderService.StartRecordingExtraSource(mapping, extra, padVm.PadIndex,
+                    _pictureDirection = new MappingSourceItem { Kind = "Direct", DeadZone = mapping.MappingDeadZone };
+                    _pictureDirectionNegative = isNegTarget;
+                    _recorderService.StartRecordingExtraSource(mapping, _pictureDirection, padVm.PadIndex,
                         negRecording: isNegTarget);
-                    if (_recorderService.IsRecording)
-                        padVm.CurrentRecordingTarget = targetName;
-                    return;
                 }
-
-                if (isNegTarget)
-                    _pendingNegMapping = mapping;
-
-                _recorderService.StartRecording(mapping, padVm.PadIndex,
-                    negRecording: isNegTarget);
+                else
+                {
+                    _recorderService.StartRecording(mapping, padVm.PadIndex);
+                }
 
                 // Only show arrow/flash if recording actually started (device available).
                 if (_recorderService.IsRecording)
@@ -2270,7 +2279,7 @@ namespace PadMorph
                 var padVm = _viewModel.SelectedPad;
                 var row = cell.Row;
                 if (padVm == null || row == null) return;
-                _negChainCompletedMapping = null;
+                ForgetUnfinishedRecording();
                 if (_recorderService.IsRecording && row.IsRowRecording)
                 {
                     _recorderService.CancelRecording();
@@ -2334,7 +2343,11 @@ namespace PadMorph
                             || mapping.TargetLabel.EndsWith(" Y", StringComparison.Ordinal)
                             || mapping.TargetSettingName == Engine.Data.MappingSetMigrator.MotionPitchTarget);
                     bool isYFirstPhase = isYAxis && !capturedPad.MapAllRecordingNeg;
-                    _negChainCompletedMapping = null;
+                    ForgetUnfinishedRecording();
+                    // The second half of a Y axis ends the pair: without this
+                    // it asked for the first half once more.
+                    if (isYAxis && !isYFirstPhase)
+                        _negChainCompletedMapping = mapping;
                     if (isYFirstPhase)
                         _pendingNegMapping = mapping;
 
@@ -2348,7 +2361,10 @@ namespace PadMorph
                         negRecording: isYFirstPhase);
                 };
                 pad.MapAllCancelRequested += (s, e) =>
+                {
                     _recorderService.CancelRecording();
+                    _recorderService.AssignOwedKeyboards();
+                };
             }
 
             // Wire macro trigger recording for each pad.
@@ -6157,6 +6173,30 @@ namespace PadMorph
             System.Windows.Automation.AutomationProperties.SetAcceleratorKey(TitleSearchBox, Strings.Instance.Key_Control + "+K");
         }
 
+        // The keys held back while a mapping recorded, until each is let go.
+        private readonly HashSet<System.Windows.Input.Key> _keysHeldBack = new();
+
+        private static System.Windows.Input.Key KeyOf(System.Windows.Input.KeyEventArgs e)
+            => e.Key == System.Windows.Input.Key.System ? e.SystemKey : e.Key;
+
+        /// <summary>While a mapping records, a key is the input it waits for:
+        /// Space presses no button, Tab moves nowhere and Alt opens no menu.
+        /// The recorder reads the keys itself.</summary>
+        protected override void OnPreviewKeyDown(System.Windows.Input.KeyEventArgs e)
+        {
+            // A key still held after it was recorded repeats.
+            if (!e.IsRepeat) _keysHeldBack.Remove(KeyOf(e));
+            if (_recorderService?.IsRecordingMapping == true) _keysHeldBack.Add(KeyOf(e));
+            if (_keysHeldBack.Contains(KeyOf(e))) e.Handled = true;
+            base.OnPreviewKeyDown(e);
+        }
+
+        protected override void OnPreviewKeyUp(System.Windows.Input.KeyEventArgs e)
+        {
+            if (_keysHeldBack.Remove(KeyOf(e))) e.Handled = true;
+            base.OnPreviewKeyUp(e);
+        }
+
         /// <summary>Ctrl+K opens Search from anywhere in the window. While it
         /// is open the panel's own handler selects the query's words.</summary>
         private void Window_SearchKey(object sender, System.Windows.Input.KeyEventArgs e)
@@ -7638,6 +7678,8 @@ namespace PadMorph
             {
                 if (s is MappingItem mi)
                 {
+                    ForgetUnfinishedRecording();
+                    if (!capturedPad.MappingsViewLoaded) InputService.RefreshMappingsToViewModel(capturedPad);
                     // #111 audit fix B. A fresh recording supersedes any in-flight
                     // kind recording on another row. Clear that row's stuck Stop
                     // state so its button does not linger showing "recording".

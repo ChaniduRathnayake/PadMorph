@@ -406,11 +406,11 @@
   <data name="Pad_Band_Count_One_Format" xml:space="preserve"><value>{0} output</value></data>
   <data name="Pad_Band_Count_Format" xml:space="preserve"><value>{0} outputs</value></data>
   <data name="Pad_Band_Motion" xml:space="preserve"><value>Motion</value></data>
-  <data name="Pad_PictureHint" xml:space="preserve"><value>Click a control, then press the input that should drive it.</value></data>
+  <data name="Pad_PictureHint" xml:space="preserve"><value>Click a button on the controller, then press the key you want for it.</value></data>
   <data name="Pad_PictureHint_Kbm" xml:space="preserve"><value>Click a key or a mouse button, then press the input that should drive it.</value></data>
   <data name="Pad_PictureHint_Midi" xml:space="preserve"><value>Click a note or a slider, then press the input that should drive it.</value></data>
   <data name="Pad_Vr_MapAllSkipsTouch" xml:space="preserve"><value>Map All skips the A and B touch outputs. Click the ring around A or B to bind one.</value></data>
-  <data name="Pad_Listening_Format" xml:space="preserve"><value>Listening for {0}. Press the input on your device.</value></data>
+  <data name="Pad_Listening_Format" xml:space="preserve"><value>Listening for {0}. Press a key now.</value></data>
   <data name="Pad_Kind_FaceButton" xml:space="preserve"><value>Face button</value></data>
   <data name="Pad_Kind_ShoulderButton" xml:space="preserve"><value>Shoulder button</value></data>
   <data name="Pad_Kind_SystemButton" xml:space="preserve"><value>System button</value></data>

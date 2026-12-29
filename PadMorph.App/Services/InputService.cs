@@ -3874,10 +3874,21 @@ namespace PadMorph.Services
             _idleTeardownPending = teardownPending;
             // A measurement of the pass for the polling rate's pick holds
             // the engine awake as the bench switch does.
-            bool idle = !s_benchStayAwake && !_inputManager.RatePickHolds && !anyActive && !remoteSharing && !teardownPending;
+            bool idle = !s_benchStayAwake && !_inputManager.RatePickHolds && !_recorderNeedsKeys && !anyActive && !remoteSharing && !teardownPending;
             if (_inputManager.IsIdle != idle) _inputManager.IsIdle = idle;
 
             RefreshSwitchNfcArming();
+        }
+
+        private bool _recorderNeedsKeys;
+
+        /// <summary>A mapping recording listens to the keyboard, or no longer
+        /// does. The engine stays awake for it: an idle one reads no keys, and
+        /// a slot with no device connected has it idle. UI thread.</summary>
+        public void SetRecorderNeedsKeys(bool needed)
+        {
+            _recorderNeedsKeys = needed;
+            UpdateIdleState();
         }
 
         /// <summary>UpdateIdleState's last word: a live virtual controller
